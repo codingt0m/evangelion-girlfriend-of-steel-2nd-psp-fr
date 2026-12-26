@@ -37,5 +37,3 @@ Puis relancer `outils/fabriquer.py`, qui contrôle la longueur et les caractère
 
 ## Images
 `outils/images.py` redessine les menus, les titres de chapitres, les cartons, le bandeau télévisé et le générique. Les autres images viennent du patch anglais.
-
-Exception : `outils/fabriquer.py` reprend telles quelles, dans le jeu japonais, les illustrations que le patch anglais 1.02 avait décensurées (`D_ORIGINE`).

@@ -19,8 +19,6 @@ U = '/PSP_GAME/USRDIR/'
 EBOOT = '/PSP_GAME/SYSDIR/EBOOT.BIN'
 CODAGE = 'shift_jisx0213'          # Shift-JIS etendu : contient les lettres accentuees, comme jis2ucs.bin
 ERREURS = []
-# Illustrations retouchees par le patch anglais : reprises telles quelles du jeu japonais.
-D_ORIGINE = re.compile(r'(c013|c075|c075b|c075b2|c077|c078|c140|c143b|c144|c173)_\d_\d\.gim')
 LIGNES, LARGE, LARGE3 = 3, 452, 436    # points ; la 3e ligne laisse la place de la fleche
 LARGE_CHOIX = 250                 # le jeu coupe le texte d'un choix a 254 points
 PRINT = re.compile(rb'^([ \t]*print[ \t]*")(.*?)("[ \t]*\r?)$')
@@ -220,9 +218,6 @@ def main(essai=None):
     prog.boutons()
     di = construire.fichier(b, U + 'IMAGE.THFS')
     I = images.refaire({e[1]: thfs.contenu(di, e) for e in thfs.table(di)})
-    refaites = len(I)
-    dj = construire.fichier(construire.lire_iso(construire.JAPON), U + 'IMAGE.THFS')
-    I.update({e[1]: thfs.contenu(dj, e) for e in thfs.table(dj) if D_ORIGINE.fullmatch(e[1])})
     if essai:
         essai, *suite = essai.split(':')
         N['start'] = b'isFullScreen=1\r\nselect.preloadimage\r\nload %s\r\n' % essai.encode()
@@ -252,7 +247,7 @@ def main(essai=None):
     d3 = construire.fichier(relu, U + 'IMAGE.THFS')
     avant = {e[1]: thfs.contenu(di, e) for e in thfs.table(di)}
     assert all(thfs.contenu(d3, e) == I.get(e[1], avant[e[1]]) for e in thfs.table(d3))
-    print('%d images refaites, %d reprises du jeu japonais' % (refaites, len(I) - refaites))
+    print('%d images refaites' % len(I))
     print('OK : %s, %d scripts, %d repliques, %d textes manquants dans ces scripts' % (sortie, len(glob.glob('texte/*.tsv')), *tot))
 
 

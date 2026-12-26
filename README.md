@@ -30,7 +30,7 @@ Les voix restent en japonais. Ne sont pas traduits : le plan des transports, les
    ```
    xdelta3 -d -B 420000000 -s "jeu-japonais.iso" evangelion-gos2-fr-v0.9.xdelta "Evangelion - Girlfriend of Steel 2nd (Francais).iso"
    ```
-4. Vérifiez le résultat : CRC32 `031547CD`.
+4. Vérifiez le résultat : CRC32 `D2084A5F`.
 5. Copiez la nouvelle ISO :
    - **PS Vita** (avec Adrenaline) : dans `ux0:/pspemu/ISO/` ;
    - **PSP** (avec un custom firmware) : dans le dossier `ISO` de la Memory Stick ;
@@ -48,8 +48,6 @@ Cette traduction est construite à partir du **patch anglais 1.02 de jjjewel, Bi
 - **Mugi** : graphismes, technique.
 
 Leur travail est ici : [tehmugi/patches_release](https://github.com/tehmugi/patches_release). Notre version reprend leurs modifications du programme et plusieurs de leurs images : le logo de l'écran-titre et les noms écrits dans les scènes. Nos menus sont redessinés à partir des leurs. Le texte français est traduit du japonais, avec l'aide d'une IA (Claude).
-
-Dix illustrations gardent la version du jeu japonais, sans la modification apportée par le patch anglais.
 
 Police : Noto Serif JP, sous licence SIL Open Font License (voir `police/`).
 

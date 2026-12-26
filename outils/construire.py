@@ -9,8 +9,6 @@ import thfs
 
 BASE = 'original/gfos.II.eng.v1.02.iso'     # ISO japonaise + patch anglais 1.02
 CRC_BASE = 0xC7944E4E
-JAPON = 'original/ULJM-05477.iso'
-CRC_JAPON = 0xD4AA9284
 S = 2048
 
 
@@ -84,8 +82,6 @@ def lire_iso(chemin=BASE):
     b = bytearray(open(chemin, 'rb').read())
     if chemin == BASE:
         assert zlib.crc32(b) == CRC_BASE, "ce n'est pas l'ISO de base attendue"
-    if chemin == JAPON:
-        assert zlib.crc32(b) == CRC_JAPON, "ce n'est pas l'ISO japonaise attendue"
     return b
 
 
