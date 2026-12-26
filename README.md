@@ -7,7 +7,7 @@ Patch de traduction française, non officiel et gratuit, pour *Shinseiki Evangel
 | | |
 |---|---|
 | ![Écran-titre, menu en français](docs/captures/titre.png) | ![Carton « Chapitre 1 : La belle vie au collège »](docs/captures/chapitre-1.png) |
-| ![Asuka réveille Shinji : « Hmm... J'ai fait trop de vélo... »](docs/captures/asuka-et-shinji.png) | ![Exploration : Regarder, Parler, Aller](docs/captures/exploration.png) |
+| ![Les cinq pilotes en salle d'attente. Toji : « C'que c'est long, d'attendre... »](docs/captures/pilotes.png) | ![Exploration : Regarder, Parler, Aller](docs/captures/exploration.png) |
 | ![L'Eva-01 au combat : « Ouah ! Je le tiens ! »](docs/captures/combat-eva-01.png) | ![L'Eva-00 au fusil. Misato : « Tirez avant qu'ils ripostent ! »](docs/captures/combat-eva-00.png) |
 
 *Captures faites dans PPSSPP. Images du jeu © GAINAX, CYBERFRONT.*
