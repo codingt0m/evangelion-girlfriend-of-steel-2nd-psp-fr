@@ -1,0 +1,101 @@
+MM010_loop.1	À 500 mètres dans le tunnel G26, un croisement.
+MM010_loop.2	Où est-ce que je vais ?
+MM011_loop.1	Galerie MM011. C'est marqué sur la pancarte.
+MM011_loop.2	Où est-ce que je vais ?
+MM012_loop.1	Galerie MM012...
+MM012_loop.2	Où est-ce que je vais ?
+MM015_loop.1	014, un croisement...
+MM015_loop.2	Où est-ce que je vais ?
+MM018_loop.1	MM013... Le chiffre qui porte bonheur...
+MM018_loop.2	Où est-ce que je vais ?
+MM013_loop.1	Où sommes-nous donc... ?
+MM013_loop.2	Où est-ce que je vais ?
+MM014.1	014, un croisement...
+MM014_loop.1	014, un croisement...
+MM014_loop.2	Où est-ce que je vais ?
+MM016.1	Galerie MM012...
+MM016_loop.1	Galerie MM012.
+MM016_loop.2	Où est-ce que je vais ?
+MM017.1	Galerie MM011. Même si la pancarte est cassée...
+MM017_loop.1	Galerie MM011. Même si la pancarte est cassée...
+MM017_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+MM010_a.1	Nous revoilà au premier croisement.
+t220501	Asuka : On n'est pas revenus au point de départ ?
+MM010_a.2	Tu crois ?
+t220502	Kaworu : Avec toi, Shinji, je veux bien me perdre.
+t220503	Asuka : Toi, tu te tais !
+MM010_a.3	De quel côté aller, à ce croisement ?
+MM010_a.4	À partir d'ici, le chemin se divise en deux.
+MM010_a.5	C'est ce qu'on appelle un embranchement.
+MM010_a.6	De quel côté aller ?
+MM010_a.7	Avancer ou reculer ?
+MM010_TALK.1	Un peu d'explication.|Un embranchement, c'est tout simplement un endroit où le chemin se divise.
+MM010_TALK.2	La roche dégage de la chaleur ? Il fait un peu tiède.
+MM010_TALK.3	Les murs n'ont pas l'air finis. On a dû creuser ce tunnel à la hâte.
+MM010_TALK.4	Ça sent l'eau et le sable.
+t220504	Kaworu : Vous n'avez pas l'impression qu'on nous regarde ?
+t220505	Toji : J't'ai dit d'arrêter !
+MM011_a.1	Oh, Toji est vraiment en colère...
+MM011_a.2	Aïe. On dirait qu'on est perdus...
+MM011_a.3	Je vais me faire disputer...
+MM011_a.4	C'est moi le guide. Il ne faut pas que les autres le sachent.
+MM011_a.5	(C... C'est méchant...)
+MM011_a.6	C'est bien par ici... ?
+MM011_b.1	Faisons demi-tour.
+t220506	Kaworu : Nous faisons demi-tour ?
+MM011_TALK.1	Ça fait bien plus peur que la partie en béton, près de l'entrée.
+MM011_TALK.2	J'ai l'impression que la roche va m'écraser.
+MM012_a.1	Derrière les poutres, il y a des planches... Elles ne vont pas casser, au moins ?
+t220507	Toji : J'ai l'impression|qu'on r'passe toujours au même endroit. J'me trompe ?|(Oui, oui, tu te trompes.)
+MM012_a.2	Le tunnel continue, encore et toujours.
+MM012_a.3	Le tunnel continue.
+MM012_TALK.1	On dirait qu'il fait de plus en plus sombre.
+MM012_TALK.2	Est-ce que ça va vraiment jusqu'au GeoFront ?
+MM012_TALK.3	Et si je glissais sur la roche mouillée et que je tombais... ?
+MM012_TALK.4	Et si l'air manquait et qu'on ne pouvait plus respirer... ?
+MM012_TALK.5	Oh là... Que des idées noires... J'ai failli me laisser emporter.
+MM014_a.1	Un tunnel étroit, avec des poutres, des rochers et de la boue. L'inscription à la main a l'air bien seule.
+MM014_a.2	De quel côté aller ?
+MM014_a.3	Le chemin se divise en deux.
+MM014_a.4	Quel étrange tunnel.
+t220508	Kensuke : Il y a peut-être des créatures inconnues.
+MM015_b.1	Hein ? Comme un poisson volant ?
+t220509	Kensuke : Ou un tsuchinoko.
+t220510	Kaworu : Ou un homme sauvage.
+t220511	Toji : Les hommes sauvages, ça vit dans les montagnes !
+t220512	Asuka : Je veux attraper un poisson volant !
+t220513	Toji : Y a aussi l'diable de Jersey, non ?|Brrr...
+t220514	Kensuke : Ça, c'est en Amérique.
+t220515	Ayanami : Moi, je veux voir un chupacabra !
+t220516	Kensuke : C'est palpitant, hein ?
+MM015_b.2	Ils s'y connaissent, dites donc.
+MM015_TALK.1	Un croisement.
+MM015_TALK.2	Au-delà, tout est noir.
+MM015_TALK.3	Il y a des numéros, ça doit bien mener quelque part.
+MM018_TALK.1	Autrefois, Apollo 13 a eu un accident en allant vers la Lune et a dû revenir sans se poser.
+MM018_TALK.2	Mais au Japon, c'est un 13 qu'on commence à préparer le Nouvel An.
+MM018_TALK.3	Tout dépend de la façon de voir...
+MM013_a.1	Nous suivons une galerie mal éclairée.
+MM013_a.2	Nous sommes si profond que la lumière n'arrive plus partout.
+MM013_a.3	Le tunnel continue.
+MM013_TALK.1	La lumière faible des lampes a quelque chose de triste.
+MM013_TALK.2	L'électricité vient-elle des machines que nous avons vues ?
+MM014_TALK.1	L'un des deux tunnels descend encore plus bas.
+MM014_TALK.2	L'autre est tout noir et tourne, on n'en voit pas le fond.
+MM016_TALK.1	L'air est humide.
+MM016_TALK.2	La roche est pointue par endroits. Le chantier a dû la briser.
+MM017_TALK.1	La charpente de fer qui soutient la roche est rouillée.
+MM017_TALK.2	Il paraît que le fer rouillé devient cassant...
+MM017_TALK.3	Tenez bon, les poutres.
+v08801	Asuka : Shinji.
+v08802	Shinji : Mmm ?
+v08803	Asuka : Donne-moi la main.
+v08804	Shinji : Qu'est-ce qu'il y a ?
+v08805	Asuka : Dis,|on se donne|la main ?
+v08806	Shinji : Ah...
+v08807	Asuka : Tu es bien un garçon,|tu as les mains froides.
+v08808	Shinji : Il fait froid, sous terre.|Toi, tu as la main moite.
+v08809	Asuka : Hé hé hé,|personne n'a rien vu.
+v08810	Shinji : Asuka...
+v08811	Asuka : J'ai|le cœur qui bat...

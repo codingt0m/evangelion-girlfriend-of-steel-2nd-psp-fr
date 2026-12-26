@@ -1,0 +1,103 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001.1	Presque tous les élèves sont partis dans d'autres villes, à l'abri des attaques.
+DLG_MG001.2	Un collège à moitié vide, c'est un peu triste.
+DLG_MG001.3	C'est peut-être la dernière fois que je vois ce collège... Est-ce qu'il me reste quelque chose à faire ?
+DLG_MG002.1	Quelque chose à faire... Voir les autres, peut-être.
+DLG_MG002.2	Dehors, le temps est doux, tout est paisible.
+DLG_MG002.3	J'aimerais garder un souvenir de tout ça.
+t640201	Misato : Si tu as des affaires à ranger,|fais-le maintenant.
+DLG_MG003.1	Très bien.
+t640202	Misato : Je te raccompagne.|Je viendrai te chercher tout à l'heure.
+DLG_MG003.2	Oui.
+DLG_MG003.3	C'est peut-être la dernière fois que je marche dans ce couloir.
+t640203	Hikari : Nous, les élèves|du collège n° 1, on est évacués.|Mais on priera pour vous.
+DLG_MG004.1	Merci.
+DLG_MG004.2	Il n'y a plus d'élèves dans la salle de cuisine, et les plaques sont froides.
+DLG_MG004.3	Elle ne va plus servir pendant un moment.
+DLG_MG005.1	Il n'y a personne.
+DLG_MG005.2	J'aimerais que ces livres restent ici.
+DLG_MG005.3	Le temps passe en silence.
+DLG_MG006.1	Il ne reste plus beaucoup d'élèves.
+DLG_MG006.2	Nous, nous restons à Neo Tokyo-3.
+DLG_MG006.3	J'espère qu'on se reverra demain...
+t640204	Misato : Le document|le plus précieux, pour moi...|C'est peut-être le bout de papier|avec le numéro de celui que j'aime...
+DLG_MG007.1	Ah bon...
+t640205	Misato : Je plaisante !|Voyons, Shinji chéri !
+DLG_MG007.2	(Elle est vraiment incroyable...)
+DLG_MG007.3	Quand est-ce que je reviendrai dans cette salle des profs... ?
+DLG_MG008.1	Personne à l'infirmerie.
+t640206	Kaworu : C'est toi, Shinji.
+DLG_MG009.1	Tu viens aussi chercher tes affaires, Kaworu ?
+t640207	Kaworu : J'écoutais la voix|des grands compositeurs.|Sur ce, je te laisse.
+DLG_MG009.2	Lui qui me colle toujours, il est parti bien vite.
+DLG_MG009.3	Kaworu est parti.
+DLG_MG009.4	Il n'y a personne.
+t640208	Toji : Quand j'regarde le ciel,|j'oublie même les monstres.|On s'sent bien...|Tu trouves pas ?
+DLG_MG010.1	Toji a le moral en baisse, c'est rare...
+t640209	Toji : C'est bientôt l'grand jour...|Bon, j'ai à faire.|Salut.
+DLG_MG010.2	Toji aussi a ses soucis, on dirait.
+DLG_MG010.3	Il fait doux.
+t640211	Kensuke : J'ai croisé Asuka|en venant au collège.
+DLG_MG011.1	Asuka est donc venue aussi... ?
+t640210	Kensuke : Tu la laisses toute seule ?|Tu es sûr ?
+DLG_MG011.2	Moi aussi, j'ai envie d'être seul, parfois.
+DLG_MG011.3	Il n'y a que le temps qui passe, sans bruit.
+t640212	Kensuke : Salut,|Ikari !
+DLG_MG012.1	Tu es venu aussi, Kensuke ?
+t640213	Kensuke : Je fais ma ronde !|C'est le devoir d'un pilote de réserve.
+DLG_MG012.2	Il est plein d'énergie.
+DLG_MG012.3	Jusqu'à quand va durer cette chaleur... ?
+t640214	Kensuke : Tu as de la chance, Ikari.|Moi aussi, j'aimerais piloter une Eva !
+DLG_MG013.1	Il adore les machines, Kensuke.
+DLG_MG013.2	Il n'y a personne à la piscine non plus.
+DLG_MG014.1	C'est la dernière fois que je mange le pain de cette boulangerie.
+DLG_MG014.2	Le petit pain à la crème, ça se mange bien frais.
+DLG_MG014.3	Attention au pain à la mayonnaise, tout le monde n'aime pas ça.
+DLG_MG014.4	Le sandwich à la croquette, un trésor caché.
+DLG_MG014.5	Adieu, les pains de Kadoya...
+v17901	Nebukawa : Tes camarades|ont tous quitté la ville.
+v17902	Shinji : Ah bon...
+v17903	Nebukawa : Toi, tu restes ici, n'est-ce pas ?
+v17904	Shinji : Oui.
+v17905	Nebukawa : Tes parents sont pris par leurs recherches.|Ce doit être dur de garder la maison.
+v17906	Shinji : Ce n'est pas vraiment ça...
+v17907	Misato : Professeur...
+v17908	Nebukawa : Madame Katsuragi...
+v17909	Misato : Je prends Shinji Ikari|sous ma responsabilité.|Il vivra chez moi.
+v17910	Nebukawa : Bien.|Prenez soin de lui.
+v18001	Misato : C'est la dernière fois qu'on voit cet endroit.
+v18002	Shinji : C'est un peu|triste.
+v18003	Asuka : Qu'est-ce que vous mijotez, tous les deux ?
+v18004	Shinji : Asuka !|Tu nous guettais ?
+v18005	Misato : Aïe, aïe, aïe...
+v18006	Asuka : Il n'y a pas de « aïe » !
+v18006b	C'est injuste !
+v18006c	C'est du favoritisme !
+v18006d	+C'est un abus de pouvoir !

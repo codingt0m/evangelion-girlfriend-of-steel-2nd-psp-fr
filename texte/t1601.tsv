@@ -1,0 +1,91 @@
+MA004.1	Shin-Kichijoji~♪ Shin-Kichijoji~♪ Attention à la marche en descendant.
+MD001_loop.1	C'est la place de la gare.
+MD001_loop.2	Où est-ce que je vais ?
+MD013_loop.1	C'est le bloc 1-1.
+MD013_loop.2	Où est-ce que je vais ?
+MD014_loop.1	C'est le bloc 1-2.
+MD014_loop.2	Où est-ce que je vais ?
+MD015_loop.1	C'est le bloc 1-4.
+MD015_loop.2	Où est-ce que je vais ?
+MD016_loop.1	C'est l'entrée de la galerie Sun Road, bloc 2-2.
+MD016_loop.2	Où est-ce que je vais ?
+MD017_loop.1	C'est le bloc 2-3.
+MD017_loop.2	Où est-ce que je vais ?
+MD018_loop.1	C'est le bloc 3-2.
+MD018_loop.2	Où est-ce que je vais ?
+MD019_loop.1	C'est le bloc 3-3.
+MD019_loop.2	Où est-ce que je vais ?
+MD020_loop.1	C'est le bloc 4-3.
+MD020_loop.2	Où est-ce que je vais ?
+MD021_loop.1	C'est le bloc 5-1.
+MD021_loop.2	Où est-ce que je vais ?
+MD022_loop.1	C'est le bloc 5-3.
+MD022_loop.2	Où est-ce que je vais ?
+MD023_loop.1	C'est le bloc 5-4.
+MD023_loop.2	Où est-ce que je vais ?
+MD024_loop.1	C'est le bloc 6-2.
+MD024_loop.2	Où est-ce que je vais ?
+MD025_loop.1	C'est le bloc 6-3. On voit la boutique d'accessoires.
+MD025_loop.2	Il y a une boutique d'accessoires.
+MD025_loop.3	Où est-ce que je vais ?
+MD003_loop.1	Je suis devant le massif de fleurs.
+MD003_loop.2	Où est-ce que je vais ?
+MD004.1	C'est une boutique d'accessoires.
+MD005_loop.1	C'est le Big Apple Diner.
+MD005_loop.2	Où est-ce que je vais ?
+MD006_loop.1	C'est YU★ZAWAYA.
+MD006_loop.2	Où est-ce que je vais ?
+MD007_loop.1	C'est SAYYOU.
+MD007_loop.2	Où est-ce que je vais ?
+MD008_loop.1	C'est le parc d'Inokashira.
+MD008_loop.2	Où est-ce que je vais ?
+MD009_loop.1	Voici Yamano Musique.
+MD009_loop.2	Où est-ce que je vais ?
+MD010_loop.1	C'est BOOKSjb.co.
+MD010_loop.2	Où est-ce que je vais ?
+MD011_loop.1	C'est un fast-food.
+MD011_loop.2	Où est-ce que je vais ?
+MD012_loop.1	C'est LE NORD.
+MD012_loop.2	Où est-ce que je vais ?
+t160101	Asuka : La voilà !|C'est ici !
+t160102	Asuka : Je veux aller à la boutique d'accessoires.
+DLG_MD003.1	Euh, c'était où, déjà ?
+t160103	Toku : Tiens,|monsieur Shinji !|Soyez le bienvenu.|Vous prendrez un verre ?
+DLG_MD005_TALK.1	Je n'ai pas l'âge.
+DLG_MD006_TALK.1	Et si j'achetais de la laine pour tricoter un pull... ?
+DLG_MD007_TALK.1	On boit du lait ? Sluuurp...
+t160104	Asuka : À quoi tu penses ?!|M'emmener dans un parc tout sombre !
+DLG_MD008_TALK.1	On ne fait que passer, je te dis.
+DLG_MD009_TALK.1	Mon violoncelle m'attend à la maison.
+DLG_MD010_TALK.1	Les murs sont couverts d'autographes de grands mangakas.
+DLG_MD011_TALK.1	Asuka y a mangé tout à l'heure.
+DLG_MD012_TALK.1	Asuka a bu un milk-shake.
+t160105	Asuka : Je l'avais vue tout à l'heure !|Oh !
+DLG_TALK01.1	Désolé...
+t160106	Asuka : Mmmh !
+DLG_TALK01.2	J'ai dit pardon...
+DLG_TALK01.3	Asuka boude.
+t160107	Asuka : On ne fait que regarder, d'accord ?
+DLG_TALK01.4	Je veux bien, mais il faut d'abord trouver la boutique...
+t160108	Asuka : Je te montrerai les boucles d'oreilles sur moi.
+DLG_TALK01.5	On se perd, dans ce quartier commerçant...
+t160109	Asuka : Ça faisait longtemps|qu'on ne s'était pas promenés comme ça.
+DLG_TALK01.6	Mmm...
+t160110	Asuka : Tu n'es pas content ?
+DLG_TALK01.7	Je cherche la boutique, je te dis...
+t160111	Asuka : Grrr...
+DLG_TALK01.8	On va vite la trouver...
+v05201	Asuka : Tadam !
+v05202	Shinji : Tu t'es entièrement|changée !
+v05203	Asuka : Après le sport, il n'y a que ça.
+v05204	Shinji : Le sport...|On n'est pas au club...
+v05205	Asuka : Qu'est-ce que tu marmonnes ?
+v05206	Shinji : Ton uniforme va être tout froissé, au fond de ton sac.
+v05207	Asuka : Je m'en fiche !
+v05208	Asuka : Aaah,|que c'est bon !
+v05301	Asuka : Alors, qu'en dis-tu ?
+v05302	Shinji : Ça ne va pas à une enfant.
+v05303	Asuka : Je suis une adulte.
+v05304	Shinji : Tu crois... ?
+v05305	Asuka : C'est mignon, non ?
+v05306	Shinji : Oui...

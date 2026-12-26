@@ -1,0 +1,92 @@
+MA001.1	Institut de recheeerche~♪, Institut de recherche sur l'évolution artificielle~♪
+DensyaNori01Kichijoji.1	C'est la gare de Shin-Kichijoji.
+DensyaNori01Kichijoji.2	Nous prenons le train jusqu'à l'Institut de recherche sur l'évolution artificielle.
+monorail01.1	Vrooooooooooum !
+MN002_FIRST.1	C'est l'entrée principale de l'Institut de recherche sur l'évolution artificielle.
+t120301	Ritsuko : Vous en avez mis du temps, tous les deux.|Préparez-vous vite.
+t120302	Shinji : Je suis désolé.
+t120303	Ritsuko : Enfilez vos combinaisons|et rendez-vous à la gare de surface du funiculaire.
+t120304	Kaworu : Je t'ai causé des ennuis, on dirait, Shinji.
+t120305	Shinji : Ce n'est rien, Kaworu.
+t120306	Kaworu : Filons au vestiaire.
+MN002_loop.1	C'est l'entrée principale de l'Institut de recherche sur l'évolution artificielle.
+MN002_loop.2	J'ai accompagné Kaworu jusqu'à l'Institut.
+MN002_loop.3	Allons au vestiaire.
+t120307	Kaworu : Revenir au point de départ...|C'est une démarche qui mérite le respect.
+MN002_loop.4	Autrement dit, on s'est perdus.
+t120308	Kaworu : Et si nous rentrions ?|Une nouvelle histoire pourrait en naître.
+MN002_loop.5	On ne peut pas faire ça...
+MN002_loop.6	Où est-ce que je vais ?
+MN003_loop.1	C'est une allée de l'Institut.
+t120309	Kaworu : Je suivrai tes ordres.|L'obéissance aussi|est une forme d'amour.
+MN003_loop.2	De quel côté se trouve le vestiaire ?
+t120310	Kaworu : Se promener,|c'est bon|pour le moral|et pour la santé.
+MN003_loop.3	On cherche le vestiaire, mais on dirait surtout qu'on erre.
+MN003_loop.4	« Errer », c'est aussi se tromper, il paraît...
+t120311	Kaworu : Et si on allait au fond de la cour intérieure ?
+MN003_loop.5	C'est un indice ?
+MN003_loop.6	Le vestiaire...
+MN003_loop.7	Où est-ce que je vais ?
+MN004_loop.1	C'est la cour intérieure.
+t120312	Kaworu : Chercher en marchant|est aussi une forme de volupté.
+MN004_loop.2	De quel côté aller ?
+MN004_loop.3	Un vestiaire, en général, c'est à l'intérieur d'un bâtiment.
+MN004_loop.4	Où est-ce que je vais ?
+MN005_loop.1	C'est la salle de repos.
+MN005_loop.2	On se reposera quand on se sera changés.
+MN005_loop.3	C'est dans ce bâtiment ?
+MN005_loop.4	Où aller ?
+MN005_loop.5	Où est-ce que je vais ?
+MN008_loop.1	C'est un panneau d'affichage.
+MN008_loop.2	Aucun plan des lieux sur ce panneau non plus.
+t120313	Kaworu : On trouve parfois sur un panneau|une nouvelle lourde de sens.
+MN008_loop.3	Si seulement il y avait une nouvelle du vestiaire...
+MN008_loop.4	J'ai beau revenir, c'est toujours le même panneau.
+MN008_loop.5	Où est-ce que je vais ?
+MN006_loop.1	C'est le hangar géant.
+MN006_loop.2	Et si on se changeait ici ?
+t120314	Kaworu : Sous le soleil,|se mettre nus comme à notre naissance,|c'est bien ça ?
+MN006_loop.3	Cherchons plutôt le vestiaire.
+MN006_loop.4	J'adore les grands bâtiments !|... Enfin, je dis ça...
+MN006_loop.5	Ce hangar est toujours aussi fascinant.
+MN006_loop.6	Où est-ce que je vais ?
+MN010_loop.1	C'est la gare de surface du funiculaire.
+t120315	Ritsuko : Shinji,|on se change au vestiaire, et ensuite rassemblement ici.
+MN010_loop.2	Allons au vestiaire.
+MN010_loop.3	Le vestiaire est ailleurs.
+MN010_loop.4	Où est-ce que je vais ?
+MN011_loop.1	C'est la gare de surface du train-auto.
+MN011_loop.2	C'est la gare des trains qui transportent les voitures.
+MN011_loop.3	Le vestiaire est ailleurs.
+MN011_loop.4	Où est-ce que je vais ?
+MN012_loop.1	C'est le coin des distributeurs.
+t120316	Kaworu : Le vestiaire est juste au fond.
+MN012_loop.2	Un conseil d'ami, c'est précieux.
+t120317	Kaworu : Le vestiaire est juste au fond...
+MN012_loop.3	Merci.
+t120318	Kaworu : Le vestiaire est pourtant juste au fond...
+MN012_loop.4	D'accord.
+t120319	Kaworu : Le vestiaire est...
+MN012_loop.5	Oui...
+t120320	Kaworu : Le vesti...
+MN012_loop.6	...
+MN012_loop.7	Où est-ce que je vais ?
+MN013.1	C'est le vestiaire des garçons.
+MN014_loop.1	C'est le vestiaire des filles.
+MN014_loop.2	Je suis entré chez les filles.
+t120321	Kaworu : Tu commets une grave erreur.
+MN014_loop.3	Pardon, j'étais curieux...|Et puis, il n'y a personne.
+t120322	Kaworu : Allons vite nous changer|au vestiaire des garçons.
+MN014_loop.4	O... Oui, tu as raison.
+MN014_loop.5	Je me suis encore trompé.
+t120323	Kaworu : Si quelque chose te manque,|je suis là pour toi.
+MN014_loop.6	Sortons vite.
+MN014_loop.7	Kaworu : ...
+MN014_loop.8	......
+MN014_loop.9	Où est-ce que je vais ?
+v02901	Shinji : Cette combinaison est si fine|que j'ai l'impression de ne rien porter...
+v03001	Shinji : C'est plutôt classe...|Elle te va bien aussi, Kaworu.
+v03002	Kaworu : J'attendais ce moment depuis toujours.
+v03003	Kaworu : L'humain artificiel|Evangelion.
+v03004	Shinji : Ne me serre pas si fort,|j'étouffe.
+v03005	Kaworu : Allons,|partons.|Vers la grotte où dorment les anges.

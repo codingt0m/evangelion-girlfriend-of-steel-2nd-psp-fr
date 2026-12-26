@@ -1,0 +1,65 @@
+MM019_loop.1	700 mètres. Un chemin part sur la droite.
+MM019_loop.2	Où est-ce que je vais ?
+MM021_loop.1	800 mètres. On a beaucoup marché.
+MM021_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+t220614	Kensuke : C'est Shinji qui a voulu aller par là.
+MM019_a.1	Pardon... (C'est ma faute... ?)
+t220615	Ayanami : J'ai eu peur.
+t220616	Asuka : C'était dégoûtant.
+t220617	Kaworu : Autant de serpents d'un coup,|c'est plutôt sinistre.
+t220618	Asuka : Même un seul, c'est sinistre.
+MM019_a.2	Qu'est-ce qu'il y a, Toji ? Tu ne tiens pas en place.
+t220619	Toji : Ben...|c'est qu'j'ai|une envie pressante.
+t220620	Kaworu : Tiens ?|Le survêtement de Suzuhara est humide...|L'effet de la tension et de la peur, sans doute.
+MM019_a.3	On t'attend ici. Tu n'as qu'à y aller tout seul.
+t220621	Toji : Ah non,|m'laissez pas !
+t220622	Kensuke : C'est vrai,|si on fait pipi sur un serpent, il paraît que ça enfle.
+t220623	Toji : Ça, c'est les vers de terre.
+t220624	Ayanami : De quoi vous parlez ?
+MM019_a.4	Avançons.
+MM019_go_right.1	Il y a un chemin à droite, allons voir.
+t220601	Ayanami : Tu es sûr que ça va ?
+MM019_go_right.2	Fais-moi confiance !
+MM019_go_right.3	Ne retournons plus du côté des serpents.
+MM019_TALK.1	Un air tiède vient de la grotte de droite.
+MM019_TALK.2	Tout droit, ça descend profondément.
+MM020_a.1	...
+MM020_a.2	...
+MM020_a.3	Ouah !
+t220602	Asuka : Aaah ! Aaaaah !
+t220603	Ayanami : Qu... Qu'est-ce que c'est ?!
+t220604	Toji : D... Des serpents !
+t220605	Ayanami : Aaah, j'ai marché dessus !|C'est dégoûtant !
+t220606	Kaworu : Voici un serpent à sonnette.
+t220607	Kaworu : Et là, un cobra.|Son venin est mortel.
+t220608	Asuka : Qu'est-ce que ces bêtes font ici ?!
+t220609	Kaworu : Le python d'un de mes amis s'est échappé, paraît-il.|Il arrive qu'ils se reproduisent.
+MM020_a.4	Kaworu : Que les hommes sont égoïstes...
+t220610	Kensuke : Kaworu a des amis ?|Ah !|Il s'enroule autour de ma jambe !
+t220611	Toji : Ouah ! Y en a un dans mon pantalon !|Aïe ! Il a mordu ma chaussure !|J'vais mouriiir !|(Fuyons !)
+t220612	Asuka : Hé !|Ne m'abandonnez pas !
+MM020_a.5	Asuka ! Vite !
+t220613	Toji : Au s'cours !
+MM021_TALK.1	Un air humide nous colle à la peau.
+MM021_TALK.2	Ça sent comme dans une source chaude, comme un rot après un œuf dur.
+MM021_TALK.3	L'image du rot après un œuf dur était mal choisie. Pardon.
+MM021_TALK.4	La fédération japonaise de l'œuf dur va me gronder.
+MM021_TALK.5	Dire que les sources chaudes sentent l'œuf pourri, ça peut vexer les éleveurs de poules.
+MM021_TALK.6	La patronne d'une auberge thermale n'aimerait pas non plus l'« œuf pourri ».
+MM021_TALK.7	Le mieux serait peut-être de dire « une odeur de soufre ».
+MM021_TALK.8	Mais au fond, je n'ai jamais vraiment senti de soufre.
+MM021_TALK.9	Respirer du gaz sulfureux, c'est dangereux.
+MM021_TALK.10	Et si je disais franchement que ça sent le pet ?
+MM021_TALK.11	Non, pour une source chaude, la patronne de l'auberge ne serait pas d'accord.
+MM021_TALK.12	Disons simplement « une odeur de source chaude »...
+MM021_TALK.13	Une odeur de source chaude flotte dans l'air...|(Il manque quelque chose...)
+v08901	Shinji : On dirait quelqu'un qui grogne...
+v08902	Kaworu : Explorer :|braver le danger|pour découvrir un lieu|de ses propres yeux.
+v08903	Shinji : Qu'est-ce qu'il y a,|au bout ?
+v08904	Kaworu : Ton profil est adorable, Shinji.
+v08905	Shinji : Merci.|Toi aussi, tu es beau, Kaworu.
+v08906	Kaworu : Ton sourire...|On dirait un tournesol au milieu d'un pré.
+v08907	Shinji : ...
+v08908	Kaworu : J'ai envie de te serrer dans mes bras.
+v08909	Shinji : Non, arrête,|je me sens tout drôle...

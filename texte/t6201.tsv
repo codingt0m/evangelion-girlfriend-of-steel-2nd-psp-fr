@@ -1,0 +1,126 @@
+MQ005_loop.1	C'est la porte du GeoFront.
+MQ005_loop.2	Où est-ce que je vais ?
+MQ006_loop.1	C'est le couloir A-1.
+MQ006_loop.2	Où est-ce que je vais ?
+MQ007_loop.1	C'est le couloir B-1.
+MQ007_loop.2	Où est donc passée Asuka... ?
+MQ007_loop.3	Où est-ce que je vais ?
+MQ008_loop.1	C'est le couloir B-2.
+MQ008_loop.2	Menu aux raviolis chinois, 280 yens...
+MQ008_loop.3	Où est-ce que je vais ?
+MQ009_loop.1	Ce sont les bains.
+MQ009_loop.2	Où est-ce que je vais ?
+MQ010_loop.1	C'est l'infirmerie.
+MQ010_loop.2	Où est-ce que je vais ?
+MQ011_loop.1	C'est la cafétéria.
+MQ011_loop.2	Où est-ce que je vais ?
+MQ012_loop.1	Ce sont les toilettes.
+MQ012_loop.2	Où est-ce que je vais ?
+MQ013_loop.1	C'est l'escalator E-1.
+MQ013B_loop.1	C'est l'escalator E-1.
+MQ014_loop.1	C'est l'ascenseur V-1.
+MQ014_loop.2	Où est-ce que je vais ?
+MQ015_loop.1	C'est le couloir C-1.
+MQ015B_loop.1	C'est le couloir C-1.
+MQ016_loop.1	Ce sont les ascenseurs L-1.
+MQ016_loop.2	Où est-ce que je vais ?
+MQ017_loop.1	C'est le couloir C-2.
+MQ017B_loop.1	C'est le couloir C-2.
+MQ019_loop.1	Ce sont les ascenseurs L-2.
+MQ019_loop.2	Où est-ce que je vais ?
+MQ020_loop.1	C'est le coin des distributeurs.
+MQ020_loop.2	Où est-ce que je vais ?
+MQ021_loop.1	C'est le vestiaire.
+MQ021_loop.2	Où est-ce que je vais ?
+MQ023_loop.1	Ce sont les ascenseurs L-3.
+MQ023_loop.2	Où est-ce que je vais ?
+MQ024_loop.1	C'est le couloir G-4.
+MQ024B_loop.1	C'est le couloir G-4.
+MQ025_loop.1	C'est le laboratoire du professeur Akagi.
+MQ025_loop.2	Où est-ce que je vais ?
+MQ026_loop.1	C'est le centre de commandement.
+MQ026_loop.2	Où est-ce que je vais ?
+MQ032_loop.1	Ce sont les ascenseurs L-4.
+MQ032_loop.2	Où est-ce que je vais ?
+MQ033_loop.1	C'est le couloir.
+MQ033_loop.2	Où est-ce que je vais ?
+MQ034_loop.1	C'est la salle d'attente.
+MQ034_loop.2	Où est-ce que je vais ?
+MQ035_loop.1	C'est la cage de l'Eva-00.
+MQ035_loop.2	Où est-ce que je vais ?
+MQ036_loop.1	C'est la cage de l'Eva-01.
+MQ036_loop.2	Où est-ce que je vais ?
+MQ037.1	C'est la cage de l'Eva-02.
+MQ037.2	L'Eva-02 d'Asuka n'est plus là.
+MQ038_loop.1	C'est la cage de l'Eva-03.
+MQ038_loop.2	Où est-ce que je vais ?
+MQ039_loop.1	C'est la cage de l'Eva-05.
+MQ039_loop.2	Où est-ce que je vais ?
+MQ040_loop.1	Ce sont les ascenseurs L-5.
+MQ040_loop.2	Où est-ce que je vais ?
+MQ041_loop.1	C'est la salle pressurisée du dock de développement.
+MQ041_loop.2	Où est-ce que je vais ?
+MESSAGE_MQ005.1	C'est fermé, on ne peut pas sortir.
+MESSAGE_MQ005.2	Pourtant, c'est par là que tout le monde passe pour sortir...
+MESSAGE_MQ005.3	Je crois... qu'il y avait un autre passage vers la surface...
+MESSAGE_MQ006.1	Me voilà tout en haut.
+MESSAGE_MQ006.2	Cet étage est au niveau du sol du GeoFront.
+MESSAGE_MQ009.1	Les grands bains. Il y a de l'eau minérale, parfaite pour la fatigue.
+MESSAGE_MQ010.1	Mon cœur aussi aurait besoin de soins...
+MESSAGE_MQ011.1	C'est bon, le menu aux raviolis chinois ?
+MESSAGE_MQ011.2	C'est différent des gyozas à l'eau ?
+MESSAGE_MQ012.1	Merci d'économiser l'eau.
+MESSAGE_MQ016.1	L'étage le plus haut de l'ascenseur.
+MESSAGE_MQ019.1	Le vestiaire de cet étage ne sert plus, on dirait.
+MESSAGE_MQ020.1	Certains distributeurs avalent la pièce et ne rendent rien, comme une tirelire...
+MESSAGE_MQ021.1	Il n'y a personne.
+MESSAGE_MQ023.1	C'est l'étage du centre de commandement.
+MESSAGE_MQ025.1	Ritsuko n'est pas là, on dirait.
+MESSAGE_MQ026.1	Les opérateurs sont en pleine agitation.
+MESSAGE_MQ032.1	Et si je cherchais étage par étage ?
+MESSAGE_MQ033.1	Ayanami a provoqué Asuka, qui s'est mise en colère.
+MESSAGE_MQ033.2	Où est-elle partie ?
+MESSAGE_MQ033.3	Asuka est partie en boudant.
+MESSAGE_MQ033.4	Sans Asuka, s'il se passe quelque chose, on aura des ennuis.
+MESSAGE_MQ033.5	Cherchons Asuka.
+MESSAGE_MQ034.1	Asuka n'est pas revenue, on dirait.
+MESSAGE_MQ035.1	L'Eva-00, celle d'Ayanami.
+MESSAGE_MQ036.1	L'Eva-01, la mienne. J'ai l'impression qu'elle est vivante.
+MESSAGE_MQ038.1	Avec son masque, l'Eva-03 a l'air solide comme un engin de chantier.
+MESSAGE_MQ038.2	Il paraît qu'elle devient incontrôlable, parfois.
+MESSAGE_MQ038.3	Il paraît aussi qu'elle tient bien l'alcool.
+MESSAGE_MQ038.4	L'alcool, quand même, ce doit être une blague...
+MESSAGE_MQ039.1	L'Eva-05 a une tête effrayante.
+MESSAGE_MQ039.2	À l'aquarium, j'ai vu des bêtes qui vivent dans les lacs des grottes. Toutes lisses, comme l'Eva-05.
+MESSAGE_MQ039.3	Avec de tout petits yeux, comme un requin...
+MESSAGE_MQ040.1	C'est l'étage de la salle pressurisée.
+MESSAGE_MQ040.2	Dans la salle pressurisée, la pression fait mal aux oreilles.
+MESSAGE_MQ040.3	C'est l'étage le plus bas, on sent bien l'humidité.
+MESSAGE_MQ041.1	La porte est fermée, elle n'a pas l'air de vouloir s'ouvrir.
+MESSAGE_MQ041.2	La porte est bien verrouillée. On prépare un lancement ?
+c171_GAMEOVER.1	C'est le champ de pastèques de Kaji.
+v17101	Asuka : Yaaah ! Coup de pied retourné !
+v17101.2	Asuka : Yaaah !|Coup de pied retourné !
+v17101b	Je ne perdrai pas !
+v17102	Shinji : Asuka, ne te fâche pas !
+v17103	Asuka : Viens te battre !
+v17104	Shinji : Je te demande pardon pour tout à l'heure !
+v17105	Asuka : Yaaah ! Projection en cercle !
+v17201	Shinji : Aaah ! Qu'est-ce que tu fais ?!
+v17202	Shinji : Aïe... Un point pour elle...
+v17301	Maya : Ritsuko n'est pas là,|c'est moi|qui vais t'examiner.
+v17302	Shinji : Merci,|Maya.
+v17303	Maya : Vous avez de l'énergie,|tous les deux.
+v17304	Shinji : C'est Asuka qui exagère.
+v17305	Asuka : Et toi, tu devrais t'entraîner un peu plus !
+v17306	Kaji : Bonjour !|À qui est ce gros trou, dans le GeoFront ?
+v17307	Asuka : Kaji !|Vous êtes venu ?!
+v17308	Shinji : Ce trou,|c'est là où je suis tombé|quand Asuka m'a envoyé en l'air.
+v17309	Asuka : Shinji, tais-toi !
+v17310	Maya : Kaji...
+v17311	Kaji : Oh,|un nouveau visage !
+v17312	Maya : Merci beaucoup|pour l'autre jour.
+v17313	Kaji : C'était peut-être|un peu fort ?
+v17314	Maya : Moi, j'aime bien|ce genre de choses.
+v17315	Shinji : Une conversation d'adultes...|De quoi ils parlent ?
+v17316	Asuka : Nous,|on s'en va !

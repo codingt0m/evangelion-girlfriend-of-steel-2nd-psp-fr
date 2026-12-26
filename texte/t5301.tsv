@@ -1,0 +1,39 @@
+MF002.1	C'est le parc de l'avenue de la gare.
+MF004.1	C'est la supérette.
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Sous ce ciel étoilé, Ayanami attend toute seule.
+MF005_loop.3	Où est-ce que je vais ?
+MF005_2.1	Ayanami m'attend à la gare.
+MF006.1	Le carrefour où Ayanami m'est rentrée dedans...
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Ayanami m'attend à la gare.
+ME001_loop.3	Où est-ce que je vais ?
+t530101	Toku : Bonsoir, monsieur Shinji.
+TOKUSAN01.1	Bonsoir.
+t530102	Toku : Je vais vous apprendre une bonne chose.
+TOKUSAN01.2	Quoi donc ?
+t530103	Toku : Pour gagner le cœur d'une femme,|il faut toujours aller de l'avant.
+TOKUSAN01.3	Ah, d'accord.
+t530104	Toku : Quel beau ciel étoilé, ce soir encore.|Sur ce, je vous laisse...
+TOKUSAN01.4	Oui...
+v14501	Shinji : Je sors un moment.
+v14502	Asuka : Reviens vite.
+v14601	Shinji : Aller voir Ayanami en pleine nuit...|Qu'est-ce qui me prend ?
+v14701	Ayanami : Pardon|de t'avoir fait venir.
+v14702	Shinji : Ayanami...
+v14702b	Shinji : Tu es jolie.
+v14703	Ayanami : Je voulais te montrer|cette robe.
+v14704	Shinji : Ton appel m'a fait plaisir.|J'ai cru que je rêvais.
+v14705	Ayanami : Merci.|Ça me rassure.
+v14706	Shinji : Tu rentres déjà ?
+v14707	Ayanami : Et toi ?
+v14708	Shinji : En fait...|j'étais avec Asuka, tout à l'heure.
+v14709	Ayanami : Ah bon...
+v14709b	Ça me fait...|un peu mal.
+v14710	Shinji : Pour tout te dire...|elle m'attend encore à la maison.
+v14711	Ayanami : Être seule avec toi, comme ça...|Ce sera peut-être|la dernière fois...
+choix1	Vers la gare
+choix2	Vers la ville
+choix3	Vers la gare|Vers le collège
+choix4	Vers la gare
+choix5	Rentrer retrouver Asuka|Partir avec Ayanami

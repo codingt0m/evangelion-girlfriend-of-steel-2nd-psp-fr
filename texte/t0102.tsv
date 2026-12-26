@@ -1,0 +1,29 @@
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Où est-ce que je vais ?
+ME002_loop.1	C'est l'entrée.
+ME002_loop.2	Où est-ce que je vais ?
+ME003_loop.1	C'est la salle à manger.
+ME003_loop.2	Tout est bien rangé.
+ME003_loop.3	Où est-ce que je vais ?
+ME004_loop.1	C'est le salon.
+ME004_loop.2	Est-ce que je parle à maman ?
+ME004_loop.3	Où est-ce que je vais ?
+ME005_loop.1	Je suis devant ma chambre.
+ME005_loop.2	Derrière la porte coulissante, c'est ma chambre.
+ME005_loop.3	Où est-ce que je vais ?
+ME006_loop.1	Voici ma chambre.
+ME006_loop.2	Où est-ce que je vais ?
+ME007_loop.1	C'est la salle de bains.
+ME007_loop.2	Où est-ce que je vais ?
+ME001_TALK.1	C'est ici que j'habite : la résidence Confort 17.
+ME001_TALK02.1	C'est le début d'après-midi. Le ciel est dégagé au-dessus de Neo Tokyo-3.
+ME002_TALK.1	Ça me rend nostalgique...
+ME006_TALK.1	À cause de ce lit, je suis toujours en retard.
+ME007_TALK.1	Ça sent le savon.
+v00601	Shinji : Que je porte cette tenue,|ça te fait quoi ?
+v00602	Yui : Personne ne sait|de quoi notre avenir sera fait.|Cette combinaison,|c'est un espoir pour demain.
+v00603	Shinji : Et moi,|je vais piloter quoi ?
+v00604	Yui : Un être humain.
+v00605	Shinji : Un être humain ?
+v00606	Yui : Autrefois,|un ordinateur remplissait tout un bâtiment.|Eh bien, les humains que nous créons|sont très grands, eux aussi.
+v00701	Shinji : L'humain artificiel, Evangelion...

@@ -1,0 +1,65 @@
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+t110801	Shinji : Je sens une présence...
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+DLG_MG002.1	Il faut que je me change.
+DLG_MG003.1	Ritsuko, elle fait vraiment femme adulte.
+DLG_MG003.2	Elle m'a posé plein de questions et a tout noté. Je suis un sujet d'expérience ou quoi ?
+DLG_MG003.3	La déléguée vient par ici.
+DLG_MG003.4	La salle de musique...
+DLG_MG003_TALK02.1	On se change en salle de musique, alors.
+DLG_MG003_TALK02.2	Ma tenue de sport...
+DLG_MG003_TALK02.3	Je vais mettre ma tenue de sport en salle de musique.
+DLG_MG004.1	La cuisine des nobles, c'est la cuisine française.
+DLG_MG004.2	Il paraît qu'on ne mange pas pareil à Paris et dans le Midi.
+DLG_MG004.3	Le Midi est proche de l'Italie, alors la cuisine s'y ressemble.
+DLG_MG004.4	Bouteille aux épaules carrées : bordeaux rouge. Corsé et tannique.
+DLG_MG004.5	Bouteille aux épaules tombantes : bourgogne blanc. Fruité et frais.
+DLG_MG004.6	Les vins italiens sont réputés, mais le classement français est strict et fait autorité.
+DLG_MG004.7	Les grands pays du football sont souvent des pays de vin.
+DLG_MG004.8	Je ne bois pas d'alcool, le vin rouge, c'est pour la cuisine. Je suis au collège, quand même...
+DLG_MG005.1	Les œuvres des grands écrivains me parlent.
+DLG_MG005.2	Oh, les livres me parlent.
+DLG_MG005.3	« Emprunte-moi ! Emprunte-moi ! »
+DLG_MG005.4	À la bibliothèque près de chez moi, c'est cinq livres pour deux semaines.
+DLG_MG005.5	Certaines bibliothèques ferment le lundi, d'autres le vendredi.
+DLG_MG005.6	Il y a des livres d'histoire, et des romans en présentation.
+DLG_MG005.7	Les vieux albums photo en noir et blanc débordent des étagères.
+DLG_MG005.8	Un livre de photos de lieux abandonnés, je ne peux pas m'empêcher de le feuilleter.
+DLG_MG007.1	On entre en salle des profs comme on veut. Quel collège libre !
+DLG_MG008.1	Je pourrais aussi me changer ici.
+DLG_MG009.1	Pour trouver ma tenue de sport...
+DLG_MG010.1	Et si je me changeais au soleil ?
+DLG_MG010.2	On me verrait depuis la cour.
+t110802	Hikari : Ikari,|on a sport, maintenant.
+D1108_001.1	Ah oui, j'avais complètement oublié !
+D1108_001.2	(Première nouvelle...)
+t110803	Hikari : Les garçons se changent en salle de musique.
+t110804	Kensuke : Salut,|Ikari !
+D1108_002.1	On se change en salle de musique, c'est ça ?
+t110805	Kensuke : Sans ta tenue de sport, tu ne vas pas pouvoir te changer.
+D1108_002.2	C'est vrai,|je n'ai rien pris.
+t110806	Kensuke : Va la chercher en classe.
+D1108_002.3	En classe...
+t110807	Toji : Oh, Ikari !|J't'ai cherché partout !
+D1108_003.1	Toji, tu es toujours en survêtement, tu n'as pas besoin de te changer.
+t110808	Toji : Les filles se changent en classe,|alors j't'ai apporté ta tenue.
+D1108_003.2	Merci,|tu me sauves.
+t110809	Toji : Allez, va t'changer.
+D1108_003.3	Allez, je vais m'changer.
+t110810	Kensuke : Tu as ta tenue ?|On t'attend dans la cour.
+D1108_004.1	D'accord.
+choix1	Essayer d'entrer|Laisser tomber

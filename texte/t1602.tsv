@@ -1,0 +1,93 @@
+MF001_loop.1	C'est la gare de Sengokubara, devant les portillons.
+MF001_loop.2	Où est-ce que je vais ?
+MF002_loop.1	C'est le parc de l'avenue de la gare.
+MF002_loop.2	Où est-ce que je vais ?
+MF003_loop.1	C'est la passerelle.
+MF003_loop.2	Où est-ce que je vais ?
+MF004_loop.1	C'est la supérette.
+MF004_loop.2	Où est-ce que je vais ?
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Où est-ce que je vais ?
+t160201	Asuka : Shinji,|on va regarder la télé chez toi !
+DLG_MF001_TALK.1	Eh oui,|Asuka vient tuer le temps chez moi.
+DLG_MF001_TALK.2	Et pour cause :|on se connaît depuis l'enfance...
+DLG_MF001_TALK.3	Rentrons vite.
+DLG_MF001_TALK.4	Je te l'ai déjà dit.
+DLG_MF001_TALK.5	Ça va, j'ai compris...
+DLG_MF001_TALK.6	Oh, ça suffit...
+DLG_MF001_TALK.7	Oui, oui...
+DLG_MF001_TALK.8	...
+DLG_MF001_TALK.9	Il y a d'autres bons moments plus loin...
+DLG_MF001_TALK.10	De bons moments, avec les voix en chair et en os...
+DLG_MF001_TALK.11	En chair, mais pas celle qu'on mange.
+DLG_MF001_TALK.12	Ce sont de vraies voix enregistrées.
+DLG_MF001_TALK.13	Allez, on avance.
+DLG_MF001_TALK.14	...
+DLG_MF002_TALK.1	Sengokubara, c'est tout droit, c'est facile...
+DLG_MF002_TALK.2	Rentrons.
+DLG_MF002_TALK.3	Rentrons vite.
+DLG_MF002_TALK.4	Rentrons en douce.
+DLG_MF002_TALK.5	Rentrons sans tarder.
+DLG_MF002_TALK.6	Rentrons d'urgence.
+DLG_MF002_TALK.7	Prenons le chemin du retour.
+DLG_MF002_TALK.8	Regagnons nos pénates.
+DLG_MF002_TALK.9	Les grenouilles chantent, il est temps de rentrer.
+DLG_MF002_TALK.10	Coâ, coâ...
+DLG_MF002_TALK.11	Coâ-burps...
+DLG_MF002_TALK.12	...
+DLG_MF003_TALK.1	Ce trajet est bien monotone, pour un jeu d'aventure...
+t160202	Asuka : Qu'est-ce que tu marmonnes|dans ton coin ?
+DLG_MF003_TALK.2	Gna gna gna...
+t160203	Asuka : Il y a du jus de fruits dans ton frigo.|Rentrons vite !
+DLG_MF004_TALK.1	Comment sait-elle ce qu'il y a dans mon frigo... ?
+DLG_MF004_TALK.2	Il y a aussi du pâté de poisson d'Odawara...
+DLG_MF004_TALK.3	Du wasabi mariné d'Izu...
+DLG_MF004_TALK.4	Des brioches des sources chaudes de Yumoto...
+DLG_MF004_TALK.5	Des cartes postales de Hakone...
+DLG_MF004_TALK.6	Une boîte en marqueterie de Hakone...
+DLG_MF004_TALK.7	Ah non, ça, ce n'est pas dans le frigo...
+t160204	Asuka : Enfin presque arrivés !|On a beaucoup marché, aujourd'hui.
+DLG_MF005.1	J'ai beau la connaître depuis tout petit,|être seul avec elle à la maison, ça m'intimide...
+v05501	Les mers s'étaient évaporées.|Les forêts avaient brûlé.
+c055.1	L'humanité|s'était réfugiée sous terre.
+c055.2	Il ne restait de l'eau et de l'air|que pour 365 jours.
+c055.3	Okita se dit alors :
+c055.4	« Partons vers cette étoile... »
+v05502	Kosaku,|pour nous,|c'est la fin.
+v05503	Aiko,|garde espoir !
+v05504	Tu es chef de service chez Hatsushiba,|et moi, hôtesse à Ginza.
+v05505	Je me vengerai de cette société de chefs !
+v05506	Aujourd'hui,|nous vous présentons|la perche à linge universelle|PV-7 !
+c055.7	Dites adieu à vos vieilles perches à linge !
+c055.8	Grâce au titane, un alliage venu de l'espace,|elle porte jusqu'à trois matelas|ou cinq couettes !
+v05507	Asuka : Pfff...|Je n'ai plus rien à faire, moi.
+v05508	Asuka : Dis,|tu fais quoi ?
+v05509	Shinji : Un jeu d'aventure...
+v05510	Asuka : C'est bien ?
+v05511	Shinji : Tais-toi un peu, s'il te plaît.
+v05512	Asuka : Je m'ennuie.
+v05513	Asuka : Dis, dis...
+v05514	Shinji : Ne me dérange pas.
+v05515	Asuka : Ah !|Il y a une fille à l'écran !|C'est nul ! Prends ça !
+v05516	Shinji : Hé !|Ne touche pas au clavier !
+v05517	Asuka : Et ça !
+v05518	Shinji : Aaah !|Ma sauvegarde...
+v05519	Asuka : Je vais t'apprendre, moi.
+v05601	Asuka : C'est ça, une vraie fille !
+v05602	Shinji : Hein... ?
+v05603	Asuka : Alors ?
+v05604	Shinji : Oui...
+v05605	Asuka : Dans six ans,|tu seras un adulte, toi aussi.
+v05606	Shinji : Et alors ?
+v05607	Asuka : Quand on sera adultes,|on ne pourra plus chahuter comme ça.
+v05608	Shinji : Hé, ça chatouille !
+v05609	Asuka : Un garçon de quatorze ans...|Hé hé hé !
+v05610	Shinji : Aaah !|Non !|Arrête, je te dis !
+v05611	Asuka : Oh, ho, ho, ho, ho !
+v05612	Shinji : Maman est rentrée !
+v05613	Asuka : Et hop !
+v05703	Yui : Shinji, tu es là ?
+v05704	Asuka : Oui !
+v05705	Shinji : Bonsoir, maman.
+v05706	Yui : Bonsoir, Shinji.
+v05707	Asuka : Je m'en allais !|Bonne nuit !

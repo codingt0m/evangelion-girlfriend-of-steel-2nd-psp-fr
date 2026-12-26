@@ -1,0 +1,110 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001.1	Je vais parler à tout le monde avant de partir.
+DLG_MG002.1	On n'a qu'à y aller tous ensemble,|mais Asuka ne voudra jamais.
+DLG_MG003.1	Asuka me parle d'un air joyeux.
+DLG_MG003.2	Je devrais aussi parler à Kaworu et à Ayanami.
+DLG_MG003_TALK02.1	Le couloir après les cours. Je suis tout seul.
+DLG_MG004.1	Voilà la déléguée.
+DLG_MG004.2	La déléguée s'inquiète pour Toji.
+DLG_MG004.3	Une salle de cuisine très familiale.
+DLG_MG005.1	Les livres sur l'évolution, c'est de la science ou de la philosophie... ?
+DLG_MG005.2	Tout en haut, la théorie de la sélection naturelle, racontée par un savant aristocrate.
+DLG_MG005.3	Au milieu, la théorie de l'évolution par mutations.
+DLG_MG005.4	J'en prends un et je le feuillette...
+DLG_MG005.5	Je n'y comprends pas grand-chose...
+DLG_MG005.6	Un homme apparaît dans l'ombre du naturaliste.
+DLG_MG005.7	Pourquoi cet explorateur optimiste a-t-il disparu dans l'oubli... ?
+DLG_MG005.8	Ce livre explique l'évolution en bande dessinée, c'est très clair.
+DLG_MG005.9	Avec un peu de satire sociale, on se laisse prendre.
+DLG_MG005.10	Il raconte avec humour le quotidien d'un employé de bureau.
+DLG_MG005.11	« L'Évolution en zéro litre »...
+DLG_MG005.12	Une rangée de livres sur l'évolution.
+DLG_MG006.1	Les cours sont finis.
+DLG_MG007.1	Le professeur Nebukawa vient me parler.
+DLG_MG007.2	C'est vrai, je verrai aussi Misato à l'Institut.
+DLG_MG007.3	Misato est partie à l'Institut.
+DLG_MG008.1	Les bandages lui iraient bien, à cette fille. Et elle compte sur moi.
+DLG_MG008.2	Est-ce que je dois m'en réjouir... ?
+DLG_MG008.3	Voilà les bandages, en cas de blessure.
+DLG_MG008.4	Mon cœur aussi aurait besoin d'un bandage.
+DLG_MG009.1	Kaworu n'est pas là.
+DLG_MG009.2	Je pensais le trouver ici...
+DLG_MG009.3	La musique allège les poids du cœur.
+DLG_MG009.4	Cette partition parle d'un amour au bord de la mer.
+DLG_MG009.5	C'est un groupe célèbre, les stars du Sud.
+DLG_MG009.6	C'est beau, la musique.
+DLG_MG010.1	Le cours de sport est fini, on sort tôt aujourd'hui.
+DLG_MG010.2	Je monte sur le toit pour sécher ma sueur.
+DLG_MG010.3	D'ici à l'Institut, il y a quinze minutes de train.
+DLG_MG010.4	C'est à moi de décider avec qui j'y vais.
+DLG_MG010.5	Vue d'ici, la ville est floue, on dirait une maquette.
+DLG_MG011.1	Le soleil tape.
+DLG_MG011.2	À rester trop longtemps au soleil, je vais tourner de l'œil.
+DLG_MG011.3	Il paraît que le soleil est bon pour les os.
+DLG_MG012.1	La cour après les cours. Il reste quelques élèves.
+DLG_MG013.1	C'est Kaworu qui arrive.
+DLG_MG013.2	Il a l'air d'attendre beaucoup de moi...|Que faire... ?
+DLG_MG013.3	Un vent d'été passe sur l'eau.
+DLG_MG014.1	Le sandwich à la croquette : du pain au lait, du chou émincé, une demi-croquette et de la sauce.
+DLG_MG014.2	Mangeons un sandwich à la croquette.
+DLG_MG014.3	Crounch, crounch, miam, miam...
+DLG_MG014.4	J'en prends un deuxième !
+DLG_MG014.5	Crounch, crounch, miam...
+DLG_MG014.6	Crounch, crounch, scrouitch... Gloups... Glp...
+DLG_MG014.7	Et un troisième !
+DLG_MG014.8	Crounch, crounch, crounch, mioum, mioum...
+DLG_MG014.9	Crounch... Crounch... Mioum... Mioum...
+DLG_MG014.10	Scrouitch... Mmmf... Gloups... Gloups...
+DLG_MG014.11	Beurk...
+DLG_MG014.12	Je ne peux plus avaler un seul sandwich à la croquette...
+t111001	Nebukawa : Madame Katsuragi|est partie à l'Institut.
+D1110_ROKYOSHI_01.1	Misato est à l'Institut... ?
+t111002	Hikari : Je ne trouve pas Suzuhara.|Tu sais où il est ?
+D1110_HIKARI_01.1	Tu t'inquiètes pour Toji ?
+t111003	Hikari : Il a parlé de l'Institut,|il est peut-être parti tout seul...
+D1110_HIKARI_01.2	Alors Toji est convoqué, lui aussi.
+t111004	Asuka : On va à l'Institut ensemble, hein ?
+D1110_ASUKA_01.1	Kaworu et Ayanami me l'ont proposé aussi.
+t111005	Asuka : Quoi ?|Avec cette nouvelle ?|Jamais de la vie !
+D1110_ASUKA_01.2	Je suis bien embêté...
+t111006	Asuka : On y va rien que tous les deux, en amoureux !|C'est compris ?
+D1110_ASUKA_01.3	Vos désirs sont des ordres, princesse.|Votre prince vous conduira où vous voudrez...|Je plaisante...
+t111007	Ayanami : Ikari !
+D1110_REI_01.1	Tu m'as fait peur...|Ah, c'est toi, Ayanami.
+t111008	Ayanami : J'ai hâte de voir|cet Institut de recherche|sur l'évolution artificielle !
+D1110_REI_01.2	Pas besoin de t'expliquer.|C'est plutôt à toi de me renseigner.
+t111009	Ayanami : On y va ensemble, hein !
+D1110_REI_01.3	Pauvre de moi...
+t111010	Kaworu : Même mélancolique,|tu es adorable.
+D1110_KAWORU_01.1	Hein... ?|Voyons, Kaworu...
+t111011	Kaworu : Marcher jusqu'à l'Institut,|rien que nous deux, Shinji.|Quelle belle amitié.
+D1110_KAWORU_01.2	Oui, c'est vrai...
+c025.1	Asuka, Ayanami, Kaworu...|Avec qui vais-je aller à l'Institut ?
+choix1	Avec Asuka|Avec Ayanami|Avec Kaworu

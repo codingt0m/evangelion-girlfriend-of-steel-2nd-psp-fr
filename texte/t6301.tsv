@@ -1,0 +1,107 @@
+MQ006.1	C'est le couloir A-1.
+MQ013_loop.1	C'est l'escalator E-1.
+MQ013B_loop.1	C'est l'escalator E-1.
+MQ014_loop.1	C'est l'ascenseur V-1.
+MQ014_loop.2	Où est-ce que je vais ?
+MQ015_loop.1	C'est le couloir C-1.
+MQ015B_loop.1	C'est le couloir C-1.
+MQ016_loop.1	Ce sont les ascenseurs L-1.
+MQ016_loop.2	Où est-ce que je vais ?
+MQ017_loop.1	C'est le couloir C-2.
+MQ017_loop.2	Au bout, il y a...
+MQ017B_loop.1	C'est le couloir C-2.
+MQ017B_loop.2	Cette année encore, les pastèques ont bien donné.
+MQ017B_loop.3	Et l'an dernier, au fait ?
+MQ018_loop.1	C'est le champ de pastèques de Kaji.
+MQ018_loop.2	Où est-ce que je vais ?
+MQ019_loop.1	Ce sont les ascenseurs L-2.
+MQ019_loop.2	Où est-ce que je vais ?
+MQ020_loop.1	C'est le coin des distributeurs.
+MQ020_loop.2	Où est-ce que je vais ?
+MQ021_loop.1	C'est le vestiaire.
+MQ021_loop.2	Où est-ce que je vais ?
+MQ023_loop.1	Ce sont les ascenseurs L-3.
+MQ023_loop.2	Où est-ce que je vais ?
+MQ024_loop.1	C'est le couloir G-4.
+MQ024B_loop.1	C'est le couloir G-4.
+MQ025_loop.1	C'est le laboratoire du professeur Akagi.
+MQ025_loop.2	Où est-ce que je vais ?
+MQ026_loop.1	C'est le centre de commandement.
+MQ026_loop.2	Où est-ce que je vais ?
+MQ032_loop.1	Ce sont les ascenseurs L-4.
+MQ032_loop.2	Où est-ce que je vais ?
+MQ033_loop.1	C'est le couloir.
+MQ033_loop.2	Où est-ce que je vais ?
+MQ034_loop.1	C'est la salle d'attente.
+MQ034_loop.2	Où est-ce que je vais ?
+MQ035_loop.1	C'est la cage de l'Eva-00.
+MQ035_loop.2	Où est-ce que je vais ?
+MQ036_loop.1	C'est la cage de l'Eva-01.
+MQ036_loop.2	Où est-ce que je vais ?
+MQ037_loop.1	C'est la cage de l'Eva-02.
+MQ037_loop.2	Où est-ce que je vais ?
+MQ038_loop.1	C'est la cage de l'Eva-03.
+MQ038_loop.2	Où est-ce que je vais ?
+MQ039_loop.1	C'est la cage de l'Eva-05.
+MQ039_loop.2	Où est-ce que je vais ?
+MQ040_loop.1	Ce sont les ascenseurs L-5.
+MQ040_loop.2	Où est-ce que je vais ?
+MQ041_loop.1	C'est la salle pressurisée du dock de développement.
+MQ041_loop.2	Où est-ce que je vais ?
+MESSAGE_MQ016.1	L'étage le plus haut de l'ascenseur.
+t630101	Kaji : Tiens, Shinji !
+t630102	Shinji : Bonjour, Kaji.|La récolte est bonne, cette année encore.
+t630103	Kaji : Quand je vois d'aussi belles pastèques,|j'ai envie d'un grand frigo.
+t630104	Shinji : Mais|changer de frigo|juste pour des pastèques,|c'est un peu du gâchis.
+t630105	Kaji : Tu t'inquiètes pour un célibataire comme moi ?|Tu es gentil, Shinji.
+t630106	Shinji : Et si vous les coupiez en huit,|avec un film plastique,|avant de les mettre au frigo ?
+t630107	Kaji : Bien vu, mon petit Shinji !|Quel esprit !
+t630108	Shinji : Oh, ce n'est rien.
+MESSAGE_MQ018.1	Kaji et moi, nous avons longuement parlé de pastèques.
+MESSAGE_MQ019.1	Il y a aussi un vestiaire à cet étage. Il ne sert pas beaucoup, on dirait.
+MESSAGE_MQ020.1	Un gobelet ou une canette de café... ? J'hésite...
+MESSAGE_MQ021.1	Ce vestiaire me rappelle quelque chose...
+MESSAGE_MQ023.1	C'est l'étage du centre de commandement.
+MESSAGE_MQ025.1	Ritsuko n'est pas là, on dirait.
+t630109	Fuyutsuki : Ces huîtres frites|manquent de fraîcheur.
+t630110	Gendo : Tu es bien exigeant|pour la nourriture, professeur.
+t630111	Fuyutsuki : Si de mauvaises huîtres|compromettaient l'opération,|on douterait de mes compétences.
+t630112	Gendo : Moi, je les aime.|Bien grasses,|bien enrobées.|Avec une bière, c'est parfait.
+t630113	Fuyutsuki : L'orgueil précède la chute.|Pour ma part,|je prendrai plutôt le poisson grillé au miso.
+t630114	Gendo : Dans ce cas, je mangerai tes huîtres.
+MESSAGE_MQ026.1	J'ai découvert un côté inattendu de papa. Si je lui parle maintenant, on s'entendra peut-être mieux.
+MESSAGE_MQ032.1	Et si je me promenais ?
+MESSAGE_MQ033.1	Pour revenir à la surface, il suffit de monter.
+MESSAGE_MQ033.2	Et pour voir le centre de commandement, il suffit d'aller à cet étage.
+MESSAGE_MQ033.3	Où aller ?
+MESSAGE_MQ034.1	Quartier libre, ça veut dire qu'on fait ce qu'on veut.
+MESSAGE_MQ034.2	Où aller ?
+MESSAGE_MQ035.1	L'Eva-00, celle d'Ayanami.
+MESSAGE_MQ036.1	L'Eva-01, la mienne. J'ai l'impression qu'elle est vivante.
+MESSAGE_MQ037.1	L'Eva-02, celle d'Asuka.
+MESSAGE_MQ038.1	La fameuse Eva-03. Sa jumelle, l'Eva-04, s'est volatilisée dans un laboratoire américain.
+MESSAGE_MQ038.2	Un accident pendant une expérience, paraît-il.
+MESSAGE_MQ038.3	Il paraît que l'Eva-03 est très agressive.
+MESSAGE_MQ038.4	Elle va bien à Toji...
+MESSAGE_MQ039.1	L'Eva-05, toute blanche.
+MESSAGE_MQ039.2	Tout ce blanc, ça doit être dur à laver.
+MESSAGE_MQ039.3	Il paraît qu'il existe une cire spéciale pour peinture blanche.
+MESSAGE_MQ039.4	Il y avait autrefois une camionnette blanche, la « Tamezene ».
+MESSAGE_MQ039.5	À force de rouler, elle était devenue couleur crème.
+MESSAGE_MQ040.1	C'est l'étage de la salle pressurisée.
+MESSAGE_MQ040.2	Dans la salle pressurisée, la pression fait mal aux oreilles.
+MESSAGE_MQ040.3	C'est l'étage le plus bas, on sent bien l'humidité.
+MESSAGE_MQ041.1	La porte est fermée, elle n'a pas l'air de vouloir s'ouvrir.
+MESSAGE_MQ041.2	La porte est bien verrouillée. On prépare un lancement ?
+v17601	Ayanami : Ils sont tous partis.
+v17602	Shinji : Arrête de provoquer Asuka.
+v17603	Ayanami : C'est ton attitude qui l'a énervée.
+v17604	Shinji : Mon attitude ?
+v17605	Misato : Tiens, où sont les autres ?
+v17606	Shinji : Ils sont partis prendre l'air.
+v17607	Misato : Aïe, aïe, aïe...|Ça manque de sérieux, tout ça.
+v17608	Shinji : Je vais les chercher.
+v17609	Misato : Laisse, l'alerte est levée.|Rendez-vous dans 48 heures.|L'opération commence dans 72 heures.|D'ici là, quartier libre !
+v18301	Ayanami : Ikari,|on va au parc,|tous les deux ?
+v18302	Shinji : Qu'est-ce qui te prend,|tout à coup ?
+choix1	Leur parler|Repartir

@@ -1,0 +1,130 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003.1	C'est le couloir.
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+MF001_loop.1	C'est la gare de Sengokubara, devant les portillons.
+MF001_loop.2	Où est-ce que je vais ?
+MF002_loop.1	C'est le parc de l'avenue de la gare.
+MF002_loop.2	Où est-ce que je vais ?
+MF003_loop.1	C'est la passerelle.
+MF003_loop.2	Où est-ce que je vais ?
+MF004_loop.1	C'est la supérette.
+MF004_loop.2	Où est-ce que je vais ?
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Où est-ce que je vais ?
+MF006_loop.1	C'est le carrefour.
+MF006_loop.2	Où est-ce que je vais ?
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Où est-ce que je vais ?
+monorail01.1	Vrooooooooooum !
+t130101	Nebukawa : Il paraît que les trains sont bondés|à la sortie des cours.|Vous feriez bien de partir tôt.
+DLG_ROKYOSHI_01.1	Oui.
+t130102	Nebukawa : En voyage, un compagnon ;|dans la vie, de la bonté.
+DLG_ROKYOSHI_01.2	Un compagnon...|C'est moi, ça ?
+t130103	Hikari : Tu t'entends bien|avec Ayanami, dis donc.
+DLG_HIKARI_01.1	Disons qu'elle ne m'a pas laissé le choix...
+t130104	Ayanami : C'est pour le travail,|ne vous en faites pas.
+DLG_HIKARI_01.2	Elle a une façon de le dire|qui me chiffonne...
+t130105	Ayanami : Allez, on va prendre le train !
+DLG_MG001.1	On a le temps, il y en a un toutes les dix minutes.
+t130106	Ayanami : Ikari !|Vite, à la gare !
+DLG_MG001.2	À force de te presser, tu vas encore me rentrer dedans au carrefour.
+t130107	Ayanami : Il fait un temps superbe,|c'est idéal pour sortir !
+DLG_MG002.1	Avec Asuka, par contre, c'est l'orage.
+t130108	Ayanami : Ikari,|tu as bien remis tes baskets ?
+DLG_MG002.2	Mine de rien, elle me dit de me dépêcher.
+t130109	Ayanami : Si on est en retard,|ce sera ta faute.
+DLG_MG002.3	Je lui montre le chemin,|et en plus c'est moi le responsable...
+t130110	Asuka : Te voilà, toi !|Tu veux te battre ?
+t130111	Ayanami : On est juste repassés !
+DLG_MG003.1	Aïe, aïe, aïe,|filons dehors.
+t130112	Asuka : Et ça revient,|encore et encore !|Tu le fais exprès, hein !
+t130113	Ayanami : Laisse tomber cette fille,|vite, le train !
+DLG_MG003.2	Elles font peur,|filons vite...
+t130114	Asuka : Défier la chef de la bande ?|Je vais t'apprendre|ce qu'il en coûte !
+t130115	Ayanami : Une rivale !|Je relève le défi !
+DLG_MG003.3	Je t'emmène dans un meilleur endroit pour t'entraîner,|alors la bagarre, plus tard !
+t130116	Kaworu : Salut.
+DLG_MG011.1	Kaworu...|En fait, j'ai décidé d'y aller avec Ayanami.
+t130117	Kaworu : Je vois...|Le soleil est aveuglant, aujourd'hui.
+DLG_MG011.2	Kaworu...
+DLG_MG011.3	Kaworu...|J'espère qu'il ne m'en voudra pas trop...
+t130118	Ayanami : Tu te fais trop de souci, Ikari.
+DLG_MG011.4	Tu crois ?
+DLG_MG012.1	Un professeur Nebukawa apparaît.
+DLG_MG012.2	Allons à la gare.
+t130119	Kensuke : Salut,|Ikari !
+DLG_MG013.1	Kensuke...|Tu attends quelqu'un, ici ?
+t130120	Kensuke : Hé hé hé hé hé...
+DLG_MG013.2	Qu'est-ce qui t'arrive ?
+t130121	Kensuke : Ha ha ha ha ha ha !
+DLG_MG013.3	Kensuke jubile.
+t130122	Ayanami : Allez, on y va.
+DLG_MG013.4	Oui, allons-y.
+t130123	Kensuke : La chance me sourit enfin !|Le ciel est avec moi !|Ha ha ha ha ha !
+t130124	Ayanami : Vite, on y va.
+DLG_MG013.5	Oui, allons-y.
+DLG_MG014.1	Voilà la déléguée.
+DLG_MG014.2	Filons à la gare avant qu'on se moque de nous.
+t130125	Ayanami : On sera à l'heure, tu crois ?
+DLG_MF002.1	Je pense que ça ira.
+t130126	Ayanami : La gare est tout près, et on marche encore ?
+DLG_MF002.2	Juste un peu.
+t130127	Ayanami : On marche encore ?
+DLG_MF002.3	Juste un petit peu, je te dis.
+t130128	Ayanami : Ikari,|je compte sur toi !
+DLG_MF003.1	Je dois m'en réjouir ?
+t130129	Ayanami : Dis,|la gare,|la gare,|la gare !
+DLG_MF003.2	J'ai compris !
+t130130	Ayanami : À tourner comme ça dans tous les sens,|on va être épuisés.
+DLG_MF003.3	Je te conduirai à l'Institut, promis.
+t130131	Ayanami : Qu'est-ce qu'il y a ?
+DLG_MF004.1	Je me demandais ce qu'il y avait à la supérette.
+t130132	Ayanami : Il n'y a rien du tout|dans cette supérette !
+DLG_MF004.2	Si le vendeur t'entendait, il se fâcherait.
+t130133	Ayanami : Tu veux un sac de glaçons|à te poser sur la tête ?
+DLG_MF004.3	Moi, je garde toujours la tête froide.
+t130134	Ayanami : On va bien à la gare, hein ?
+DLG_MF005.1	Oui...
+t130135	Ayanami : Tu comptes retourner au collège ?
+DLG_MF006.1	Il y reste peut-être un événement amusant.
+t130136	Ayanami : Hein ?
+DLG_MF006.2	Bah,|laisse tomber.
+DLG_MF006.3	C'est le carrefour où Ayanami m'est rentrée dedans.
+t130137	Ayanami : Tu n'as plus mal ?
+DLG_MF006.4	Moi, ça va, mais Asuka est furieuse...
+t130138	Ayanami : Tu m'amènes devant chez toi ?|Quoi ?!|C'était ça, ton idée ?!
+ME001_001.1	Pas du tout !|On ne fait que passer...
+t130139	Ayanami : Ah, les garçons,|tous des pervers !
+ME001_001.2	Je suis quelqu'un de sérieux !
+c031.1	J'y vais avec Ayanami.|Une nouvelle élève a besoin d'aide.
+v03101	Shinji : Ça te va, un guide comme moi ?
+v03102	Ayanami : C'est pour le travail.
+v03103	Shinji : Le travail...
+v03104	Ayanami : Oui,|le travail.
+v03105	Asuka : Shinji est à moi.|Pas touche !
+v03106	Ayanami : C'est le travail, je n'y peux rien.|Et puis Shinji|n'est pas un objet.
+v03107	Asuka : Grrr !|Pas question !
+v03108	Ayanami : Je te le rends après !
+v03109	Asuka : Bon sang,|tu me le paieras !
+c032.1	Nous prenons le train jusqu'à l'Institut de recherche sur l'évolution artificielle.
+v03301	Ayanami : Dis donc,|tu es collé à moi.
+v03302	Shinji : Pardon.
+v03303	Ayanami : C'est encore|loin ?
+v03304	Shinji : On arrive bientôt.
+v03305	Ayanami : Les trains bondés,|je déteste.
+v03306	Shinji : Désolé.
+v03307	Ayanami : Ne me touche pas.
+v03308	Shinji : Euh...|Pardon...
+v03309	Ayanami : On voit des gratte-ciel par la fenêtre...
+v03309b	Ayanami : Neo Tokyo-3...
+v03309c	Une ville qui me rappelle quelque chose...

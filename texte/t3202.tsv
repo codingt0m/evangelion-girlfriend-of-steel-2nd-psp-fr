@@ -1,0 +1,88 @@
+ME001.1	Asuka, Toji, Hikari et moi, nous voilà chez moi pour préparer le dîner.
+ME002_loop.1	C'est l'entrée.
+ME002_loop.2	Où est-ce que je vais ?
+ME003_loop.1	C'est la salle à manger.
+ME003_loop.2	Où est-ce que je vais ?
+ME004_loop.1	C'est le salon.
+ME004_loop.2	Où est-ce que je vais ?
+ME006.1	Je suis devant ma chambre.
+ME006.2	Asuka est en train de se changer.
+ME006.3	Voici ma chambre.
+ME006_HAITTEMIRU.1	Asuka est en train de se changer...
+ME007_loop.1	C'est la salle de bains.
+ME007_loop.2	Où est-ce que je vais ?
+ME002_TALK.1	Toji et Hikari, croisés au magasin, sont venus chez moi préparer le dîner avec nous.
+DLG_ME003_TALK02.1	Toji qui émince du chou, qui l'eût cru...
+DLG_ME003_TALK02.2	Ce dur de Toji vérifie les poêles et les plaques de cuisson...
+DLG_ME003_TALK02.3	Dans les mains de Toji, une poêle a l'air d'une arme...
+DLG_ME004_TALK02.1	La pièce est bien rangée... Enfin, je crois...
+DLG_ME004_TALK02.2	Hikari range pour moi. Je suis confus...
+DLG_ME007_TALK.1	Tout est propre, ici.
+DLG_ME007_TALK.2	C'est important, la propreté.
+DLG_ME007_TALK.3	Personne ne compte prendre un bain, au moins... ?
+DLG_ME007_TALK.4	Je ferais mieux de surveiller la cuisine que le bain...
+c123_1.1	Je suis devant ma chambre.
+v12301	Shinji : Asuka,|je peux entrer ?
+v12302	Asuka : Je me change encore !|Interdit d'ouvrir !
+c123_1.2	......
+v12303	Toji : T'as tout c'qu'il faut, chez toi !
+v12304	Shinji : Tu cherches quelque chose ?
+v12305	Toji : Passe-moi le saladier en métal,|dans l'placard.
+v12306	Shinji : D'accord.
+c123_2.1	Toji s'active.
+v12307	Hikari : Je mets du papier journal sur la table du salon.
+v12308	Shinji : Oui, merci.
+c123_3.1	Nous commençons à préparer le repas.
+v12401	Asuka : Mmmmmh !|C'est dur !
+v12402	Hikari : Il faut mouiller le bord|avant de fermer la pâte.
+v12403	Asuka : Mmm, mmm,|je vois.
+v12404	Shinji : On en fait combien ?
+v12405	Hikari : On est en pleine croissance,|alors on fait tout !
+v12406	Toji : Hikari !
+v12407	Hikari : Oui ?
+v12408	Asuka : Il l'a appelée « Hikari »...|Pfff !
+v12409	Shinji : Il l'appelle par son prénom...
+v12410	Toji : Apporte ceux qui sont prêts.
+v12411	Hikari : J'arrive.
+v12412	Hikari : J'emporte ceux-là.
+v12501	Toji : Oh,|pas mal !|Celui qu'est gonflé comme un poisson rouge,|c'est l'tien, Hikari !
+v12502	Hikari : Oh, arrête !
+v12503	Shinji : Toji est aux fourneaux,|il fait la cuisine...
+v12504	Asuka : Aaah...|J'aimerais bien|qu'on m'enveloppe d'amour, moi aussi !
+v12601	Toji : Aujourd'hui, on fait la fête !|Buvons à notre amitié à tous les quatre !|À toi l'honneur, mon vieux !
+v12602	Shinji : Euh, merci...|...|...|...|...|On fête quoi ?
+v12603	Toji : La journée du gyoza !|(Hein ?!)
+v12604	Shinji : ...|...|...|...|À notre...|journée du gyoza...
+v12605_a	Santé !
+v12701	Shinji : La partie grillée croustille.|C'est parfumé, c'est délicieux.
+v12702	Toji : À la cuisson, on ajoute un peu de fécule.
+v12702b	Miam, miam, miam...
+c127.1	Toji : Mmm !|C'est bon !
+v12703	Asuka : C'est délicieux !|Même les Allemands seraient épatés !
+v12704	Hikari : On les a faits ensemble,|alors ils sont deux fois meilleurs.
+v12705	Shinji : C'est amusant, les gyozas.
+v12706	Toji : Ça donne d'la vigueur !|Et la nuit, t'es|tout dur !
+v12707	Asuka : C'est peut-être bien ça ton but, hein ?
+v12708	Hikari : Oh, c'est gênant...
+v12709	Toji : Bah,|y a pas d'mal.|On sait pas c'qui nous attend.
+v12709b	Toji : Dans c'monde-là,|faut prendre des forces|et vivre à fond !
+v12710	Shinji : Vous connaissez Adam ?
+v12711	Toji : Adam ?|L'homme de lumière, là ?
+v12711b	Toji : Ils en parlent à la télé.|C'est comme l'yéti|ou Nessie.|Des histoires,|des bêtises !
+v12712	Shinji : Moi, je l'ai vu.
+v12713	Toji : Pense pas à ça maintenant.|On s'amuse, on est bien,|ça suffit, non ?!
+v12714	Asuka : Pourquoi tu t'énerves ?
+v12715	Toji : Mange tes gyozas !|C'est la faim qui t'rend grognon.
+v12716	Asuka : Ils ont moins bon goût, d'un coup !
+v12717	Hikari : Suzuhara pense à moi.|Vous parlez de choses|que je ne connais pas.
+v12718	Toji : Laisse, va...
+v12719	Hikari : L'humain artificiel Evangelion...
+v12719b	Hikari : C'est pour sauver l'humanité,|sûrement...
+v12720	Toji : T'en fais pas pour ça, Hikari.|Continue juste|à sourire...
+v12721	Shinji : L'amour de Toji et Hikari|est comme le jus de ces gyozas :|brûlant...
+v12722	Asuka : Hé !|Les amoureux !|C'est chaud, tout ça !
+v12723	Hikari : Arrête, c'est gênant !
+choix1	Retour à la salle à manger|Entrer
+choix2	Retour à la salle à manger|Entrer
+choix3	Salle à manger
+choix4	Retour à la salle à manger|Entrer quand même

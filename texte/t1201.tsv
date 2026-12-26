@@ -1,0 +1,102 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001.1	Allons en ville.
+DLG_MG002.1	Allons en ville, puis à la gare.
+DLG_MG003.1	Le magasin de musique est à Shin-Kichijoji, sur le chemin de l'Institut.
+DLG_MG004.1	Voilà la déléguée.
+DLG_MG004.2	Toji est parti devant.
+DLG_MG004.3	Une salle de cuisine très familiale.
+DLG_MG004.4	Allons à Shin-Kichijoji, où se trouve le magasin de musique.
+DLG_MG005.1	Allons à Shin-Kichijoji, où se trouve le magasin de musique.
+DLG_MG006.1	Le magasin de musique est à Shin-Kichijoji, sur le chemin de l'Institut.
+DLG_MG007.1	Le professeur Nebukawa vient me parler.
+DLG_MG007.2	Allons à Shin-Kichijoji.
+DLG_MG008.1	Nous envoyer à l'infirmerie, Kaworu et moi...
+DLG_MG008.2	Mieux vaut sortir d'ici rapidement.
+DLG_MG009.1	Ici, il y a un gros tambour et un piano.
+DLG_MG009.2	Moi au tambour, Kaworu au piano...
+DLG_MG009.3	Hé hé... Tambour et piano, une vraie révolution.
+DLG_MG009.4	Le magasin de musique est à Shin-Kichijoji.
+DLG_MG009.5	D'abord, allons en ville, vers la gare.
+DLG_MG010.1	Est-ce qu'on voit Shin-Kichijoji, d'ici ?
+DLG_MG011.1	Pour Shin-Kichijoji, il faut aller en ville, à la gare.
+DLG_MG012.1	Pour Shin-Kichijoji, il faut prendre le train.
+DLG_MG012.2	D'abord, allons en ville, vers la gare.
+DLG_MG012_TALK02.1	D'abord, allons en ville, vers la gare.
+DLG_MG013.1	En route pour l'Institut.
+DLG_MG013.2	Pour l'Institut, il faut prendre le train.
+DLG_MG013.3	J'emmène Kaworu jusqu'à la gare.
+DLG_MG013.4	Ce que je ressens près de Kaworu, c'est de l'amitié... ou mon cœur qui s'emballe ?
+DLG_MG014.1	Pour Shin-Kichijoji, il faut aller en ville, à la gare.
+MF001.1	C'est la gare de Sengokubara, devant les portillons.
+MF001.2	On prend le train jusqu'à Shin-Kichijoji.
+MF002_loop.1	C'est le parc de l'avenue de la gare.
+MF002_loop.2	Prenons le train pour Shin-Kichijoji.
+MF002_loop.3	Où est-ce que je vais ?
+MF003_loop.1	C'est la passerelle.
+MF003_loop.2	Prenons le train et descendons à Shin-Kichijoji.
+MF003_loop.3	Où est-ce que je vais ?
+MF004_loop.1	C'est la supérette.
+MF004_loop.2	Prenons le train et descendons à Shin-Kichijoji.
+MF004_loop.3	Où est-ce que je vais ?
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Prenons le train et descendons à Shin-Kichijoji.
+MF005_loop.3	Où est-ce que je vais ?
+MF006_loop.1	C'est le carrefour où la nouvelle m'est rentrée dedans.
+MF006_loop.2	Pour Shin-Kichijoji et le magasin de musique, il faut prendre le train.
+MF006_loop.3	Où est-ce que je vais ?
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Allons à la gare.
+ME001_loop.3	Où est-ce que je vais ?
+monorail01.1	Vrooooooooooum !
+t120101	Nebukawa : Prenez garde|à ne pas vous perdre en route.
+D1201_ROKYOSHI_01.1	Oui.
+t120102	Nebukawa : Soyez prudents|en chemin.
+t120103	Hikari : Bonne route !|Salue Suzuhara de ma part.
+D1201_HIKARI_01.1	D'accord !
+t120104	Kaworu : J'aimerais voir les instruments dont nous jouerons.|On peut passer au magasin de musique ?
+SCHOOLNOW_001.1	Si tu veux...
+t120105	Kaworu : Il est à Shin-Kichijoji.
+SCHOOLNOW_001.2	On se perd toujours, là-bas.
+MF006_001.1	C'est à ce carrefour|qu'Ayanami m'est rentrée dedans, ce matin...
+t120106	Kaworu : Elle t'intrigue ?
+MF006_001.2	Elle m'a traité de pervers.|Ça, je ne lui pardonne pas.
+t120107	Kaworu : Tu m'as, moi.|Je serai gentil avec toi.
+MF006_001.3	Ah, Kaworu...
+ME001_001.1	On est devant chez moi...
+t120108	Kaworu : Le château de la famille de Shinji.|Une douce odeur de lait...|Le lit de ta chambre doit être bien moelleux...
+ME001_001.2	Kaworu : J'aimerais bien y dormir.
+ME001_001.3	Ouh là !|Vite, à la gare !|À la gare,|à la gare !
+v02601	Kaworu : L'éros est l'instinct de vie.|L'élan qui pousse chacun à se préserver|et à perpétuer l'espèce.|Un désir charnel intense.|L'amour sexuel...
+v02602	Shinji : Tout ça,|ça me gêne un peu.
+v02603	Kaworu : Une fille en maillot de bain dans la cour.|Tu ressens quelque chose ?
+v02604	Shinji : Je ne sais pas trop...|Quelque chose de pervers...
+v02605	Kaworu : C'est cet élan qui a permis aux hommes de tisser le fil de la vie.
+v02606	Shinji : Oui...
+v02607	Kaworu : C'est le sang humain|qui coule en nous.

@@ -1,0 +1,128 @@
+MQ004_BOUKEN_KAISHI.1	C'est la gare du funiculaire du GeoFront.
+MQ005_loop.1	C'est la porte du GeoFront.
+MQ005_loop.2	Où est-ce que je vais ?
+MQ006_loop.1	C'est le couloir A-1.
+MQ006_loop.2	Où est-ce que je vais ?
+MQ007_loop.1	C'est le couloir B-1.
+MQ007_loop.2	Où est-ce que je vais ?
+MQ008_loop.1	C'est le couloir B-2.
+MQ008_loop.2	Où est-ce que je vais ?
+MQ009_loop.1	Ce sont les bains.
+MQ009_loop.2	Où est-ce que je vais ?
+MQ010_loop.1	C'est l'infirmerie.
+MQ010_loop.2	Où est-ce que je vais ?
+MQ011_loop.1	C'est la cafétéria.
+MQ011_loop.2	Où est-ce que je vais ?
+MQ012_loop.1	Ce sont les toilettes.
+MQ012_loop.2	Où est-ce que je vais ?
+MQ013_loop.1	C'est l'escalator E-1.
+MQ013B_loop.1	C'est l'escalator E-1.
+MQ014_loop.1	C'est l'ascenseur V-1.
+MQ014_loop.2	Où est-ce que je vais ?
+MQ015_loop.1	C'est le couloir C-1.
+MQ015B_loop.1	C'est le couloir C-1.
+MQ016_loop.1	Ce sont les ascenseurs L-1.
+MQ016_loop.2	Où est-ce que je vais ?
+MQ017_loop.1	C'est le couloir C-2.
+MQ017B_loop.1	C'est le couloir C-2.
+MQ018_loop.1	C'est le champ de pastèques de Kaji.
+MQ018_loop.2	Où est-ce que je vais ?
+MQ019_loop.1	Ce sont les ascenseurs L-2.
+MQ019_loop.2	Où est-ce que je vais ?
+MQ020_loop.1	C'est le coin des distributeurs.
+MQ020_loop.2	Où est-ce que je vais ?
+MQ021_loop.1	C'est le vestiaire.
+MQ021_loop.2	Où est-ce que je vais ?
+MQ023_loop.1	Ce sont les ascenseurs L-3.
+MQ023_loop.2	Où est-ce que je vais ?
+MQ024_loop.1	C'est le couloir G-4.
+MQ024B_loop.1	C'est le couloir G-4.
+MQ025_loop.1	C'est le laboratoire du professeur Akagi.
+MQ025_loop.2	Où est-ce que je vais ?
+MQ026_loop.1	C'est le centre de commandement.
+MQ026_loop.2	Où est-ce que je vais ?
+MQ032_loop.1	Ce sont les ascenseurs L-4.
+MQ032_loop.2	Où est-ce que je vais ?
+MQ032_TALK.1	Et si je cherchais à cet étage ?
+MQ032_TALK.2	D'après Hyuga, mon père est à l'étage au-dessus.
+MQ033_loop.1	C'est le couloir.
+MQ033_loop.2	C'est un cul-de-sac...
+MQ033_loop.3	Où est-ce que je vais ?
+MQ033_TALK.1	C'est un cul-de-sac...
+MQ040.1	Ce sont les ascenseurs L-5.
+MQ040.2	Allons voir un autre étage.
+MQ040_loop.1	Ce sont les ascenseurs L-5.
+MQ040_loop.2	Où est-ce que je vais ?
+MESSAGE_MQ005.1	C'est l'entrée du QG de la NERV.
+MESSAGE_MQ005.2	La NERV est un vrai labyrinthe.
+MESSAGE_MQ006.1	C'est par là qu'il faut aller ?
+MESSAGE_MQ006.2	Ces couloirs aux noms codés, c'est dur à retenir.
+MESSAGE_MQ007.1	Je continue par ici ?
+MESSAGE_MQ007.2	Il suffit d'avancer sans hésiter.
+MESSAGE_MQ008.1	Ce couloir a l'air plus vivant que les autres.
+MESSAGE_MQ008.2	Je suis peut-être déjà perdu...
+MESSAGE_MQ009.1	Une vraie source chaude, avec l'eau minérale de Hakone.
+MESSAGE_MQ009.2	Il paraît qu'un bain chaud détend tous les muscles.
+MESSAGE_MQ010.1	C'est ici qu'on vient quand on se sent mal.
+MESSAGE_MQ010.2	Je me sens bien. Je n'ai donc rien à faire ici.
+MESSAGE_MQ011.1	Le personnel déjeune. Menu au crabe, 680 yens...
+MESSAGE_MQ011.2	Menu enfant, 480 yens... Qui peut bien manger ça... ?
+MESSAGE_MQ012.1	Et si j'en profitais... ? Non, je plaisante.
+MESSAGE_MQ012.2	Un endroit où l'on retourne sans cesse quand on est stressé...
+MESSAGE_MQ013.1	Cet escalator relie les profondeurs au sol du GeoFront.
+MESSAGE_MQ013.2	Il est long, cet escalator.
+MESSAGE_MQ014.1	Cet ascenseur descend très profond.
+MESSAGE_MQ014.2	Il paraît qu'on peut rester des heures dans cet ascenseur.
+MESSAGE_MQ015.1	Un tapis roulant. On dit aussi « trottoir roulant », il paraît.
+MESSAGE_MQ015.2	C'est un tapis roulant.
+MESSAGE_MQ016.1	C'est ici qu'on prend l'ascenseur vers les sous-sols.
+MESSAGE_MQ016.2	Tout est si compliqué qu'on s'y perd.
+MESSAGE_MQ017.1	C'est pratique, un tapis roulant.
+MESSAGE_MQ017.2	Une fois sur le tapis roulant, impossible de revenir en arrière.
+MESSAGE_MQ018.1	C'est plein de grosses pastèques bien rondes.
+MESSAGE_MQ018.2	Les pastèques poussent même dans une ville souterraine.
+MESSAGE_MQ019.1	Et si j'explorais un petit peu ?
+MESSAGE_MQ019.2	Le point de rassemblement, c'était L-5.
+MESSAGE_MQ020.1	En plus des canettes, il y a un distributeur à gobelets.
+MESSAGE_MQ020.2	C'est dangereux, une boisson gazeuse avant l'effort ?
+MESSAGE_MQ021.1	Ce vestiaire ne sert plus...
+MESSAGE_MQ021.2	Il me rappelle étrangement quelque chose.
+MESSAGE_MQ023.1	Cet étage aussi est intéressant...
+MESSAGE_MQ023.2	Est-ce que tout le monde est au point de rassemblement ?
+MESSAGE_MQ024.1	Un long couloir...
+MESSAGE_MQ024.2	Il faudrait que je pense au rassemblement.
+MESSAGE_MQ025.1	Comme son nom l'indique, c'est le laboratoire du professeur Akagi.
+MESSAGE_MQ025.2	Ritsuko n'est pas là. Elle doit être au point de rassemblement, à L-5.
+MESSAGE_MQ026.1	Un écran immense. Le regard sérieux des opérateurs. Une atmosphère tendue.
+MESSAGE_MQ026.2	Le point de rassemblement, c'était L-5, je crois.
+t150201	Misato : Écoutez-moi bien.|À partir d'ici,|chacun rejoint la destination de son côté.
+t150202	Ayanami : On y va|chacun tout seul ?
+t150203	Kaworu : Encourager l'autonomie,|développer le sens des responsabilités...|Une démarche éducative, en somme.
+t150204	Ritsuko : Passez la porte du GeoFront,|puis descendez jusqu'à la salle pressurisée.
+t150205	Asuka : Pres...|su...|ri...|sée...
+t150206	Toji : M'dame !|C'est où,|la salle pressurisée ?
+t150207	Misato : Suivez la direction L-5, vous trouverez.|Rendez-vous là-bas dans dix minutes environ.|Allez, rompez !
+MESSAGE_INCLINE_TOCHAKU.1	L-5,|L-5...|C'est retenu !
+t150208	Asuka : Shinji,|ne te perds pas, tu nous retarderais !
+MESSAGE_INCLINE_TOCHAKU.2	Je sais.
+t150209	Ayanami : Alors on se sépare ici, Ikari...
+MESSAGE_INCLINE_TOCHAKU.3	Bon courage, Ayanami.
+t150210	Kaworu : Me voilà séparé de toi un instant, Shinji.|J'espère que la chance nous réunira.
+MESSAGE_INCLINE_TOCHAKU.4	On se revoit tout de suite.
+t150211	Misato : Le commandant Ikari n'est pas encore là.
+t150212	Maya : Nous avons ordre d'attendre|son arrivée.
+t150213	Ritsuko : Le réglage de la pression du sas|prend vingt minutes,|ça tombe bien.
+t150214	Misato : Shinji chéri,|tu veux bien aller chercher ton père ?
+t150215	Shinji : Moi ?
+t150216	Ritsuko : Et si Shinji se perd ?
+t150217	Misato : Ça fait partie de l'entraînement.
+t150218	Shinji : J'y vais.
+t150222	Hyuga : Tu es Shinji, c'est ça ?
+MESSAGE_TACHIIRIKINSHI.1	Bonjour.
+t150223	Hyuga : La zone est interdite, on ne passe pas pour l'instant.
+MESSAGE_TACHIIRIKINSHI.2	Ah bon.
+t150224	Hyuga : Tiens, te revoilà.
+MESSAGE_HYUGA_TAZUNE.1	Je cherche papa... Enfin, le commandant Ikari.
+t150225	Hyuga : Le commandant doit être à l'étage au-dessus.
+MESSAGE_HYUGA_TAZUNE.2	Merci beaucoup.
+choix1	Ascenseur V-1

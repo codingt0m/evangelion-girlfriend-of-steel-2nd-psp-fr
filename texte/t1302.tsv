@@ -1,0 +1,121 @@
+MA001.1	Institut de recheeerche~♪, Institut de recherche sur l'évolution artificielle~♪
+MN002_FIRST.1	C'est l'entrée principale de l'Institut de recherche sur l'évolution artificielle.
+t130201	Ritsuko : Tiens,|Shinji nous amène|la nouvelle.
+t130202	Ayanami : Bonjour !
+t130203	Shinji : On se rassemble tout de suite ?
+t130204	Ritsuko : Vous avez encore le temps.|Changez-vous,|puis venez à la gare de surface du funiculaire.
+t130205	Ayanami : Allons au vestiaire !
+t130206	Shinji : C'est où, déjà ?
+t130207	Ritsuko : Voyons, Shinji,|on dirait que c'est ta première visite.|Occupe-toi bien d'elle.
+MN002_FIRST.2	C'est vrai... C'est le même Institut que d'habitude.
+MN002_loop.1	C'est l'entrée principale de l'Institut de recherche sur l'évolution artificielle.
+MN002_loop.2	Où est-ce que je vais ?
+t130208	Ayanami : Pourquoi tu retournes à la gare ?!
+MN002_TALK.1	Je regardais juste s'il y avait quelque chose.
+t130209	Ayanami : Le vestiaire, je te dis !
+MN002_TALK.2	Je sais.
+t130210	Ayanami : Tu as peur de te changer,|tu veux t'enfuir, avoue !
+MN002_TALK.3	Je ne dois pas fuir !
+t130211	Ayanami : Tu insistes !|C'est la sortie, ici !
+MN002_TALK.4	C'est aussi l'entrée...
+MN003_loop.1	C'est une allée de l'Institut.
+MN003_loop.2	Où est-ce que je vais ?
+t130212	Ayanami : Il a l'air immense,|cet Institut.
+MN003_TALK.1	Le vestiaire est au fond...
+t130213	Ayanami : Ikari,|on est perdus ?
+MN003_TALK.2	Je vérifie deux ou trois choses...
+t130214	Ayanami : Oh !|Dépêche-toi !
+MN003_TALK.3	Elle est bien autoritaire, cette Ayanami.
+t130215	Ayanami : Allons voir au fond de la cour intérieure.
+MN003_TALK.4	Quand on me dit d'aller quelque part, j'ai envie d'aller ailleurs...
+MN003_TALK.5	Le vestiaire...
+MN004_loop.1	C'est la cour intérieure.
+t130216	Ayanami : Il y a même une cour intérieure,|ça doit être agréable de vivre ici.
+MN004_loop.2	Tu comptes habiter ici ?|Ayanami en serait bien capable.
+t130217	Ayanami : Pardon ?|Tu as dit quoi ?
+MN004_loop.3	Euh... Où est le vestiaire ?
+t130218	Ayanami : On ne fait que des allers et retours...
+MN004_loop.4	Un vestiaire, d'habitude...
+MN005_loop.1	C'est la salle de repos.
+t130219	Ayanami : Une fois changés,|on pourrait se retrouver ici.
+MN005_loop.2	On se donne rendez-vous ?
+t130220	Ayanami : Si tu me regardes me changer, gare à toi !
+MN005_loop.3	Pourquoi tu parles tout de suite de ça ?
+MN005_loop.4	De quel côté faut-il aller ?
+MN005_loop.5	Où aller, maintenant ?
+MN005_loop.6	Où est-ce que je vais ?
+MN008_loop.1	C'est un panneau d'affichage.
+MN008_loop.2	Où est-ce que je vais ?
+t130221	Ayanami : Tu lis le panneau d'affichage...|Tu es perdu, hein ?
+MN008_TALK.1	Je jette juste un œil, laisse-moi tranquille.
+t130222	Ayanami : Tu regardes encore ?
+MN008_TALK.2	Il parle peut-être du vestiaire.
+MN008_TALK.3	Rien de nouveau.
+MN006_loop.1	C'est le hangar géant.
+t130223	Ayanami : Il est grand, ce bâtiment.
+MN006_loop.2	Il prend moins de place qu'Ayanami.
+t130224	Ayanami : Grrr !
+MN006_loop.3	Cherchons le vestiaire...
+MN006_loop.4	Qu'est-ce qu'on range ici... ?
+MN006_loop.5	On se change ici ?
+t130225	Ayanami : Bon, ça suffit, maintenant !
+MN006_loop.6	Ouh là...
+MN006_loop.7	Où est-ce que je vais ?
+MN010_loop.1	C'est la gare de surface du funiculaire.
+MN010_loop.2	C'est la gare du funiculaire.
+t130226	Ayanami : On doit se retrouver ici après s'être changés, non ?
+MN010_loop.3	Il n'y a que nous qui tournons en rond.
+t130227	Ayanami : Dis,|moi,|je mets du temps à me changer.
+MN010_loop.4	Où est le vestiaire ?
+t130228	Ayanami : Le vestiaire !
+MN010_loop.5	Tu es fâchée ?
+MN010_loop.6	Où est-ce que je vais ?
+MN011_loop.1	C'est la gare de surface du train-auto.
+MN011_loop.2	C'est ici que les voitures montent dans le train.
+t130229	Ayanami : Ça n'a rien à voir avec le vestiaire !
+MN011_loop.3	Rien à voir, rien à voir...
+MN011_loop.4	Bon, le vestiaire est ailleurs.
+t130230	Ayanami : Grrr !
+MN011_loop.5	Oui, oui, je me dépêche.
+MN011_loop.6	Où est-ce que je vais ?
+MN012_loop.1	C'est le coin des distributeurs.
+MN012_loop.2	Où est-ce que je vais ?
+MN012_TALK.1	Le vestiaire...
+t130231	Ayanami : Le vestiaire est juste à côté...
+MN012_TALK.2	Bien vu...
+t130232	Ayanami : Choisis donc le vestiaire !
+MN012_TALK.3	D'accord.
+t130233	Ayanami : Le vestiaire, je te dis !
+MN012_TALK.4	Oui...
+t130234	Ayanami : Le vesti...
+MN012_TALK.5	...
+MN013.1	C'est le vestiaire des garçons.
+MN013.2	Ayanami, toi, c'est le vestiaire des filles.
+t130235	Ayanami : Je sais !
+MN014.1	C'est le vestiaire des filles.
+MN014.2	Je suis entré chez les filles...
+v03501	Shinji : Ayanami m'a tellement pressé que je suis en avance.
+v03501b	Shinji : Il n'y a personne.
+v03501c	Shinji : J'aurais dû passer à la librairie.
+v03601	Shinji : Ayanami.
+v03602	Ayanami : Alors ?
+v03603	Shinji : Hein ?
+v03604	Ayanami : Ma combinaison, tu la trouves comment ?
+v03605	Shinji : Elle te va bien.
+v03606	Ayanami : Ah oui ?|Bah,|c'est pas mal.
+v03607	Shinji : Tu es contente ?
+v03608	Ayanami : Un peu.|Mais bon,|c'est pour le travail.
+v03609	Shinji : Ah bon...
+v03610	Ayanami : Ne me fixe pas comme ça.
+v03611	Shinji : D'accord, je ne regarde plus.
+v03612	Ayanami : J'ai envie d'explorer ce bâtiment.
+v03613	Shinji : Moi,|je vais au coin des distributeurs.|Visite autant que tu veux.
+C037.1	......
+v03701	Shinji : Tu n'explores plus ?
+v03702	Ayanami : Je ne connais pas le chemin.
+v03703	Shinji : On a encore le temps,|vas-y.
+v03704	Ayanami : Non, ça ira.
+v03705	Shinji : Tu es un peu bizarre,|Ayanami.
+v03706	Ayanami : Je préfère rester avec toi, Shinji.
+v03707	Shinji : Là où on va,|tout est gigantesque.|Attention à ne pas te faire écraser.
+v03708	Ayanami : Trop facile !

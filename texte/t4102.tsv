@@ -1,0 +1,50 @@
+MH001_loop.1	C'est la gare de Neo Tokyo-3.
+MH001_loop.2	Où est-ce que je vais ?
+MH003_loop.1	C'est la grand-rue.
+MH003_loop.2	Où est-ce que je vais ?
+MH002_loop.1	C'est le quartier des bureaux de Neo Tokyo-3.
+MH002_loop.2	Où est-ce que je vais ?
+MH004_loop.1	C'est le centre-ville.
+MH004_loop.2	Où est-ce que je vais ?
+MH005_loop.1	C'est le boulevard.
+MH005_loop.2	Où est-ce que je vais ?
+MH006_loop.1	C'est le quartier commerçant.
+MH006_loop.2	Où est-ce que je vais ?
+MH007_loop.1	C'est le cinéma.
+MH007_loop.2	Où est-ce que je vais ?
+MI001_loop.1	C'est le Théâtre national.
+MI001_loop.2	Où est-ce que je vais ?
+t410201	Ayanami : Ne rentre pas !|On devait prendre le thé ensemble !
+DLG_MH001_TALK.1	Pardon, ne te fâche pas comme ça...
+DLG_MH001_TALK02.1	Ayanami boude.
+t410202	Kaworu : Tokyo...|Un monde où la beauté est la valeur suprême.
+DLG_MH003_TALK.1	Kaworu doit aimer les belles choses...
+DLG_MH003_TALK02.1	Et lui aussi, il est beau...
+DLG_MH003_TALK02.2	Marcher avec ses affaires met Ayanami de mauvaise humeur...
+t410203	Ayanami : Mes affaires sont lourdes,|le soleil tape fort,|je veux m'asseoir tout de suite !
+DLG_MH002_TALK.1	Je cherche, mais où faut-il aller... ?
+t410204	Kaworu : Shinji,|je vois en toi un mélange|d'impatience et de timidité.
+DLG_MH004_TALK.1	Hein ? Ah... Ah bon ?|(Il m'a percé à jour...)
+t410205	Ayanami : J'aimerais un endroit où prendre le thé tranquillement.
+t410206	Kaworu : Je partage cet avis.
+DLG_MH005_TALK.1	Il doit y en avoir un quelque part dans cette ville.
+t410207	Ayanami : Il y a un café avec une terrasse, par ici.
+DLG_MH006_TALK.1	Allons-y.
+t410208	Ayanami : Le cinéma,|ça fait rêver, hein ?
+DLG_MH007_TALK.1	Oui, c'est vrai...
+DLG_MI001_TALK.1	Une fois changés, Ayanami, Kaworu et moi partons en ville chercher un endroit où nous poser.
+DLG_MI001_TALK02.1	Où pourrions-nous nous poser, tous les trois ?
+DLG_MI001_TALK02.2	C'est une grande salle de concert.
+v13501	Kaworu : Ton violoncelle existe|pour chanter la joie des hommes, Shinji.
+v13502	Shinji : Aussi loin que je me souvienne,|j'ai toujours joué du Bach.
+v13502b	Shinji : Je suis content|d'avoir bien joué, aujourd'hui.
+v13503	Ayanami : J'aimerais goûter|ton thé, Ikari.
+v13504	Shinji : Mais j'ai déjà bu dans cette tasse...
+v13505	Ayanami : J'ai envie d'y goûter.|Dis,|je peux ?
+v13506	Shinji : Oui...
+c135.1	Ayanami : ...
+v13508	Ayanami : Il est bon.
+v13509	Shinji : Est-ce qu'elle essaie|de me dire quelque chose... ?
+v13510	Kaworu : J'exaucerai ton souhait.|Qui choisis-tu : elle ou moi ?
+choix1	Sortir dans la grand-rue
+choix2	Rester avec Kaworu|Rester avec Ayanami

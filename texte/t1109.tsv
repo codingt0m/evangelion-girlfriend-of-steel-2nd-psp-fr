@@ -1,0 +1,154 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+t110801	Shinji : Je sens une présence...
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012.1	Dans la cour, Kensuke et Toji m'attendaient.
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001_TALK02.1	Monsieur Toku est parti, on dirait.
+DLG_MG001_TALK02.2	Toji regarde toujours du côté des filles.
+DLG_MG001_TALK02.3	Monsieur Toku est parti, on dirait.
+DLG_MG001_TALK02.4	Et si je montrais le chemin de l'Institut à Kaworu ?
+DLG_MG002.1	Il a l'air de faire chaud dehors.
+DLG_MG002.2	On appelle ça des casiers à chaussures...
+DLG_MG002.3	Mais il n'y a que des baskets, dedans.
+DLG_MG002.4	On pourrait dire « casiers à baskets » ?
+DLG_MG002.5	Alors Kaworu va aussi à l'Institut...
+DLG_MG003.1	Kensuke et les autres m'attendent dans la cour.
+DLG_MG003_TALK02.1	Kensuke et les autres m'attendent dans la cour.
+DLG_MG003_TALK02.2	Le cours de sport n'est pas fini...
+DLG_MG003_TALK02.3	Alors Kaworu va aussi à l'Institut...
+DLG_MG004.1	La cuisine, c'est la cuisine italienne.
+DLG_MG004.2	Allons dans la cour.
+DLG_MG004.3	À Naples, au bord de la Méditerranée, les pizzas doivent être bonnes.
+DLG_MG004.4	Toji a un petit côté italien, non ?
+DLG_MG004.5	Pas de pizza sans mozzarella.
+DLG_MG004.6	La mozzarella se fait avec du lait de bufflonne.
+DLG_MG004.7	Kaworu en tablier de cuisine... J'ai eu des pensées interdites...
+DLG_MG005.1	Je pourrais lire un livre d'éducation à la santé.
+DLG_MG005.2	Y a-t-il un livre qui intéresserait Toji... ?
+DLG_MG005.3	Kaworu est attendu à l'Institut, lui aussi.
+DLG_MG006.1	Il n'y a personne en classe.
+DLG_MG006.2	Il y a les vêtements de rechange des filles sur les tables...
+DLG_MG006.3	Il y a les vêtements de rechange des filles sur les tables... Sortons vite avant de me faire surprendre.
+DLG_MG007.1	Il n'y a pas de professeur.
+DLG_MG007.2	C'est l'heure des cours, il n'y a aucun professeur.
+DLG_MG008.1	Le sport et l'éducation à la santé, ce n'est pas tout à fait pareil...
+DLG_MG008.2	Ici, je vais pouvoir me calmer.
+DLG_MG008.3	Kaworu m'a proposé d'y aller ensemble... Est-ce que je l'accompagne ?
+DLG_MG009.1	Je suis déjà en tenue de sport. Vite, dans la cour.
+DLG_MG009.2	Même un dur comme Toji s'intéresse aux filles.
+DLG_MG009.3	Est-ce que je l'intéresse, Kaworu... ?
+DLG_MG010.1	Si je faisais ma gym sur le toit ? Kensuke et les autres sont dans la cour.
+DLG_MG010.2	Toji était vraiment surexcité.
+DLG_MG010.3	Kaworu allongé dans l'arbre, on dirait un tableau. Je le vois d'ici...
+DLG_MG011.1	Kaworu m'a proposé d'y aller avec lui.
+DLG_MG011.2	Tous les deux jusqu'à l'Institut... Je sens qu'il va se passer quelque chose.
+DLG_MG011.3	Si ça s'arrête à l'amitié, tant mieux...
+DLG_MG011.4	Mon amitié avec Kaworu...
+DLG_MG012.1	Asuka l'a dit : je suis convoqué à l'entraînement spécial de l'Institut de recherche sur l'évolution artificielle.
+DLG_MG012.2	On dirait que ça vient d'être décidé,|mais cet entraînement était prévu depuis longtemps.
+DLG_MG012.3	Le cours de sport ressemble à du temps libre.
+DLG_MG012.4	Je pourrais m'éclipser et me promener un peu.
+DLG_MG012.5	Je pourrais m'éclipser et me promener un peu.
+DLG_MG012.6	Kaworu est un bon ami.
+DLG_MG013.1	Derrière, il y a des barres fixes. L'eau de la piscine les fait sûrement rouiller...
+DLG_MG014.1	Le sandwich aux nouilles : une contradiction, des féculents entre deux féculents.
+DLG_MG014.2	Mangeons un sandwich aux nouilles.
+DLG_MG014.3	Miam, miam, miam...
+DLG_MG014.4	J'en prends un deuxième !
+DLG_MG014.5	Mioum, mioum, mioum...
+DLG_MG014.6	Mioum, mioum, miou... Gloups... Glp...
+DLG_MG014.7	Et un troisième !
+DLG_MG014.8	Miam, miam, miam, miam !
+DLG_MG014.9	Miam... Miam... Miam... Miam...
+DLG_MG014.10	Miam...... Miam...... Miam......
+DLG_MG014.11	Beurk...
+DLG_MG014.12	Je ne peux plus avaler un seul sandwich aux nouilles...
+t110901	Misato : Shinji !|Tu as sport, non ?
+D1109_001.1	Pardon.
+t110902	Misato : File dans la cour.
+t110903	Toku : Alors, les élèves|travaillent bien ?
+TOKUSAN01.1	Bonjour, monsieur Toku.
+t110904	Toku : Passez donc au restaurant, un de ces jours.|Les affaires marchent !
+TOKUSAN01.2	Oui, je passerai.
+t110905	Toku : Aïe aïe aïe,|j'ai perdu gros à la Bourse !|Les mines Narigane, c'est le moment de vendre.
+TOKUSAN01.3	Et le restaurant ?
+t110906	Toku : Je suis bien trop occupé|pour travailler !
+t110907	Toku : Il y a plein de jolies demoiselles dans ce collège
+TOKUSAN01.4	Venir exprès jusqu'ici pour les regarder... M. Toku aime vraiment ça.
+t110908	Toku : Un vrai régal pour les yeux, ma vue s'améliore !
+v02001	Toji : Eh,|r'gardez ça,|là-bas !
+v02002	Shinji : Où ça ?
+v02003	Kensuke : Toji, dès qu'il peut,|il regarde les filles.
+v02004	Toji : Y a la nouvelle qui saute.
+v02005	Toji : Ses seins rebondissent vachement !
+v02006	Shinji : Rei Ayanami...
+v02007	Kensuke : Toujours à parler de filles...|Pff...|C'est lassant.
+c020.1	Hikari : Ayanami,|par ici !
+c020.2	Ayanami : Oui !
+v02010	Toji : Dis,|Shinji...|T'as déjà touché les seins d'une fille ?
+v02011	Shinji : Hein ?
+v02012	Kensuke : Les seins d'Asuka,|c'était comment ?
+v02013	Shinji : Arrête,|j'ai jamais fait ça !|...|...|...|Et toi, Toji ?
+v02014	Toji : Moi, jamais !
+v02015	Kensuke : Il y a de quoi être fier ?
+v02016	Toji : Moi, j'voudrais sentir le poids d'ces seins,|leur douceur,|cette peau chaude,|au creux d'mes paumes...
+v02017	Toji : J'veux être existentialiste !
+v02101	Asuka : Allô !|Qui est convoqué à l'infirmerie ?
+v02102	Shinji : J'y suis allé tout à l'heure.
+v02103	Toji : Visite médicale et entretien, c'est ça ? Moi aussi, on m'a appelé.
+v02104	Kensuke : Hein ?|Quoi, quoi ?
+v02105	Asuka : Nous, on est des pilotes sélectionnés.
+v02106	Kensuke : Et moi,|on ne m'a pas appelé !|Pourquoi on me laisse de côté ?
+v02201	Kaworu : La supériorité|des élus...
+v02202	Shinji : Kaworu,|si tu restes là,|une chenille va te piquer.
+v02203	Kaworu : Shinji,|tu vas à l'Institut après les cours, n'est-ce pas ?
+v02204	Shinji : Oui...
+v02205	Kaworu : J'y vais aussi.
+v02206	Shinji : On t'a convoqué ?
+v02207	Kaworu : Si tu veux bien, j'aimerais qu'on y aille tous les deux.
+v02301	Ayanami : Dis-moi un truc !
+v02302	Shinji : Hein ?
+v02303	Ayanami : Ton père,|c'est quelqu'un d'important à l'Institut ?
+v02304	Shinji : Oui, mais...
+v02305	Ayanami : Il fabrique|des êtres humains ?
+v02306	Shinji : Je ne parle pas avec mon père.
+v02307	Ayanami : Tu n'en sais rien, alors.
+c023.1	Shinji : ...
+v02309	Ayanami : Bah,|tant pis.
+v02310	Shinji : Euh...|Demande à quelqu'un d'autre.|Moi, je ne sais pas grand-chose.
+v02311	Ayanami : Sans doute.
+v02312	Shinji : Bon,|je retourne en classe.
+v02401	Shinji : Mais qu'est-ce qu'elle a... ?
+v02402	Ayanami : Ikari !
+v02403	Shinji : Elle est pénible...
+v02404	Ayanami : T'es un garçon,|arrête de bouder !
+v02405	Shinji : Je l'ignore, je l'ignore...
+v02406	Ayanami : Shinji !
+v02407	Shinji : Pfff,|quoi, encore ?
+v02408	Ayanami : Je connais pas le chemin de l'Institut !|Montre-moi !
+choix1	Essayer d'entrer|Laisser tomber

@@ -1,0 +1,91 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014.1	C'est Kadoya, la boulangerie du coin.
+DLG_MG001.1	Elle est déjà partie ?
+DLG_MG001.2	Un endroit où Asuka aurait pu aller...
+DLG_MG002.1	Connaissant Asuka, elle est peut-être dehors.
+DLG_MG002.2	Il fait beau, dehors.
+DLG_MG003.1	Un endroit où Asuka pourrait être...
+DLG_MG004.1	Voilà la déléguée.
+t140101	Hikari : Tu cherches Asuka ?|Je l'ai vue remettre ses chaussures|devant les casiers...
+DLG_MG004.2	Elle est déjà partie... ?
+DLG_MG004.3	Asuka n'est pas là.
+DLG_MG005.1	Le professeur Nebukawa vient me parler.
+DLG_MG005.2	Le professeur Nebukawa arrive.
+t140102	Nebukawa : Tiens,|Ikari vient étudier|à la bibliothèque ?
+DLG_MG005.3	Je cherche une amie.
+t140103	Nebukawa : C'est en pensant aux autres|que l'on se fait des amis.
+DLG_MG005.4	Merci beaucoup.
+DLG_MG005.5	Asuka n'est pas là.
+DLG_MG006.1	Asuka n'est pas là.
+DLG_MG006.2	Asuka n'est pas ici.
+DLG_MG007.1	Le professeur Nebukawa vient me parler.
+DLG_MG007.2	Le professeur Nebukawa arrive.
+t140104	Nebukawa : Madame Katsuragi|est déjà partie.
+DLG_MG007.3	Ah bon.
+t140105	Nebukawa : Tu prendras bien une tasse de thé ?
+DLG_MG007.4	Euh, non merci.
+DLG_MG008.1	Asuka n'est pas là.
+DLG_MG008.2	Si elle était à l'infirmerie, on n'irait pas à l'Institut.
+DLG_MG008.3	Il n'y a personne.
+DLG_MG009.1	Asuka n'est pas là.
+DLG_MG009.2	Et si je l'appelais avec une flûte ?
+DLG_MG009.3	« Le Joueur de flûte de... »|...|C'était quoi, déjà... ?
+DLG_MG009.4	Beethoven me regarde de travers...
+DLG_MG009.5	Veethoben... ?
+DLG_MG009.6	J'aimerais connaître la suite de « Ludwig B », ce grand manga inachevé...
+DLG_MG009.7	Beethoven... ?
+DLG_MG009.8	Veethoben... ?
+DLG_MG010.1	Asuka n'est pas là.
+DLG_MG010.2	Asuka tourne en rond, elle aussi ?
+t140106	Kaworu : Salut.
+DLG_MG011.1	Kaworu...|En fait, j'ai décidé d'y aller avec Asuka.
+t140107	Kaworu : Vous vous entendez toujours bien, tous les deux.|Moi, je vivrai|dans la solitude.
+DLG_MG011.2	Pardon...
+DLG_MG011.3	Kaworu est parti...
+DLG_MG012.1	Où est Asuka ?
+DLG_MG012.2	Où Asuka a-t-elle pu aller ?
+t140108	Kensuke : Ikari !|Qu'est-ce que tu fais là ?
+DLG_MG013.1	Ah, Kensuke.|Je cherche Asuka.
+t140109	Kensuke : Ah ah,|une scène de ménage ?
+DLG_MG013.2	Encore cette histoire.
+t140110	Kensuke : Le grand Kensuke part devant !
+DLG_MG013.3	Tu vas où ?
+t140111	Kensuke : Salut !
+DLG_MG013.4	Il est parti comme ça.
+DLG_MG013.5	Où est Asuka ?
+v03801	Asuka : Enfin, mon tour est venu !
+v03802	Shinji : Asuka, tu étais là.
+v03803	Asuka : Pfouah !
+v03804	Shinji : Hé ! Tu m'envoies des miettes !
+v03805	Asuka : Pfouah ! Pfouah !
+v03806	Shinji : Arrête !
+v03807	Asuka : Faire attendre une faible|et jolie jeune fille en plein soleil !
+v03808	Shinji : Pardon.
+v03809	Asuka : Dépêche-toi, on va être en retard.
+v03810	Shinji : On a encore plein de temps.
+v03811	Asuka : Je veux aller sur le toit de YU★ZAWAYA, je te dis !

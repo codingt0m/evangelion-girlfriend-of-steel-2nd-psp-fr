@@ -1,0 +1,34 @@
+MM002b_loop.1	Nous sommes dans le tunnel G26.
+MM002b_loop.2	Le tunnel descend en pente douce.
+MM002b_loop.3	Où est-ce que je vais ?
+MM003b_loop.1	Nous sommes à environ 200 mètres de l'entrée du tunnel G26.
+MM003b_loop.2	On voit des sortes de machines.
+MM003b_loop.3	Il y a une armoire électrique allumée, elle a l'air de marcher.
+MM003b_loop.4	Est-ce que ce tunnel sert encore ?
+MM003b_loop.5	Où est-ce que je vais ?
+MM004b_loop.1	Nous sommes à environ 300 mètres de l'entrée du tunnel G26.
+MM004b_loop.2	La galerie s'enfonce, comme si elle descendait au fond de la terre.
+MM004b_loop.3	Ici, on peut encore faire demi-tour.
+MM004b_loop.4	Où est-ce que je vais ?
+t220301	Asuka : Ne te perds pas.
+MM002_a.1	D'accord, je vais faire de mon mieux.
+t220304	Toji : Ça fait un peu peur, quand même...
+t220302	Kensuke : On ne retourne pas en arrière. On avance !
+MM003_a.1	C'est palpitant.
+t220303	Toji : Tu trouves ?
+t220302.2	Kensuke : On ne retourne pas en arrière. On avance !
+t220305	Toji : Y a rien qui va sortir, hein ?
+t220306	Kensuke : Du cran, on avance !
+v08601	Toji : J'ai l'impression|qu'on nous regarde, derrière.
+v08602	Shinji : Ça ne te ressemble pas, Toji.|Un homme doit être fort et courageux.
+v08603	Toji : J'dis juste|qu'j'ai l'impression.
+v08604	Toji : Y a quelque chose !
+v08605	Shinji : Il n'y a rien du tout.
+v08606	Kensuke : Ne regardez pas en haut, ça vaut mieux.
+v08607	Kaworu : J'ai entendu une histoire de fantômes qui...
+v08608	Toji : Arrête|avec ces histoires !
+v08609	Ayanami : J'ai si peur que j'ai froid au ventre.
+v08610	Toji : T'es gentille, Ayanami.
+v08611	Asuka : On dit plutôt :|« j'ai froid dans le dos »,|non ?
+v08612	Toji : Toi, Asuka, t'es dure.
+v08613	Kensuke : Toji devant,|Ikari derrière.|Faites attention à ne perdre personne.

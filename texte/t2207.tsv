@@ -1,0 +1,89 @@
+MM022_loop.1	900 mètres, un croisement à trois voies.
+MM022_loop.2	Où est-ce que je vais ?
+MM023_loop.1	C'est un cul-de-sac.
+MM023_loop.2	Où est-ce que je vais ?
+MM025_loop.1	Un mur de béton barre le passage.
+MM025_loop.2	Où est-ce que je vais ?
+MM024_loop.1	Nous sommes à environ un kilomètre de l'entrée du tunnel.
+MM024_loop.2	Où est-ce que je vais ?
+MM026_loop.1	1,1 kilomètre.
+MM026_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+MM022_a.1	Le chemin se divise.
+MM022_a.2	Nous revoilà ici.
+t220401	Asuka : Fais un peu attention !
+MM022_TALK.1	Il y a trois chemins : à droite, tout droit, et une grotte à gauche.
+MM022_TALK.2	La galerie devient plus claire, et l'air circule davantage.
+MM022_TALK.3	C'est ce courant d'air qui nous permet de respirer.
+MM022_TALK.4	L'humidité a disparu, le sol est sec.
+MM022_TALK.5	J'ai la gorge sèche, moi aussi.
+MM022_TALK.6	Au fait, personne n'a pensé à prendre une gourde...
+MM022_TALK.7	Notre petite visite de tunnel tourne à la grande expédition.
+MM022_TALK.8	Vous aussi, ne partez jamais explorer sans le bon matériel.
+MM023_a.1	Un cul-de-sac...
+t220734	Kaworu : Tu reviens vérifier plusieurs fois.|Quelle prudence,|Shinji.
+MM023_a.2	Faisons demi-tour.
+MM025_a.1	C'est un cul-de-sac.
+t220733	Kensuke : On peut revenir cent fois, c'est un cul-de-sac.
+MM025_a.2	Faisons demi-tour.
+t220701	Kaworu : Tiens ?
+MM024_a2.1	Qu'est-ce qu'il y a ? Pourquoi tu t'arrêtes ?
+t220702	Kaworu : Je marchais bien en dernier, n'est-ce pas ?
+t220703	Kensuke : Oui.|Et alors ?
+t220704	Kaworu : On m'a tapé sur l'épaule, par-derrière.
+t220705	Toji : Dis pas des trucs pareils !|T'as rêvé !
+t220706	Kaworu : Non, c'est vrai.
+t220706b	Kaworu : Une main glacée...|J'en ai encore l'épaule froide...
+t220707	Ayanami : Ça donne la chair de poule !
+t220708	Kaworu : Là...|Encore...|Vous n'avez rien vu... ?
+t220709	Asuka : Arrête tes blagues !|Je n'ai rien vu,|et personne ne t'a tapé sur l'épaule !
+t220710	Kaworu : Oh,|sur la tête, maintenant !|C'est froid.
+t220711	Kensuke : Cette fois,|je l'ai bien vu...
+t220712	Ayanami : Hein ?|Toi aussi, Aida ?
+t220713	Asuka : Hé, arrêtez !
+t220714	Toji : C'était|une main blanche, c'est ça ?
+t220715	Kensuke : Des gouttes tombent du plafond.|Touche ta tête et ton épaule.
+t220716	Kaworu : C'est vrai...|C'est mouillé.|Ce n'était que de l'eau.|(Kaworu...|C'était nul...|Vraiment nul...)
+MM024_a2.2	Avançons.
+MM023_TALK.1	La roche est à nu, toute sèche.
+MM023_TALK.2	Ça sent la terre. La roche est peut-être tendre, par ici.
+MM023_TALK.3	J'ai peur que des pierres se détachent du plafond.
+MM023_TALK.4	On devrait porter un casque.
+MM023_TALK.5	Vous aussi, mettez un casque pour visiter un tunnel.
+MM024_TALK.1	Devant nous règnent les ténèbres.
+MM024_TALK.2	Un vent de plus en plus fort souffle du fond du tunnel.
+MM024_TALK.3	Est-ce la blague de tout à l'heure qui a jeté un froid... ?
+MM024_TALK.4	À partir d'ici, un mauvais jeu de mots peut être fatal.
+MM024_TALK.5	Pas le jeu de mots lui-même, bien sûr...
+MM024_TALK.6	Mais on se détend, on glisse sur un rocher, et c'est la chute.
+MM024_TALK.7	Et puis, un jeu de mots peut aussi tuer une carrière d'auteur...
+MM024_TALK.8	Je suis habillé léger, et le vent souffle fort.
+MM024_TALK.9	Il s'enroule autour de moi, passe sous mes vêtements et me glace.
+MM024_TALK.10	Et surtout le bas de la robe d'Asuka... Dommage que je ne puisse pas vous montrer ça.
+MM025_TALK.1	Un mur de béton, bien solide.
+MM025_TALK.2	Un mur de béton tout mou, ce serait dangereux.
+MM025_TALK.3	À cette profondeur, il doit y avoir une façon spéciale de faire les murs.
+MM025_TALK.4	Les poutres de chaque côté sont rassurantes.
+MM025_TALK.5	Le ciment rugueux, les lettres blanches, les creux ronds du coffrage... C'est beau.
+MM025_TALK.6	Et cette peinture écaillée sur les poutres... Je deviens amateur de ruines.
+MM026_TALK.1	L'air ne circule plus.
+MM026_TALK.2	Un bruit étrange vient du fond du tunnel.
+t220717	Kaworu : Tiens ?
+MM026_a2.1	Qu'est-ce qu'il y a ? Pourquoi tu t'arrêtes ?
+t220718	Kaworu : On m'a tapé sur l'épaule, par-derrière.
+t220719	Toji : Encore ?!|C'est qui ?!|Qui fait l'malin ?!
+t220720	Ayanami : Un esprit frappé.
+MM026_a2.2	On dit « frappeur »...
+t220721	Toji : Dis pas des trucs pareils !|T'as rêvé !
+t220722	Kaworu : Non,|c'est vrai.|J'ai l'épaule glacée.
+t220723	Asuka : T... Toi,|arrête un peu|tes blagues !
+t220724	Kaworu : C'est sans doute...|l'esprit d'un réalisateur|dont la série a été annulée en cours de route...
+t220724b	Kaworu : Sur ma tête, maintenant !|C'est froid.
+t220725	Ayanami : Un homme tout pâle, devant une machine à écrire !
+t220726	Kaworu : Le fantôme d'un scénariste|dont ce réalisateur a refusé le texte...
+t220727	Kaworu : Oh, une main sort du sol !|Elle m'entraîne !
+t220728	Ayanami : C'est un gros poisson !
+t220729	Kaworu : Je ne le dirai pas trop fort,|mais ce doit être ce fameux producteur.
+t220730	Asuka : Toute la rancœur du métier est ici...
+t220731	Toji : Arrêtez, pitié !
+t220732	Kensuke : C'est dangereux.|Partons d'ici au plus vite !

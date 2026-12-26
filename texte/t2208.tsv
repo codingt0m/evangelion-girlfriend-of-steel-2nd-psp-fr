@@ -1,0 +1,73 @@
+c090_loop.1	C'est l'entrée de l'ascenseur du puits.
+c090_loop.2	L'ascenseur est prévu pour deux personnes.
+v09001	Kensuke : Cet ascenseur est prévu pour deux.
+v09002	Shinji : Descendons au GeoFront|deux par deux.
+v09003	Kensuke : Ikari et moi, on monte séparément.
+c090_loop.3	L'ascenseur est pour deux. Comment nous répartir ?
+v09004	Shinji : Je monte avec...
+v09005	Asuka : Prends soin de moi !
+v09006	Ayanami : Je suis avec toi, Ikari.
+v09007	Kaworu : Offrons-nous un tête-à-tête.
+v09008	Toji : Il est sûr,|c't'ascenseur ?
+v09101	Ayanami : Le câble casse en route,|et on tombe de 900 mètres...
+c091.1	Ayanami : Ça peut arriver,|une chose pareille ?
+v09102	Shinji : Je ne sais pas trop comment marche un ascenseur...|Jusqu'où on descend ?
+v09103	Ayanami : Cet ascenseur,|il est à ta famille, non ?
+v09104	Shinji : Mon père travaille à l'Institut,|c'est tout.
+v09105	Ayanami : Aaah, j'ai peur !
+v09201	Shinji : Oh !|Elle s'accroche à moi !
+v09202	Ayanami : Il bouge,|cet ascenseur !
+v09203	Shinji : C'est normal,|c'est un ascenseur de chantier.
+v09204	Ayanami : Oh !
+v09205	Shinji : Je n'arrive plus à respirer...
+v09206	Ayanami : Moi non plus...
+v09207	Shinji : Tu as de la force, dis donc.|Tu es plus solide que tu n'en as l'air.
+v09208	Ayanami : J'ai peur !|Et puis, personne ne nous voit.
+v09209	Shinji : Tout en sentant la chaleur du corps d'Ayanami,|nous continuons à descendre.
+v09210	Ayanami : Ça ne veut pas dire|que je t'aime, hein !
+v09211	Shinji : Ah...|Ah bon ?
+v09301	Shinji : C'est plus profond que je ne pensais.
+v09302	Asuka : J'ai mal aux oreilles.|C'est la pression.
+v09303	Shinji : On est descendus si bas.
+v09304	Asuka : J'ai peur.
+v09305	Shinji : Tiens bon.
+v09306	Asuka : J'ai peur, je te dis.
+v09307	Shinji : Tiens bon, tiens bon.
+v09308	Asuka : Mais j'ai peur !
+v09309	Shinji : Dis-toi que c'est un entraînement.
+v09310	Asuka : Quand une fille dit qu'elle a peur,|il y a quelque chose à faire, non ?
+v09311	Shinji : Faire quelque chose ?|Avec une fille... ?
+v09312	Asuka : Tu imagines des trucs cochons ?
+v09313	Shinji : Comme ça... ?
+v09401	Asuka : Oh...
+v09402	Shinji : C'était ça ?
+v09403	Asuka : Dans tes bras,|je suis rassurée.
+v09404	Shinji : Est-ce qu'Asuka est sérieuse ?|Même moi, je n'en sais rien.
+v09405	Asuka : Je suis toujours sérieuse...
+v09501	Kaworu : Cet élévateur est d'un autre âge.
+v09502	Shinji : C'est un ascenseur de chantier.
+v09503	Kaworu : Nous avançons vers le cœur de la Terre.
+v09504	Shinji : On se sent tout petit.
+v09505	Kaworu : Ferme les yeux.
+v09506	Shinji : Hein ?
+v09507	Kaworu : Ferme les yeux,|Shinji.
+v09508	Shinji : D'accord...|Ça y est.
+v09509	Kaworu : Une preuve de mon amitié...
+v09510	Shinji : Kaworu...
+v09511	Kaworu : Ce n'est pas mal, n'est-ce pas ?
+v09512	Shinji : Malgré moi,|ça m'a fait de l'effet...
+v09801	Toji : Dis voir,|entre Ayanami et Asuka,|laquelle tu choisis ?
+v09802	Shinji : Choisir ?|Je ne choisis pas.|On est bien, comme ça.
+v09803	Toji : C'est Asuka, avoue,|sacré Shinji !
+v09804	Shinji : Je la connais depuis longtemps,|c'est une bonne amie...|Et toi,|Ayanami t'intéresse ?
+v09805	Toji : Ayanami,|elle fait plus adulte, non ?
+v09806	Shinji : Tu crois ?
+v09807	Toji : Elle est mieux foutue que la moyenne,|mon vieux.
+v09808	Shinji : Toji...|Ce n'est pas Hikari que tu aimes ?
+v09809	Hikari : Suzuhara,|je t'aime...
+v09810	Toji : Pardon !|Pardonne-moi,|Hikari !
+v09811	Shinji : J'en étais sûr...
+v09812	Toji : Dis, Shinji,|c'que j'ai dit sur Ayanami,|ça reste entre nous !
+v09813	Shinji : Ce sera notre secret.
+v09814	Toji : Shinji,|t'es un homme, un vrai !
+v09815	Shinji : Toji,|tu exagères toujours.

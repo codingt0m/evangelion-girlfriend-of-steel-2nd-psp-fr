@@ -1,0 +1,74 @@
+MQ005_loop.1	C'est la porte du GeoFront.
+MQ005_loop.2	Où est-ce que je vais ?
+MQ006_loop.1	C'est le couloir A-1.
+MQ006_loop.2	Où est-ce que je vais ?
+MQ007_loop.1	C'est le couloir B-1.
+MQ007_loop.2	Je me promène un peu.
+MQ007_loop.3	Où est-ce que je vais ?
+MQ008_loop.1	C'est le couloir B-2.
+MQ008_loop.2	On voit l'infirmerie où l'on m'a soigné.
+MQ008_loop.3	Où est-ce que je vais ?
+MQ009_loop.1	Ce sont les bains.
+MQ009_loop.2	Où est-ce que je vais ?
+MQ010_loop.1	C'est l'infirmerie.
+MQ010_loop.2	Où est-ce que je vais ?
+MQ011_loop.1	C'est la cafétéria.
+MQ011_loop.2	Où est-ce que je vais ?
+MQ012_loop.1	Ce sont les toilettes.
+MQ012_loop.2	Où est-ce que je vais ?
+MQ013_loop.1	C'est l'escalator E-1.
+MQ013B_loop.1	C'est l'escalator E-1.
+MQ015_loop.1	C'est le couloir C-1.
+MQ015B_loop.1	C'est le couloir C-1.
+MQ016_loop.1	Ce sont les ascenseurs L-1.
+MQ016_loop.2	Où est-ce que je vais ?
+MQ017_loop.1	C'est le couloir C-2.
+MQ017_loop.2	Au bout, il y a...
+MQ017B_loop.1	C'est le couloir C-2.
+MQ017B_loop.2	Le champ de pastèques est tout ravagé...
+MQ018_loop.1	C'est le champ de pastèques de Kaji.
+MQ018_loop.2	Où est-ce que je vais ?
+MESSAGE_MQ005.1	C'est fermé, on ne peut pas sortir.
+MESSAGE_MQ005.2	Pourtant, c'est par là que tout le monde passe pour sortir...
+MESSAGE_MQ005.3	Quand est-ce qu'on pourra sortir ?
+MESSAGE_MQ006.1	Où faut-il aller... ?
+MESSAGE_MQ006.2	Je ferais peut-être mieux de revenir...
+MESSAGE_MQ009.1	Un bain...
+MESSAGE_MQ010.1	C'est fermé à clé.
+MESSAGE_MQ010.2	On soigne quelqu'un... ?
+MESSAGE_MQ010.3	J'étais dans cette infirmerie tout à l'heure.
+MESSAGE_MQ010.4	Maya m'a soigné, puis Kaji est arrivé.
+MESSAGE_MQ010.5	Nous sommes sortis quand Kaji est entré...
+MESSAGE_MQ010.6	Il ne reste donc dans cette pièce que...
+MESSAGE_MQ010.7	Ah bon...
+MESSAGE_MQ010.8	Ce léger bruit de canapé que j'entends... c'est sûrement mon imagination.
+MESSAGE_MQ010.9	Asuka : ...
+MESSAGE_MQ010.10	Asuka se serre les bras contre elle sans dire un mot.
+MESSAGE_MQ010.11	Il flotte comme un parfum du monde adulte...
+MESSAGE_MQ011.1	La cafétéria est presque vide.
+MESSAGE_MQ011.2	Il paraît qu'ils livrent.
+MESSAGE_MQ012.1	Il paraît qu'on remet énormément de papier dans ces toilettes.
+MESSAGE_MQ012.2	Avec tout ce passage, si le papier ne baissait pas, ce serait inquiétant...
+MESSAGE_MQ016.1	Je ferais mieux de revenir à la salle d'attente.
+MESSAGE_MQ016.2	L'infirmerie m'intrigue aussi...
+MESSAGE_MQ018.1	C'est ici que je suis tombé quand Asuka m'a envoyé en l'air.
+MESSAGE_MQ018.2	Le champ de pastèques de Kaji...
+v17401	Shinji : Pourquoi tu es partie|au milieu|de la conversation ?
+c174.1	Asuka : ...
+v17403	Shinji : Tu aimes Kaji, hein ?|Tu l'as vu parler à Maya|et tu es jalouse.
+v17404	Asuka : Idiot,|je suis bien mieux qu'elle !|Je leur ai montré que ça ne me fait rien.
+v17501	Ritsuko : L'alerte est levée.
+v17501b	Ritsuko : Magi fixe l'opération dans 72 heures.|Les pilotes se réuniront dans 48 heures.|D'ici là, quartier libre.
+v17502	Gendo : Quartier libre...
+v17502b	Gendo : Ce sera leur dernier jour de repos.|Prévenez tout le monde.
+v17503	Ritsuko : Bien.
+v17503b	Ritsuko : Shinji,|Asuka,|vous avez entendu.
+v17504	Shinji : Oui.
+v17505	Asuka : Quartier libre !|Qu'est-ce que je vais faire ?
+v17506	Gendo : Professeur Akagi,|et vous ?
+v17507	Ritsuko : Je prendrai seulement le temps de dîner.
+v17508	Gendo : Bien...
+v17509	Shinji : Papa...|Tu ne rentres pas à la maison ?
+v17510	Gendo : Appelle-moi commandant.
+v17511	Shinji : (Grrr...)
+v17512	Asuka : Il fait peur...

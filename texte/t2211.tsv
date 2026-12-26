@@ -1,0 +1,151 @@
+MA002.1	Togendaiii~♪ Correspondance avec les bus pour Kojiri.
+MA002_loop.1	C'est la gare de Togendai.
+MA002_loop.2	L'air du matin est frais.
+MA002_loop.3	En route pour le tunnel.
+MA002_loop.4	Où est-ce que je vais ?
+MB001_loop.1	C'est la gare routière de Togendai.
+MB001_loop.2	Où est-ce que je vais ?
+MB007_loop.1	C'est l'arrêt de bus de Kojiri.
+MB007_loop.2	C'est dimanche, il y a des touristes.
+MB007_loop.3	On voit aussi du monde au bord du lac.
+MB007_loop.4	Où est-ce que je vais ?
+MB002_loop.1	C'est l'arrêt de bus de Hakone-en.
+MB002_loop.2	Où est-ce que je vais ?
+MB003_loop.1	C'est l'arrêt de bus de Moto-Hakone.
+MB003_loop.2	Où est-ce que je vais ?
+MB004_loop.1	C'est la gare routière de Kowakidani.
+MB004_loop.2	Où est-ce que je vais ?
+MA007_loop.1	C'est la gare de Kowakidani.
+MA007_loop.2	Où est-ce que je vais ?
+MR003_loop.1	C'est le sommet du mont Komagatake.
+MR003_loop.2	Où est-ce que je vais ?
+MK001_loop.1	C'est le sanctuaire de Hakone.
+MK001_loop.2	Où est-ce que je vais ?
+MR004_loop.1	C'est la rive de Kojiri.
+MR004_loop.2	Où est-ce que je vais ?
+ML001_loop.1	Les immeubles à miroirs BK17 s'alignent devant nous.
+ML001_loop.2	On voit les immeubles à miroirs.
+ML001_loop.3	De quel côté est le tunnel ?
+ML001_loop.4	Où est-ce que je vais ?
+ML002_loop.1	On voit la porte de sortie des Eva, à flanc de montagne.
+ML002_loop.2	Un beau ciel bleu de dimanche s'étend devant nous.
+ML002_loop.3	Et nous, nous lui tournons le dos pour aller dans un tunnel tout noir.
+ML002_loop.4	En route pour le tunnel.
+ML002_loop.5	Où est-ce que je vais ?
+ML003_loop.1	On voit la prise qui alimente les Eva.
+ML003_loop.2	Une prise électrique...
+ML003_loop.3	Il y a écrit « Danger, haute tension, 10 000 volts » sur le panneau.
+ML003_loop.4	Dix mille volts, c'est très dangereux.
+ML003_loop.5	Voyons un peu à quel point.
+ML003_loop.6	Aaaaaah !
+ML003_loop.7	Je me suis brûlé.
+ML003_loop.8	À vous, derrière l'écran : ne faites jamais ça chez vous.
+ML003_loop.9	Zut, je suis tout décoiffé.
+ML003_loop.10	Un coup de peigne, et voilà.
+ML003_loop.11	Où est-ce que je vais ?
+MM001A.1	Un sentier continue dans les hautes herbes.
+MM001A.2	On suit un chemin de montagne, dans l'herbe.
+MM001A.3	De l'herbe, à perte de vue...
+bus01.1	Vroum, vroum, vroum, pouët, pouët !
+ropeway05.1	Nous montons en téléphérique.
+ropeway06.1	Nous descendons en téléphérique.
+t221101	Asuka : C'est à cette gare qu'on descend, je te dis !
+DLG_MB001_TALK.1	On doit prendre ce bus.
+DLG_MB001_TALK.2	Prenons le bus.
+DLG_MB001_TALK.3	On prend le bus et on descend au bon arrêt.
+MB007_a.1	C'est bien à cet arrêt, je crois.
+MB007_a.2	Avançons.
+MB007_a.3	On doit marcher dans les hautes herbes, je crois.
+DLG_MB002_TALK.1	On voit la gare du téléphérique.
+DLG_MB002_TALK.2	C'est ce qu'on prend pour monter au sommet.
+DLG_MB003_TALK.1	On voit un grand torii.
+DLG_MB003_TALK.2	Un peu d'explication. Un torii est le portail qui marque l'entrée d'un sanctuaire.
+DLG_MB003_TALK.3	On va faire un vœu au sanctuaire ?|Allez !
+DLG_MB003_TALK.4	Allons à l'arrêt de Kojiri.
+t221102	Asuka : Je crois que ce n'est pas ici.
+DLG_MB004_TALK.1	Tu as raison...
+DLG_MB004_TALK.2	Allons à l'arrêt de Kojiri.
+t221117	Asuka : Dis,|c'est vraiment ici ?
+DLG_MA007_TALK.1	On ferait mieux de faire demi-tour.
+DLG_MA007_TALK.2	On est venus drôlement loin.
+DLG_MA007_TALK.3	Allons à Kojiri.
+MW001.1	Asuka : On ne change pas de train.
+t221107	Kaworu : Vous faites bande à part, tous les deux ?
+DLG_MR003_TALK.1	Kaworu !|(Aïe...)
+t221108	Asuka : Qu'est-ce que tu fais ici, toi ?!|(Bien dit, vas-y !)
+t221109	Kaworu : Nous avions rendez-vous devant le tunnel.|Vous tardiez, je suis venu vous chercher.
+DLG_MR003_TALK.2	(Aaah ! Comment nous a-t-il trouvés... ?)
+t221110	Kaworu : Je sais tout de toi, Shinji.|Allons,|venez.
+DLG_MR003_TALK.3	=(|Il lit même dans mes pensées...)
+DLG_MR003_TALK02.1	On voit tout le lac Ashi.
+DLG_MR003_TALK02.2	Asuka aussi contemple le paysage.
+t221103	Asuka : Quelle belle vue.|Dis,|la prochaine fois,|on vient en amoureux !
+DLG_MR003_TALK02.3	On est déjà tous les deux, là.|(Ce n'est pas ce qu'elle voulait dire, je crois...)
+DLG_MR003_TALK02.4	Tiens, tiens, une femme seule, immobile...
+DLG_MR003_TALK02.5	C'est Maya Ibuki, du centre de commandement !
+DLG_MR003_TALK02.6	On dirait qu'elle nous a vus.
+t221104	Maya : Un rendez-vous en amoureux ?
+DLG_MR003_TALK02.7	Écoutez, Maya.|De cette hauteur, nous surveillons l'océan Pacifique.
+t221105	Maya : Ne sois pas gêné, voyons.|(Je le suis.|Et vous, Maya, vous êtes toute seule ?)
+t221106	Maya : Oui, hélas.|J'ai eu envie de prendre l'air|en montagne.
+DLG_MR003_TALK02.8	(Pourquoi « hélas » ? Je n'ose pas demander...|La vie est faite de hautes montagnes et de vallées profondes...)
+DLG_MR003_TALK02.9	Quelle belle vue...|Mais on devait aller au tunnel avec les autres !
+DLG_MR003_TALK02.10	En route pour le tunnel.
+DLG_MK001_TALK.1	Nous voilà au sanctuaire de Hakone. Profitons-en pour faire un vœu.
+DLG_MK001_TALK.2	Clap ! Clap !
+DLG_MK001_TALK.3	(Marmonne, marmonne...)
+DLG_MK001_TALK.4	(Marmonne, marmonne, marmonne...)
+DLG_MK001_TALK.5	(Marmonne, marmonne, marmonne, marmonne...)
+t221111	Asuka : Tu as demandé quoi ?
+DLG_MK001_TALK.6	La paix pour l'humanité.
+DLG_MK001_TALK.7	Et toi, Asuka ?
+t221112	Asuka : C'est un secret.
+DLG_MK001_TALK.8	Ce n'est pas juste...
+DLG_MK001_TALK.9	Encore un vœu, par précaution.
+DLG_MK001_TALK.10	Clap ! Clap !
+DLG_MK001_TALK.11	(Marmonne, marmonne...)
+DLG_MK001_TALK.12	(Marmonne, marmonne, marmonne...)
+DLG_MK001_TALK.13	(Marmonne, marmonne, marmonne, marmonne...)
+DLG_MK001_TALK.14	(Marmonne... Zzz, zzz...) (Clap !)|Oups, j'allais m'endormir.
+t221113	Hyuga : Tiens,|Shinji et Asuka !
+DLG_MK001_TALK.15	C'est Hyuga, du centre de commandement.
+DLG_MK001_TALK.16	Bonjour, Hyuga.
+t221114	Hyuga : Vous venez faire un vœu ensemble ?|Vous vous entendez bien.
+DLG_MK001_TALK.17	Vous venez aussi faire un vœu, Hyuga ?
+t221115	Hyuga : J'ai demandé que Misato reste en bonne santé.
+DLG_MK001_TALK.18	=(|C'est donc sérieux...)
+t221116	Hyuga : Et que cette année, enfin, Misato et moi...
+DLG_MK001_TALK.19	(Faisons comme si je n'avais rien entendu...)
+DLG_MK001_TALK.20	Tiens, des prédictions à tirer au sort. J'en prends une ?
+DLG_MK001_TALK.21	Non, je ne vais pas gâcher toute ma chance ici.
+DLG_MK001_TALK.22	Prédiction : 100 yens.
+DLG_MK001_TALK.23	Très grande chance ! Super !|« Un voyage vous réjouira. La montagne vous sera favorable. »
+DLG_MK001_TALK.24	La montagne ? Ça parle du tunnel... ?
+DLG_MK001_TALK.25	Chance moyenne.|« Ce que vous cherchez se trouve au nord. »
+DLG_MK001_TALK.26	C'est de quel côté, le nord ?
+DLG_MK001_TALK.27	Il suffit de trouver le sud et de partir à l'opposé...
+DLG_MK001_TALK.28	Mais ça ne m'avance pas beaucoup...
+DLG_MK001_TALK.29	Petite chance.|« Votre accouchement se passera bien. »
+DLG_MK001_TALK.30	Ouf, me voilà rassuré pour mon accouchement.
+DLG_MK001_TALK.31	Malchance.|« Méfiez-vous des animaux. »
+DLG_MK001_TALK.32	Des animaux ? Il n'y en a pas de dangereux ici... à part Asuka...
+DLG_MK001_TALK.33	Grande malchance.|« Une femme causera vos malheurs. Tenez vos promesses. »
+DLG_MK001_TALK.34	Une femme... ? Asuka va encore me malmener, sans doute...
+DLG_MK001_TALK.35	Asuka s'impatiente...
+DLG_MK001_TALK.36	En route pour le tunnel.
+DLG_MR004_TALK.1	Au bord de l'eau, voilà Aoba, du centre de commandement.
+t221119	Aoba : Je n'arrête pas de croiser des têtes connues.|Je viens de voir Aida et Suzuhara.
+DLG_MR004_TALK.2	Ah oui ? Ils viennent peut-être pêcher.
+DLG_MR004_TALK.3	(S'il comprend, notre exploration est fichue.)
+t221120	Aoba : Aida était habillé comme pour une expédition.|Il se passe quelque chose, aujourd'hui ?
+DLG_MR004_TALK.4	Non, c'est une belle journée où il ne se passe rien.
+DLG_MR004_TALK.5	(S'il comprend, on ne nous laissera pas y aller.)
+t221121	Aoba : Oublier le bruit de la ville|au bord d'un lac tranquille, ça fait du bien.
+DLG_MR004_TALK.6	On entend même un coucou, au fond de la forêt.
+oyoyo01.1	Ouh là là...
+oyoyo03.1	Ouh là là...
+choix1	Marcher...|Faire demi-tour
+choix2	Marcher....|Faire demi-tour
+choix3	Marcher.....
+choix4	Marcher......
+choix5	Tirer une prédiction|Laisser tomber

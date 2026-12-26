@@ -1,0 +1,107 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001.1	Pause déjeuner, donc boulangerie. Il n'y a que ça à faire.
+DLG_MG001.2	Toji n'est pas ici.
+DLG_MG002.1	Et si je cherchais dehors... ?
+DLG_MG002.2	Où chercher... ?
+DLG_MG003.1	C'est la pause, d'accord, mais que faire tout seul dans ce couloir... ?
+DLG_MG003.2	Au fait, Toji était remonté à bloc, ce matin.
+DLG_MG003.3	Cherchons Toji.
+DLG_MG003.4	Un endroit où Toji pourrait être...
+t310201	Asuka : Tu m'as vue ?
+DLG_MG004.1	Asuka est dans la salle de cuisine, le temple des chefs. Elle s'entraîne ?
+t310202	Asuka : Maîtriser le feu,|faire jaillir le goût !|Et hop !|Et hop !|Et hop !|Et hop !
+DLG_MG004.2	Elle y met tout son cœur... Une cuisinière exigeante.
+t310203	Asuka : Yaaah !|Tchac ! Tchac ! Tchac !|Wataaa !
+DLG_MG004.3	Toji n'est pas là.
+DLG_MG004.4	Toji n'est pas là.
+DLG_MG005.1	Il n'y a personne.
+DLG_MG005.2	Toji n'est pas là.
+t310204	Kensuke : D'après mes informateurs,|ça s'agite à l'Institut, aujourd'hui.|Je veux aller espionner ça !
+DLG_MG006.1	Kensuke adore l'espionnage et les secrets militaires.
+DLG_MG006.2	Toji n'est pas là.
+t310205	Nebukawa : Madame Katsuragi est partie à l'Institut.
+DLG_MG007.1	Ah bon... En fait, je cherche Toji.
+t310206	Nebukawa : Ce garçon plein d'énergie, en survêtement ?|Je l'ai vu dans la cour.
+DLG_MG007.2	Merci beaucoup.
+DLG_MG007.3	Toji n'est pas là.
+DLG_MG008.1	Personne à l'infirmerie.
+DLG_MG008.2	Il n'y a personne.
+t310207	Ayanami : Tiens, Ikari !|Tu vas bien ?
+DLG_MG009.1	Qu'est-ce que tu fais ici, Ayanami ?
+t310208	Ayanami : J'aurai quelque chose à te dire, tout à l'heure.
+DLG_MG009.2	Tu peux me le dire maintenant.|Euh...|Hein... ?
+DLG_MG009.3	Elle est partie.
+DLG_MG009.4	Qu'est-ce qu'elle veut me dire ?
+DLG_MG009.5	Il n'y a personne.
+DLG_MG010.1	Ça ne se voit pas trop, mais je trouve qu'il y a beaucoup de nuages.
+t310209	Hikari : Ikari !
+DLG_MG011.1	Oh, bonjour.
+t310210	Hikari : Je cherche Suzuhara.|Tu sais où il est ?
+DLG_MG011.2	En fait, je le cherche aussi...
+t310211	Hikari : Oh,|pardon.|Ce n'est rien,|laisse tomber.|Je viens de me rappeler quelque chose.
+DLG_MG011.3	Déléguée...
+DLG_MG011.4	Hikari... Elle est partie.
+DLG_MG011.5	Hikari aussi cherche Toji... Tiens, tiens...
+DLG_MG012.1	Où est Toji ?
+DLG_MG012.2	Où Toji a-t-il pu aller ?
+DLG_MG013.1	Toji n'est pas là.
+DLG_MG013.2	Connaissant Toji, il est peut-être sorti du collège.
+DLG_MG014.1	Et si j'achetais du pain pour ce soir ? Mais Asuka se fâcherait...
+DLG_MG014.2	Ce pain façon pizza, à la tomate, a l'air délicieux.
+DLG_MG014.3	Le sandwich à la croquette, pas cher du tout. Et il tient au ventre.
+DLG_MG014.4	Le petit pain à la crème, meilleur qu'avant. Parfait pour les gourmands.
+DLG_MG014.5	Ce soir, ce sera la cuisine expérimentale d'Asuka...
+v10901	Kensuke : Il y a une grande expérience à Matsushiro.|Même mon père ne rentrera pas ce soir.|Les adultes se dévouent à la science !
+v10902	Shinji : On devrait peut-être|se tenir prêts.
+v10903	Kensuke : S'il se passe quelque chose, on nous préviendra.
+v10904	Shinji : Qu'est-ce que tu regardes, depuis tout à l'heure ?
+v11001	Kensuke : Toji parle|avec la déléguée.
+v11002	Shinji : Ils sortent|ensemble ?
+v11003	Kensuke : Il ne me dit rien|sur elle.
+v11004	Shinji : Il est timide.
+v11005	Kensuke : Jouer aux petits mariés, ça ne lui ressemble pas.
+v11005b	Kensuke : Il devrait vivre ses années de collège|en homme, et bien les remplir !
+v11005c	Kensuke : Pas vrai,|Ikari ?
+v11006	Shinji : Hein ?|Ha ha ha...
+v11101	Shinji : Moi, je suis avec Asuka un peu par hasard...|Bien remplir mes années de collège...
+v11102	On demande un élève.|Shinji Ikari, classe 2-A,|est attendu d'urgence|à l'infirmerie.
+v11103	Shinji : C'est moi.
+v11201	Ritsuko : J'ai mal aux épaules,|ces temps-ci.
+v11202	Shinji : C'est pour vous masser les épaules|que vous m'avez appelé ?
+v11203	Ritsuko : J'avais envie d'entendre ta voix.|Tu sais,|je pars en mission à Matsushiro.|Avec ton père.
+v11204	Shinji : On travaille beaucoup,|à l'Institut.
+v11205	Ritsuko : Profites-en pour t'amuser.|Plus on grandit,|moins on a de temps.
+v11206	Shinji : Je trouve ça un peu triste,|d'être adulte.
+v11207	Ritsuko : Tel père, tel fils.
+v11208	Shinji : Hein ?
+v11209	Ritsuko : Tes mains.|Ce sont les mêmes que celles de ton père.
+c112.2	Ritsuko : Merci,|ça m'a fait du bien.
+v11210	Shinji : De rien.
+choix1	Entrer à l'infirmerie

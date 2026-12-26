@@ -1,0 +1,142 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006.1	C'est fermé à clé. Pourquoi donc ?
+MG006.2	Les filles sont en train de se changer. N'entrons pas.
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+MG003_a.1	Le train-train quotidien reprend.
+MG003_a.2	Bon, c'était quoi, le prochain cours ?
+kyotsu_talk01.1	J'ai mis ma tenue de sport, allons dans la cour.
+kyotsu_talk01.2	J'ai sport, maintenant. Il faut que je me change.
+kyotsu_talk01.3	Où est Kensuke ?
+kyotsu_talk01.4	C'était quoi, le prochain cours ?
+MG004_a.1	Il faut toujours vérifier que le gaz est bien fermé.
+MG004_a.2	Mais ce n'est pas trop le moment.
+MG004_a.3	Il n'y a personne...
+MG005_a.1	Il y a plein de livres.|« J'ai vu des extraterrestres », « Étude des ovnis »... C'est quoi, ça ?
+MG005_a.2	C'est calme, ici.|« Lexique de l'occulte » ? « La Vie secrète des créatures inconnues » ?
+MG005_a.3	Si elles sont inconnues, comment peut-on connaître leur vie ?
+MG005_a.4	Et celui-là... Voyons voir.
+MG005_a.5	« Il faisait frais pour une nuit d'été. Je révisais à mon bureau quand j'ai senti un souffle tiède. »
+MG005_a.6	« Un courant d'air, me suis-je dit. Et j'ai repris mon travail sans m'en soucier. »
+MG005_a.7	Qu'est-ce que c'est que ça ?
+MG005_a.8	« Terreur ! Les fantômes sont tout près de vous ! »
+MG005_a.9	Ça commence à me faire peur. Je m'en vais.
+t210101	Misato : Shinji,|je crois qu'Aida te cherchait.
+MG007_a.1	Kensuke ?
+t210102	Misato : Tu devrais aller le voir.
+MG007_a.2	J'y vais.
+t210103	Misato : Tu t'entends bien avec la nouvelle ?
+MG007_a.3	Je crois que oui.
+t210104	Misato : Ah,|tant mieux.
+MG007_a.4	Oui.
+t210105	Misato : Le prochain cours ne va pas tarder, non ?
+MG007_a.5	Qu'est-ce que j'ai à revenir tout le temps ici ?
+MG007_a.6	À force d'entrer et de sortir, je vais me faire gronder.
+t210106	Nebukawa : Si quelque chose te tracasse,|confie-toi à ton professeur.
+MG007_a.7	Non, ça ira. Excusez-moi...
+t210107	Ritsuko : Qu'y a-t-il ?|Tu as besoin de quelque chose ?
+MG008_a.1	Non, je me suis trompé.
+t210108	Ritsuko : Va vite te changer et file dans la cour.
+t210109	Ritsuko : Tu t'es blessé ?
+MG008_a.2	Non, tout va bien.
+MG008_a.3	Tiens ? Ritsuko n'est pas là...
+MG008_a.4	Et si je faisais une petite sieste en cachette ?
+MG008_a.5	Bon, si la prochaine fois il n'y a personne, je dors ici.
+MG008_a.6	Il n'y a personne... Bonne nuit...
+MG008_a.7	Zzz... Zzz...
+t210110	Asuka : Hé, toi !|Ça suffit, maintenant !
+MG009_a.1	Je me suis changé, allons dans la cour.
+MG009_a.2	Bon, je me change.
+MG009_a.3	Ce n'est pas ça.
+MG009_a.4	Ça, c'est du papier journal.
+MG009_a.5	Oh, pardon...
+MG009_a.6	Voilà, c'est ça.
+MG009_a.7	Vite, vite...
+MG009_a.8	Ça y est, je suis changé.
+MG009_a.9	Allons dans la cour.
+MG009_a.10	Dans les histoires de fantômes d'école, il y a toujours une salle de musique.
+MG009_a.11	Et notre collège, il a ses histoires de fantômes, lui aussi ?
+MG009_a.12	Dans la salle déserte... le piano se met à jouer tout seul...|Filons avant qu'il me dévore.
+MG009_a.13	Il y a une chose à laquelle je pense depuis longtemps...
+MG009_a.14	Il paraît que les cours de musique, c'est physique...
+MG009_a.15	Donc, le traiteur à côté du conservatoire doit bien marcher...
+MG009_a.16	Il doit se creuser la tête pour varier la carte...
+MG009_a.17	« Bento au poulet frit », « bento du théâtre », « bento aux algues »... Et dans tout ça...
+MG009_a.18	Il y a forcément cette chose-là...
+MG009_a.19	Pour faire rire les étudiants...
+MG009_a.20	Le bento spécial du traiteur du conservatoire...
+MG009_a.21	Beethoven... Beetho-ven... Bento-ven...
+MG009_a.22	« Bento-ven, 480 yens »...
+MG010_a.1	Il fait beau. J'ai bien envie de faire la sieste.
+MG010_a.2	Je monte toujours sur le toit sans raison.
+MG010_a.3	C'est beau, un ciel bleu.
+t210111	Kensuke : Aujourd'hui, en sport, on court.|Va vite te changer dans la salle de musique.
+MG011_a.1	J'ai sport, maintenant. Il faut que je me change.
+t210112	Toji : Quoi,|t'es v'nu mater les filles en maillot ?|Y a personne.
+MG013_a.1	Et toi, Toji, t'es venu mater ?
+t210113	Toji : Allez, file !|Tu vas être en r'tard !
+t210114	Toji : J'suis occupé, là,|laisse-moi !
+MG013_a.2	Sacré Toji...
+MG013_a.3	Toji observe la piscine. Il est concentré comme un lion dans la savane.
+t210115	Toku : Tiens,|monsieur Shinji.|On sèche les cours ?|(Pas vraiment...)
+t210116	Toku : Ce n'est pas bien, ça.|(Miam, miam...)|Le meilleur beignet au curry, c'est encore ici.
+MG014_a.1	Le beignet au curry de Kadoya était donc célèbre ?!
+MG014_a.2	L'emballage est pourtant tout à fait banal...
+MG014_a.3	Le beignet au curry, quelle belle invention.|J'en ai les larmes aux yeux.
+MG014_a.4	Si on lui donnait le prix Nobel,|qui irait le chercher ?
+MG014_a.5	Kimura ?|Nakamura ?|Ito ?|Yamazaki ?
+MG014_a.6	Tout le pays serait emporté par la folie du curry.
+MG014_a.7	On se lasse des viennoiseries, à en manger tous les jours ?
+MG014_a.8	Il faut que j'aille en cours...
+MG014_a.9	Retournons au collège.
+v06701	Ayanami : Ça serre un peu au niveau de la poitrine.
+v06702	Asuka : Avec ta tête de bébé,|t'es culottée d'avoir un tour de poitrine pareil !
+v06702b	Asuka : Regarde :|la grande Asuka a des jambes dignes d'un joyau !
+v06702c	Asuka : Pour le corps, tout est question de proportions !
+v06703	Ayanami : Moi, j'ai un don|tombé du ciel.
+v06704	Asuka : Pour l'action, c'est moi la meilleure !
+v06704b	Asuka : Tu veux te battre ?
+v06704c	Et tchac !|Et tchac !|Et tchac !|Et tchac !
+v06705	Hikari : Attention, les garçons vous regardent.
+v06706	Asuka : C'est vrai.|Shinji est un obsédé,|et Suzuhara est une vraie bête sauvage.
+v06801	Shinji : Asuka en tenue de sport, ça ne me fait rien.|J'ai trop l'habitude de la voir.
+v06802	Toji : Ouais, ouais,|dis-lui, Shinji !|Qui voudrait r'garder Asuka ?|Pauv' cloche !
+c069.1	Asuka : Qu'est-ce que tu as dit ?!
+v06903	Hikari : Suzuhara et Ikari,|vous êtes esclaves de vos pulsions !
+v07001	Kaworu : Le châtiment s'abat donc sur mon cher Shinji.
+v07002	Shinji : Kaworu...
+v07003	Kaworu : Tu expies ainsi ta faute.|Mais je ne t'abandonnerai pas.
+v07003b	Tu as eu mal ?
+v07004	Shinji : C'est moins grave que je ne pensais.
+v07005	Kaworu : Tes yeux sont beaux comme l'obsidienne.|Je t'aime.
+v07006	Toji : Hé, hé !|Y a deux gars qui s'font une déclaration !
+v07007	Asuka : Tiens, voilà le beau ténébreux.
+v07008	Ayanami : Pervers.
+v07009	Hikari : C'est indécent, indécent !
+v07101	Kensuke : Votre attention !|Aujourd'hui, la course sert aussi|de test d'aptitude pour les pilotes !
+v07102	Kensuke : Mon heure est enfin venue !
+c071.1	Kensuke : C'est moi, Kensuke Aida, qui mérite de piloter une Eva !

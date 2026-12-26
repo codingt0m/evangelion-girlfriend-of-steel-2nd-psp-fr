@@ -1,0 +1,55 @@
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Allons au collège.
+ME001_loop.3	Où est-ce que je vais ?
+MG001.1	Nous voilà au collège.
+MG001.2	Le temps passe, comme si la vie prenait une pause...
+MG001.3	Les cours du matin sont finis, c'est la pause déjeuner.
+MF001_loop.1	C'est la gare de Sengokubara, devant les portillons.
+MF001_loop.2	Où est-ce que je vais ?
+MF002_loop.1	C'est le parc de l'avenue de la gare.
+MF002_loop.2	Où est-ce que je vais ?
+MF003_loop.1	C'est la passerelle.
+MF003_loop.2	Où est-ce que je vais ?
+MF004_loop.1	C'est la supérette.
+MF004_loop.2	Où est-ce que je vais ?
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Où est-ce que je vais ?
+MF006_loop.1	C'est le carrefour.
+MF006_loop.2	Où est-ce que je vais ?
+t310101	Asuka : J'ai hâte d'aller faire|les courses après les cours !
+TALK_ASUKA01.1	Le grand Shinji peut aussi faire la cuisine, tu sais.
+t310102	Asuka : J'ai dit que c'était moi !
+TALK_ASUKA01.2	Très bien...
+t310103	Asuka : Qu'est-ce que je pourrais faire comme plat ?
+TALK_ASUKA01.3	Du poisson cru...
+t310104	Asuka : Mais je veux me servir du feu !
+TALK_ASUKA01.4	Désolé...
+t310105	Asuka : Qu'est-ce qu'on pourrait manger, ce soir ?
+TALK_ASUKA01.5	Des mochis et un café chaud...
+t310106	Asuka : Grrr !
+TALK_ASUKA01.6	Désolé...
+t310107	Toji : Eh ben, vous vous quittez plus, dès l'matin !
+t310108	Asuka : Garde tes salades pour l'apéritif !
+TALK_TOJI01.1	Asuka ne pense plus qu'à sa cuisine.
+t310110	Toji : C'est décidé !|J'me lance, c'est sûr !
+TALK_TOJI01.2	Toji : J'y vais !|Adios !
+TALK_TOJI01.3	Attends, tu te lances dans quoi ?!
+TALK_TOJI01.4	Il est parti. Il est remonté à bloc, aujourd'hui.
+t310112	Toku : Bonjour,|monsieur Shinji.
+TOKUSAN01.1	Bonjour !
+t310113	Toku : Monsieur Shinji,|passez donc au restaurant de temps en temps !
+TOKUSAN01.2	Oh, oui.
+t310114	Toku : Monsieur Shinji,|quel beau temps !|Un jour à prendre des sushis et une bonne bière.
+TOKUSAN01.3	Ah bon.
+t310115	Toku : Hier,|je me suis endormi sur un banc de la gare,|et j'ai attrapé un rhume.
+TOKUSAN01.4	Oh, soignez-vous bien.
+v10801	Asuka : Tiens,|un mot de ta mère ?
+v10802	Shinji : Laisse-moi m'habiller, on va être en retard.
+c108.1	Asuka : Voyons, voyons...
+v10803	« Shinji, le travail me retient ce soir. Je dors à Matsushiro. Mange dehors, comme d'habitude. Maman. »
+v10804	Shinji : Tout seul à la maison ! Je vais pouvoir veiller tard.|Et ce soir, ce sera cola et chips !
+v10805	Asuka : Ce soir, je dors chez toi.
+v10806	Shinji : Hein ?
+v10807	Asuka : Si tu m'embêtes, je cogne !|Et puis,|c'est moi qui fais le dîner.
+c108.2	Asuka : Après les cours, on ira faire les courses.
+v10808	Shinji : Je veux bien, mais...

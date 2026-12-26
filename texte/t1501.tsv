@@ -1,0 +1,127 @@
+Chijoueki_SaigoHitori.1	Retournons à la gare de surface du funiculaire.
+Chijoueki_SaigoHitori.2	Cherchons la gare de surface du funiculaire.
+Chijoueki_SaigoHitori.3	Le dernier, c'est bien Toji ?
+Chijoueki_SaigoHitori.4	Retournons déjà à la gare de surface du funiculaire.
+Chijoueki_SaigoHitori.5	Retournons à la gare de surface du funiculaire.
+Chijoueki_SaigoHitori.6	Où est le dernier ?
+MN002_loop.1	C'est l'entrée principale de l'Institut de recherche sur l'évolution artificielle.
+MN002_loop.2	Il y a aussi une gare par là, celle du train pour rentrer chez moi.
+MN002_loop.3	L'entrée principale est fermée.
+MN002_loop.4	Où est-ce que je vais ?
+MN003.1	Toji est reparti vers le point de rassemblement...
+MN003_loop.1	C'est une allée de l'Institut.
+MN003_loop.2	Où est-ce que je vais ?
+MN004_loop.1	C'est la cour intérieure.
+MN004_loop.2	Où est-ce que je vais ?
+MN005_loop.1	C'est la salle de repos.
+MN005_loop.2	Où est-ce que je vais ?
+MN008_loop.1	C'est un panneau d'affichage.
+MN008_loop.2	Il y a des petites annonces du personnel de l'Institut.
+MN008_loop.3	Je jette un œil aux affichettes.
+MN008_loop.4	« Bons de réduction pour la piscine »...
+MN008_loop.5	Je jette un œil aux affichettes.
+MN008_loop.6	« Rendez la console de jeux du service de presse »...
+MN008_loop.7	Je jette un œil aux affichettes.
+MN008_loop.8	« Groupe cherche musiciens »...
+MN008_loop.9	Où est-ce que je vais ?
+MN006_loop.1	C'est le hangar géant.
+MN006_loop.2	Où est-ce que je vais ?
+MN010.1	C'est la gare de surface du funiculaire.
+MN010.2	Ce n'était pas Toji, finalement...
+MN011_loop.1	C'est la gare de surface du train-auto.
+MN011_loop.2	C'est ici que les voitures montent dans le train.
+MN011_loop.3	Notre funiculaire, c'est autre chose.
+MN011_loop.4	Où est-ce que je vais ?
+MN012_FIRST_loop.1	C'est le coin des distributeurs.
+MN012_FIRST_loop.2	Où est-ce que je vais ?
+MN012_loop.1	C'est le coin des distributeurs.
+MN012_loop.2	Il n'y a personne...
+MN012_loop.3	Où est-ce que je vais ?
+MN013_loop.1	C'est le vestiaire des garçons.
+MN013_loop.2	Tout le monde s'est changé, il n'y a plus personne.
+MN013_loop.3	Où est-ce que je vais ?
+MN014_loop.1	C'est le vestiaire des filles.
+MN014_loop.2	Où est-ce que je vais ?
+t150101	Kensuke : Salut,|Ikari !
+t150102	Shinji : Kensuke !|Qu'est-ce que tu fais là ?
+t150103	Kensuke : Je t'expliquerai.|Tout le monde se retrouve|à la gare de surface du funiculaire.
+t150104	Shinji : La gare de surface du funiculaire...
+t150105	Kensuke : Je pars devant !
+t150106	Shinji : Attends-moi !
+t150107	Asuka : Voilà, on va dire|qu'on a déjà mis nos combinaisons.|On y va !
+D1501_DAREKA01.1	Pfff...|À force de jouer avec les manchots de Shin-Kichijoji, on saute des étapes...
+t150108	Ayanami : Nous aussi, on est prêts.|Allons-y !
+D1501_DAREKA01.2	Oui,|on est juste à l'heure.
+t150109	Kaworu : Le destin nous appelle.|Marcher avec toi, Shinji,|vers les portes du paradis...|Quel instant de pur bonheur.
+D1501_DAREKA01.3	Ha ha ha... Vite, au point de rassemblement.
+t150110	Ayanami : Salut !
+t150111	Asuka : Vous avez fait vite.
+t150112	Ayanami : Grâce à toi.
+t150113	Asuka : Tu te crois maligne ?
+D1501_DAREKA02.1	Allons, allons, du calme.
+t150114	Asuka : Me laisser venir toute seule...
+D1501_DAREKA02.2	Pardon,|je lui montrais le chemin.
+t150115	Ayanami : C'est grâce à Ikari|que j'ai pu arriver jusqu'ici.
+t150116	Asuka : Grrr...
+D1501_DAREKA02.3	Viens avec nous au point de rassemblement, Asuka.
+t150117	Ayanami : Salut !
+t150118	Kaworu : Un des nôtres nous rejoint, quel réconfort.
+D1501_DAREKA02.4	Tout le monde se retrouve, petit à petit.
+t150119	Kaworu : Shinji,|je te vois enfin.
+D1501_DAREKA03.1	Je t'ai cherché, Kaworu.
+t150120	Asuka : Allons au point de rassemblement.
+D1501_DAREKA03.2	Retournons à la gare de surface du funiculaire.
+t150121	Kaworu : Tu me cherchais...|Je sens la chaleur de ton amour.
+D1501_DAREKA03.3	Viens avec nous.
+t150122	Ayanami : Il est bizarre,|mais il est drôle.
+D1501_DAREKA03.4	Retournons à la gare de surface du funiculaire.
+t150123	Asuka : Shinji, espèce d'idiot,|tu es parti sans moi !
+D1501_DAREKA03.5	Pardon.
+t150124	Kaworu : Les Enfants sont donc au complet...|Hé hé hé hé...
+D1501_DAREKA03.6	Retournons à la gare de surface du funiculaire.
+t150125	Asuka : Tu es vraiment nul !
+D1501_LOCKER.1	Oh, pardon.
+t150126	Ayanami : Non mais !|Ça va pas ?!|C'est ce genre de type ?|Je n'y crois pas !
+D1501_LOCKER.2	Je suis désolé.
+t150127	Kaworu : Ton cœur s'affole ?
+D1501_LOCKER.3	Kaworu garde toujours son calme...
+t150128	Misato : Tout le monde est là ?
+D1501_SAGASU.1	Oui.
+t150129	Misato : Il en manque encore un.|Shinji chéri, va le chercher.
+D1501_SAGASU.2	Très bien.
+t150130	Toji : Tiens,|Ikari.
+D1501_TOJI01.1	Toi aussi, on t'étudie, Toji ?
+t150131	Toji : Hé, j'suis pas un rat d'laboratoire,|moi !
+t150130.2	Toji : Tiens,|Ikari.
+D1501_TOJI02.1	Si Toji était un animal, ce serait un chimpanzé.
+t150132	Toji : Tu veux que j'te colle une baffe|à t'en faire claquer les molaires ?!
+v04101	Misato : Bien, tout le monde,|regardez à côté de vous.|Tous vos camarades sont là ?
+v04102_a	Ouiii !
+v04103	Misato : Voie libre devant.|En avant !
+v04104	Shinji : Ouah, on tombe !
+v04105	Ayanami : Il a peur, le trouillard !
+v04106	Toji : C'est la première fois que j'prends c'truc.
+v04107	Asuka : On descend à toute vitesse !
+v04108	Kaworu : Je suis curieux de voir ce qui nous attend.
+v04109	Misato : Merci d'avoir choisi|le funiculaire de la Gehirn.
+c041.1	Misato : Nous arriverons au GeoFront,|à 900 mètres sous terre,|dans cinq minutes environ.
+v04110	Kensuke : Ouah !|Génial !|C'est trop génial !
+v04111	Toji : Une forêt, un lac,|un monorail, des routes...|Une sacrée base de luxe !
+v04112	Asuka : Alors ?|C'est ça, le GeoFront !
+v04113	Shinji : Tu as l'air bien fière, Asuka.
+v04114	Ayanami : Le GeoFront...|Je note, je note.
+v04115	Kaworu : L'homme déborde d'esprit pionnier.
+v04116	Misato : Le sol fait six kilomètres de diamètre,|et la voûte, près d'un kilomètre de haut.
+v04117	Bienvenue à la NERV.
+v04117b	Vous allez maintenant|vous rendre aux cages,|dans les sous-sols du QG de la NERV.
+v04117c	Après la salle pressurisée,|les pilotes|découvriront leur appareil.
+v04117d	À la fin de la visite,|un essai à bord est prévu.
+v04117e	Voici la liste des pilotes.
+v04117f	Eva-00 :|Rei Ayanami.
+v04117g	Eva-01 :|Shinji Ikari.
+v04117h	Eva-02 :|Asuka Langley Soryu.
+v04117i	Eva-03 :|Toji Suzuhara.
+v04117j	Eva-05 :|Kaworu Nagisa.
+v04117k	L'Eva-04 a disparu dans un accident.|Kensuke Aida reste donc en réserve.
+v04117l	Dans les cages,|la sécurité passe avant tout.
+v04118	Kensuke : Oh non,|je suis remplaçant !

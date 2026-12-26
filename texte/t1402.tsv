@@ -1,0 +1,157 @@
+MA001.1	Institut de recheeerche~♪, Institut de recherche sur l'évolution artificielle~♪
+DensyaNori01Kichijoji.1	C'est la gare de Shin-Kichijoji.
+DensyaNori01Kichijoji.2	Nous prenons le train jusqu'à l'Institut de recherche sur l'évolution artificielle.
+MD001_FIRST.1	Nous arrivons sur la place de la gare.
+MD001_FIRST_loop.1	C'est la place de la gare.
+MD001_FIRST_loop.2	Où est-ce que je vais ?
+MD001_FIRST_loop.3	YU★ZAWAYA est devant la gare...
+MD001_FIRST_loop.4	Pour une grande aventure de Shinji, il faudrait d'abord aller en ville.
+MD001_loop.1	C'est la place de la gare.
+MD001_loop.2	Où est-ce que je vais ?
+MD013_loop.1	C'est le bloc 1-1.
+MD013_loop.2	Où est-ce que je vais ?
+MD014_loop.1	C'est le bloc 1-2.
+MD014_loop.2	Où est-ce que je vais ?
+MD015_loop.1	C'est le bloc 1-4.
+MD015_loop.2	Où est-ce que je vais ?
+MD016_loop.1	C'est l'entrée de la galerie Sun Road, bloc 2-2.
+MD016_loop.2	Où est-ce que je vais ?
+MD017_loop.1	C'est le bloc 2-3.
+MD017_loop.2	Où est-ce que je vais ?
+MD018_loop.1	C'est le bloc 3-2.
+MD018_loop.2	Où est-ce que je vais ?
+MD019_loop.1	C'est le bloc 3-3.
+MD019_loop.2	Où est-ce que je vais ?
+MD020_loop.1	C'est le bloc 4-3.
+MD020_loop.2	Où est-ce que je vais ?
+MD021_loop.1	C'est le bloc 5-1.
+MD021_loop.2	Où est-ce que je vais ?
+MD022_loop.1	C'est le bloc 5-3.
+MD022_loop.2	Où est-ce que je vais ?
+MD023_loop.1	C'est le bloc 5-4.
+MD023_loop.2	Où est-ce que je vais ?
+MD024_loop.1	C'est le bloc 6-2.
+MD024_loop.2	Où est-ce que je vais ?
+MD025_loop.1	C'est le bloc 6-3.
+MD025_loop.2	Où est-ce que je vais ?
+MD003_loop.1	Je suis devant le massif de fleurs.
+MD003_loop.2	Où est-ce que je vais ?
+MD004_loop.1	C'est une boutique d'accessoires.
+MD004_loop.2	Où est-ce que je vais ?
+MD005_loop.1	C'est le Big Apple Diner.
+MD005_loop.2	Où est-ce que je vais ?
+MD006.1	C'est YU★ZAWAYA.
+MD007_loop.1	C'est SAYYOU.
+MD007_loop.2	Où est-ce que je vais ?
+MD008_loop.1	C'est le parc d'Inokashira.
+MD008_loop.2	Où est-ce que je vais ?
+MD009_loop.1	Voici Yamano Musique.
+MD009_loop.2	Où est-ce que je vais ?
+MD010_loop.1	C'est BOOKSjb.co.
+MD010_loop.2	Où est-ce que je vais ?
+MD011_loop.1	C'est un fast-food.
+MD011_loop.2	Où est-ce que je vais ?
+MD012_loop.1	C'est LE NORD.
+MD012_loop.2	Où est-ce que je vais ?
+t140201	Asuka : Dis,|où tu comptes aller ?
+DLG_TALK01.1	Le reste m'intrigue aussi.
+t140202	Asuka : YU★ZAWAYA est juste là, pourtant.
+DLG_TALK01.2	En se promenant en ville, on découvre plein de choses.
+t140203	Asuka : J'ai dit : le toit de YU★ZAWAYA !
+DLG_TALK01.3	Oui...
+t140204	Asuka : Allez,|conduis-moi chez YU★ZAWAYA.
+MD001_FIRST_TALK.1	C'est elle qui veut y aller, et c'est moi qui dois la guider...
+t140205	Asuka : Alors, tu as assez vu la ville ?
+MD001_TALK.1	Je ne sais pas trop.
+t140206	Asuka : Tu peux chercher partout,|il n'y a rien.
+MD001_TALK.2	Ça m'intrigue, ces autres destinations...
+DLG_MD016.1	C'est l'entrée de la longue galerie marchande.
+DLG_MD016.2	Nous revoilà à l'entrée de la galerie marchande.
+t140207	Asuka : C'est dans l'autre sens, non ?
+DLG_MD016_TALK.1	Marchons juste un peu.
+DLG_MD016_TALK.2	Tiens, nous revoilà à l'entrée de la galerie marchande.
+t140208	Asuka : Je le vois bien,|merci !
+DLG_MD016_TALK.3	Du calme...
+t140209	Asuka : Allons du côté de la gare.
+DLG_MD016_TALK.4	D'accord.
+t140210	Asuka : Il y a des animaux trop drôles, sur ce toit !
+DLG_MD016_TALK.5	Des bêtes rares, tu veux dire ?
+t140211	Asuka : Oh !|La petite bague en diamant que je voulais !|J'aimerais l'essayer.
+DLG_MD004_TALK.1	Aïe, allons ailleurs.
+t140212	Asuka : Attends !
+DLG_MD004_TALK.2	Les bijoux, ce n'est pas pour les enfants.
+t140213	Asuka : Des boucles en argent, avec de vraies perles !|Je veux les essayer.
+DLG_MD004_TALK.3	Allez, allez, on va ailleurs.
+t140214	Asuka : Toi,|tu le fais exprès !
+DLG_MD004_TALK.4	C'était quel toit, déjà ?
+t140215	Asuka : J'y passerai au retour, c'est sûr !
+DLG_MD004_TALK.5	Bon, où aller ?
+t140216	Toku : Oh,|quelle ravissante|demoiselle !
+t140217	Asuka : Oh,|merci !|On mange ici !
+DLG_MD005_TALK.1	On doit aller à l'Institut après, une autre fois.
+t140218	Toku : Vous avez du succès, monsieur Shinji !|Ha ha ha !
+DLG_MD005_TALK.2	Euh...
+t140219	Toku : Quelle adorable princesse !|Je vous conseille le curry d'agneau.
+t140220	Asuka : Deux grands currys, deux !
+DLG_MD005_TALK.3	On allait chez YU★ZAWAYA...
+t140221	Toku : Ah,|dans ce cas,|c'est de l'autre côté de la gare.
+DLG_MD005_TALK.4	Merci beaucoup.
+t140222	Asuka : Tout ce que je déteste :|les carottes,|les poivrons,|les oignons... Beurk !
+DLG_MD007_TALK.1	Une vraie gamine.
+t140223	Asuka : Couper la viande et les légumes,|les faire sauter...|Quelle corvée !
+DLG_MD007_TALK.2	C'est amusant, quand on s'y met.
+t140224	Asuka : Aaah,|j'ai envie d'un flan !
+DLG_MD007_TALK.3	Voilà, fais comme si tu l'avais mangé. Suivant !
+t140225	Asuka : Les couples qui viennent au parc d'Inokashira|finissent par rompre !
+DLG_MD008_TALK.1	Tu m'aimes donc tant que ça ?
+t140226	Asuka : Oh,|tout de suite, tu te fais des idées !
+DLG_MD008_TALK.2	J'étais sûr qu'elle dirait ça.
+t140227	Asuka : Aaah, les pigeons m'encerclent !
+DLG_MD008_TALK.3	Ils sont venus manger Asuka ?
+t140228	Asuka : Toi, tu sais jouer|d'un instrument, non ?
+DLG_MD009_TALK.1	Du violoncelle, c'est tout.
+t140229	Asuka : Ils n'ont pas de livre sur moi ?
+DLG_MD010_TALK.1	Je n'en ai pas vu depuis des années.
+t140230	Asuka : Quel malpoli !
+DLG_MD010_TALK.2	Pardon, pardon.
+t140231	Asuka : Voyons, voyons,|que dit la mode, en ce moment ?
+DLG_MD010_TALK.3	Mademoiselle, on ne lit pas debout dans le magasin.
+t140232	Asuka : Et comme ça ?|Je lis assise !
+DLG_MD010_TALK.4	À t'asseoir comme un champion de sumo,|on va voir ta culotte !
+t140233	Asuka : Regarde pas,|idiot !
+DLG_MD010_TALK.5	Blanche...|Enfin non, où est-ce qu'on va... ?
+DLG_MD011_TALK.1	Un burger...
+t140234	Asuka : On dit un hamburger,|un hamburger !
+DLG_MD011_TALK.2	Chacun l'appelle comme il veut... Où aller ?
+DLG_MD011_TALK.3	Tu aimes la viande hachée, non ?
+t140235	Asuka : Et comment !|Les pâtes aussi !
+DLG_MD011_TALK.4	Où aller ?
+DLG_MD012_TALK.1	Une bonne odeur de thé flotte dans l'air.
+t140236	Asuka : Un scone noyé sous le sirop d'érable,|et hop, tout dans la bouche !
+DLG_MD012_TALK.2	C'est terriblement sucré.
+DensyaNori01Sengokubara.1	C'est le portillon de la gare de Sengokubara.
+DensyaNori01Sengokubara.2	Nous prenons le train jusqu'à la gare de Shin-Kichijoji.
+monorail01.1	Vrooooooooooum !
+monorail02.1	Vrooooooooooum !
+c039.1	Nous arrivons en gare de Shin-Kichijoji.
+v03902	Asuka : Youpi, j'ai hâte !
+v03903	Shinji : Ça coûte cher de descendre en route...
+v03904	Asuka : Radin !
+v04002	Shinji : C'est plein de Pen Pen !
+v04003	Asuka : Des manchots des sources chaudes...|Ça a un lien avec la biotechnologie ?
+v04005	Asuka : Ils sont mignons !
+v04006	Pen Pen : Hé, arrête de me fixer comme ça.
+v04007	Asuka : On dirait qu'il parle...
+v04008	Shinji : Je crois|que tu lui plais, Asuka.
+v04009	Asuka : Hé hé hé.
+v04010	Shinji : Tiens,|je vais te traduire le langage des manchots.
+v04011	Pen Pen : Oh !|À la base, j'ai un rôle régulier, moi !
+v04012	Shinji : « Je suis très heureux|de rencontrer Asuka. »
+v04013	Pen Pen : Sortez-moi de là, et vite !
+v04014	Shinji : « J'ai envie de manger du poisson. »
+v04015	Asuka : De la sardine crue, ça irait ?
+v04016	Pen Pen : Faites-moi sortir !|Je vous en prie !|On est amis, non ?!
+v04017	Asuka : Bon, on y va ?
+v04018	Shinji : Oui...
+v04019	Pen Pen : Aaah !|Asuka !|Shinji !|Attendez-moi !
+v04020	Pen Pen : #%@&*~|%@&*~

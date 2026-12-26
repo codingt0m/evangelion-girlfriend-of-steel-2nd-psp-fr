@@ -1,0 +1,93 @@
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+CHECK_TALK01.1	Il faut prévenir tout le monde.
+CHECK_TALK01.2	Ils sont tous partis pour Shin-Kichijoji.
+CHECK_TALK01.3	J'y vais, moi aussi.
+CHECK_TALK01.4	Il reste...
+MG002_a.1	Je n'ai pas encore prévenu tout le monde.
+CHECK_TALK02.1	=Et Asuka ? |Et Ayanami ? |Et Kaworu ? |Et Toji ?
+CHECK_TALK02.2	=Je dois encore prévenir : |Asuka|, |Ayanami|, |Kaworu|, |Toji|.
+t210303	Kensuke : Salut, Shinji !|Tu vas mieux ?
+MG003_a.1	Je suis en pleine forme.
+t210304	Kensuke : Il faut qu'on prépare l'exploration.|Je pensais faire ça à l'Apple Diner.
+MG003_a.2	Préparer...|On dirait un vrai travail...
+t210305	Kensuke : Je pars devant.|Préviens les autres !
+MG003_a.3	Hein... ? C'est à moi de le faire ?
+t210306	Kensuke : À l'Apple Diner de Shin-Kichijoji, hein !
+MG003_a.4	« Big Apple Diner », en fait...
+MG003_a.5	Asuka, Ayanami, Kaworu, Toji... Il faut que je les prévienne tous.
+MG004_a.1	La déléguée s'inquiète pour moi.
+t210301	Hikari : Ikari, ça va ?
+MG004_a.2	Je suis en pleine forme.
+t210301b	Hikari : J'étais inquiète.|N'en fais pas trop.
+MG004_a.3	Merci.
+t210302	Hikari : À plus tard.
+MG004_a.4	La déléguée s'approche, l'air inquiet.
+t210301.2	Hikari : Ikari, ça va ?
+MG004_a.5	Je vais beaucoup mieux. Pardon de t'avoir inquiétée.
+MG005_a.1	Asuka s'approche, l'air inquiet.
+t210307	Asuka : Tu m'as fait une de ces peurs !
+MG005_a.2	Je suis vraiment désolé.
+t210308	Asuka : N'en fais pas trop, d'accord ?
+MG005_a.3	Merci.
+t210309	Asuka : Une exploration ?|Ça a l'air amusant !
+MG005_a.4	Asuka part pour Shin-Kichijoji.
+MG006_a.1	Toji arrive, il ne tient pas en place.
+t210310	Toji : Hé, Ikari !|T'as pas vu Kensuke ?
+MG006_a.2	Il est parti à Shin-Kichijoji.
+t210310b	Toji : Il d'vait m'parler d'une exploration.
+MG006_a.3	Il a dit qu'on en parlerait à l'Apple Diner de Shin-Kichijoji.
+t210311	Toji : Compris !
+MG006_a.4	Toji part pour Shin-Kichijoji.
+MG009_a.1	Kaworu est dans la salle de musique, l'air mélancolique.
+t210312	Kaworu : Shinji,|quelle mésaventure.|Je me suis inquiété quand tu t'es évanoui.
+MG009_a.2	Merci.
+t210313	Kaworu : Une exploration...
+t210313b	Kaworu : Hé hé...
+t210313c	Kaworu : C'est entendu.
+MG009_a.3	Kaworu part pour Shin-Kichijoji.
+MG010_a.1	Une fille, toute seule, regarde le ciel.
+t210314	Ayanami : Tu n'as pas eu de chance.
+MG010_a.2	D'accord.
+t210314b	Ayanami : N'en fais pas trop, ça vaut mieux.
+t210315	Ayanami : Une exploration ?
+MG010_a.3	Ils sont en train de préparer un plan.
+t210316	Ayanami : C'est noté.
+MG010_a.4	Ayanami part pour Shin-Kichijoji.
+KensukeNoDengon.1	Kensuke veut préparer une exploration. Il nous attend à l'Apple Diner de Shin-Kichijoji.
+KensukeNoDengon.2	Kensuke veut préparer une exploration. Il nous attend à l'Apple Diner de Shin-Kichijoji.
+KensukeNoDengon.3	Kensuke veut... enfin, pareil que tout à l'heure.
+KensukeNoDengon.4	Et patati... et patata...
+v07701	Toji : Alors, ça va mieux ?
+v07702	Shinji : Oui,|je me sens très bien.
+v07703	Kensuke : Écoute un peu|mon plan.
+v07704	Shinji : Un plan ?
+v07705	Toji : Paraît que Kensuke|est allé fouiner du côté du lac.
+v07706	Kensuke : Voilà :|pendant la construction du GeoFront,|on a creusé plusieurs galeries...
+v07706b	Kensuke : On appelle ça des tunnels pilotes.|J'en ai découvert un !
+v07706c	Kensuke : C'est un secret militaire|qui pourrait nous coûter la vie !
+v07707	Ritsuko : N'approchez pas des endroits dangereux.
+v07708_a	Toji et Kensuke : D'accord !
+v07709	Toji : Nous, on r'tourne en classe.
+v07710	Kensuke : On vous laisse tous les deux.
+v07801	Ritsuko : Comment te sens-tu ?
+v07802	Shinji : Ça va mieux.
+v07803	Ritsuko : Contre les coups de chaleur,|rien ne vaut les fruits et légumes d'été.
+v07804	Shinji : Oui...
+v07805	Ritsuko : Tu dois t'ennuyer, au lit.|Habille-toi, et tu pourras retourner en classe.

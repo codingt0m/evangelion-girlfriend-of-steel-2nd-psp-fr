@@ -1,0 +1,140 @@
+MA004.1	Shin-Kichijoji~♪ Shin-Kichijoji~♪ Attention à la marche en descendant.
+MD001_loop.1	C'est la place de la gare.
+MD001_loop.2	Où est-ce que je vais ?
+MD013_loop.1	C'est le bloc 1-1.
+MD013_loop.2	Où est-ce que je vais ?
+MD014_loop.1	C'est le bloc 1-2.
+MD014_loop.2	Où est-ce que je vais ?
+MD015_loop.1	C'est le bloc 1-4.
+MD015_loop.2	Je vois un bâtiment, on dirait un magasin de musique.
+MD015_loop.3	Ce magasin, là-bas, ce ne serait pas...
+MD015_loop.4	Où est-ce que je vais ?
+MD016_loop.1	C'est l'entrée de la galerie Sun Road, bloc 2-2.
+MD016_loop.2	Où est-ce que je vais ?
+MD017_loop.1	C'est le bloc 2-3.
+MD017_loop.2	Où est-ce que je vais ?
+MD018_loop.1	C'est le bloc 3-2.
+MD018_loop.2	Où est-ce que je vais ?
+MD019_loop.1	C'est le bloc 3-3.
+MD019_loop.2	Où est-ce que je vais ?
+MD020_loop.1	C'est le bloc 4-3.
+MD020_loop.2	Où est-ce que je vais ?
+MD021_loop.1	C'est le bloc 5-1.
+MD021_loop.2	Où est-ce que je vais ?
+MD022_loop.1	C'est le bloc 5-3.
+MD022_loop.2	Où est-ce que je vais ?
+MD023_loop.1	C'est le bloc 5-4.
+MD023_loop.2	Où est-ce que je vais ?
+MD024_loop.1	C'est le bloc 6-2.
+MD024_loop.2	Où est-ce que je vais ?
+MD025_loop.1	C'est le bloc 6-3.
+MD025_loop.2	Où est-ce que je vais ?
+MD003_loop.1	Je suis devant le massif de fleurs.
+MD003_loop.2	Où est-ce que je vais ?
+MD004_loop.1	C'est une boutique d'accessoires.
+MD004_loop.2	Où est-ce que je vais ?
+MD005_loop.1	C'est le Big Apple Diner.
+MD005_loop.2	Où est-ce que je vais ?
+MD006_loop.1	C'est YU★ZAWAYA.
+MD006_loop.2	Où est-ce que je vais ?
+MD007_loop.1	C'est SAYYOU.
+MD007_loop.2	Où est-ce que je vais ?
+MD008_loop.1	C'est le parc d'Inokashira.
+MD008_loop.2	Où est-ce que je vais ?
+MD010_loop.1	C'est BOOKSjb.co.
+MD010_loop.2	Où est-ce que je vais ?
+MD011_loop.1	C'est un fast-food.
+MD011_loop.2	Où est-ce que je vais ?
+MD012_loop.1	C'est LE NORD.
+MD012_loop.2	Où est-ce que je vais ?
+t120201	Kaworu : Je m'en remets entièrement à toi, Shinji.|Je veux sentir ton affection.
+DLG_TALK01.1	Cherchons le magasin de musique.
+DLG_TALK01.2	Kaworu, tu sais où est le magasin de musique ?
+t120202	Kaworu : Savoir que ce magasin existe|et se souvenir d'y être allé|sont deux choses différentes.
+DLG_TALK01.3	En clair...
+t120203	Kaworu : J'ai oublié.
+DLG_TALK01.4	... Cherchons le magasin de musique.
+t120204	Kaworu : Marcher ainsi|apaise mon cœur.
+DLG_TALK01.5	Kaworu va vraiment à son rythme.
+DLG_TALK01.6	J'ai l'impression qu'on est déjà en train de se perdre.
+t120205	Kaworu : Voir la foule rassemblée|donne-t-il aux gens|le sentiment d'être unis ?
+DLG_TALK01.7	Avec autant de monde, pas étonnant que les rues soient compliquées.
+DLG_TALK01.8	Cette ville est faite pour qu'on s'y perde.
+t120206	Kaworu : Tu m'inspires confiance, aujourd'hui.
+DLG_TALK01.9	En fait, Kaworu est un grand naïf, non ?
+DLG_MD016.1	C'est l'entrée de la longue galerie marchande.
+DLG_MD016.2	Nous revoilà à l'entrée de la galerie marchande.
+t120207	Kaworu : Une rue commerçante chaleureuse.|J'y partage ta chaleur.
+DLG_MD016_TALK.1	On va de quel côté ?
+t120208	Kaworu : Ce n'est pas du côté de la gare.
+DLG_MD016_TALK.2	Ah bon ?
+t120209	Kaworu : Au fond de la galerie, me dit une voix|venue d'un coin de ma mémoire.
+DLG_MD016_TALK.3	Tu lis dans une boule de cristal ?
+t120210	Kaworu : Oublie tes hésitations|et profite de l'instant.
+DLG_MD016_TALK.4	Tu oublies complètement|qu'on doit aller à l'Institut, après.|Dépêchons-nous.
+DLG_MD004_TALK.1	Il y a des bagues et des boucles d'oreilles en vitrine.
+t120211	Kaworu : Y a-t-il un bijou en argent qui t'irait ?
+DLG_MD004_TALK.2	Pas la peine, je te dis.
+t120212	Kaworu : Ces boucles d'oreilles t'iraient bien.
+DLG_MD004_TALK.3	Mais je suis un garçon.
+t120213	Toku : Tiens donc !|Soyez les bienvenus !
+DLG_MD005.1	Ce n'est pas l'heure de manger.
+t120214	Toku : Venez donc manger, pour une fois !|Mon steak au poivre est un délice.
+DLG_MD005_TALK.1	On cherche un magasin de musique.
+t120215	Toku : Ah,|Yamano Musique ?|C'est dans la même rue.
+DLG_MD005_TALK.2	C'est vrai ?
+t120216	Kaworu : Sur le toit, il y a un circuit de voitures radiocommandées.
+DLG_MD006_TALK.1	Tu t'y connais ?
+t120217	Kaworu : Simple culture générale.
+DLG_MD006_TALK.2	Une culture très pointue, alors...
+DLG_MD006_TALK.3	Un mouton se tricote un pull avec sa propre laine.
+t120218	Kaworu : 100 % pure laine, tout naturel.
+DLG_MD006_TALK.4	Kaworu aussi est 100 % nature...
+DLG_MD006_TALK.5	Ce n'est pas un magasin de musique.
+DLG_MD007_TALK.1	On perce un radis blanc pour en faire une flûte ?
+t120219	Kaworu : Avec une carotte, c'est plus facile.
+DLG_MD007_TALK.2	Tu as déjà essayé ?
+DLG_MD007_TALK.3	On s'achète du lait à boire ?
+t120220	Kaworu : Pour recycler une brique de lait, le plus simple|est d'en couper le fond au cutter :|elle s'ouvre toute seule.
+DLG_MD007_TALK.4	Il vit seul...
+DLG_MD007_TALK.5	C'est un supermarché.
+t120221	Kaworu : Il y a des carpes.
+DLG_MD008_TALK.1	Un grand étang, on se sent libre, ici.
+t120222	Kaworu : On dit que les amoureux qui prennent une barque ici|finissent toujours par se séparer...
+DLG_MD008_TALK.2	Ça porte malheur, cette histoire.
+t120223	Kaworu : Nous sommes deux garçons,|nous resterons donc amoureux pour toujours.
+DLG_MD008_TALK.3	On ne pourrait pas être des amis plus normaux ?
+t120224	Kaworu : Des pigeons picorent.
+DLG_MD008_TALK.4	Attention à ce qui tombe du ciel.
+t120225	Kaworu : L'homme ne vit pas que de pain...
+DLG_MD010_TALK.1	C'est une librairie.
+t120226	Kaworu : Y a-t-il un livre sur nous ?
+DLG_MD010_TALK.2	Je pense que oui.
+t120227	Kaworu : Les mangas sont au premier étage.
+DLG_MD010_TALK.3	Allez, vite, au magasin de musique.
+t120229	Kaworu : Un fast-food...|...|...|...|...|...|...|...|...|...|...|...|...
+DLG_MD011_TALK.1	J'aimerais qu'on passe à autre chose...
+t120230	Kaworu : Shinji,|un fast-food.
+DLG_MD011_TALK.2	Tu insistes.
+t120231	Kaworu : Un fast-food plein de souvenirs.
+DLG_MD011_TALK.3	Le passé, on le garde dans son cœur...
+t120232	Kaworu : Le café a-t-il le parfum de l'intelligence...|ou bien...|celui de l'amour ?
+DLG_MD012_TALK.1	Alors Kaworu aime le café...
+DLG_MD012_TALK.2	Je boirais bien un thé.
+t120233	Kaworu : Dans un salon de thé,|on prend un darjeeling ou un earl grey ?
+DLG_MD012_TALK.3	À Osaka, il y a une drôle d'expression pour dire « prendre un thé ».
+c027.1	Voici Yamano Musique.
+v02701	Shinji : Quel bel instrument.|Il est trop bien pour moi.
+v02702	Kaworu : Il y aura un concert à la salle municipale de Neo Tokyo-3. Jouons-y en duo.
+c027b.1	Kaworu : Moi au violon,|et toi au violoncelle.
+v02703	Shinji : Moi ? J'en suis incapable.
+v02704	Kaworu : Je veux jouer avec toi, Shinji.
+v02705	Shinji : Mais...
+v02706	Kaworu : Tu connais cette histoire ?
+v02707	Kaworu : Un pianiste|ne peut s'empêcher d'être fasciné|par son propre piano.
+v02708	Shinji : Un violoncelle,|ce n'est pas un piano...
+v02709	Kaworu : Jouer d'un instrument,|c'est exprimer ses émotions.
+v02710	Shinji : Hein ?
+v02711	Kaworu : Pour chacun de nous,|vient un jour où il faut|laisser sortir toutes ses émotions.
+v02712	Shinji : Un duo|au concert...
+v02801	Est-ce que je dois accepter l'invitation de Kaworu... ?|...|Monter sur scène|et faire entendre mon violoncelle...

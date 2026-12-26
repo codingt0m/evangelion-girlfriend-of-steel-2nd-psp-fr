@@ -1,0 +1,145 @@
+MQ004_BOUKEN_KAISHI.1	C'est la gare du funiculaire du GeoFront.
+MQ005_loop.1	C'est la porte du GeoFront.
+MQ005_loop.2	Où est-ce que je vais ?
+MQ006_loop.1	C'est le couloir A-1.
+MQ006_loop.2	Où est-ce que je vais ?
+MQ007_loop.1	C'est le couloir B-1.
+MQ007_loop.2	Où est-ce que je vais ?
+MQ008_loop.1	C'est le couloir B-2.
+MQ008_loop.2	Où est-ce que je vais ?
+MQ009_loop.1	Ce sont les bains.
+MQ009_loop.2	Où est-ce que je vais ?
+MQ010_loop.1	C'est l'infirmerie.
+MQ010_loop.2	Où est-ce que je vais ?
+MQ011_loop.1	C'est la cafétéria.
+MQ011_loop.2	Où est-ce que je vais ?
+MQ012_loop.1	Ce sont les toilettes.
+MQ012_loop.2	Où est-ce que je vais ?
+MQ013_loop.1	C'est l'escalator E-1.
+MQ013B_loop.1	C'est l'escalator E-1.
+MQ014_loop.1	C'est l'ascenseur V-1.
+MQ014_loop.2	Où est-ce que je vais ?
+MQ015_loop.1	C'est le couloir C-1.
+MQ015B_loop.1	C'est le couloir C-1.
+MQ016_loop.1	Ce sont les ascenseurs L-1.
+MQ016_loop.2	Où est-ce que je vais ?
+MQ017_loop.1	C'est le couloir C-2.
+MQ017B_loop.1	C'est le couloir C-2.
+MQ018_loop.1	C'est le champ de pastèques de Kaji.
+MQ018_loop.2	Où est-ce que je vais ?
+MQ019_loop.1	Ce sont les ascenseurs L-2.
+MQ019_loop.2	Où est-ce que je vais ?
+MQ020_loop.1	C'est le coin des distributeurs.
+MQ020_loop.2	Où est-ce que je vais ?
+MQ021_loop.1	C'est le vestiaire.
+MQ021_loop.2	Où est-ce que je vais ?
+MQ023_loop.1	Ce sont les ascenseurs L-3.
+MQ023_loop.2	Où est-ce que je vais ?
+MQ024_loop.1	C'est le couloir G-4.
+MQ024B_loop.1	C'est le couloir G-4.
+MQ025_loop.1	C'est le laboratoire du professeur Akagi.
+MQ025_loop.2	Où est-ce que je vais ?
+MQ026_loop.1	C'est le centre de commandement.
+MQ026_loop.2	Où est-ce que je vais ?
+MQ032_loop.1	Ce sont les ascenseurs L-4.
+MQ032_loop.2	Où est-ce que je vais ?
+MQ032_TALK.1	Et si je cherchais à cet étage ?
+MQ032_TALK.2	D'après Hyuga, mon père est à l'étage au-dessus.
+MQ033_loop.1	C'est le couloir.
+MQ033_loop.2	C'est un cul-de-sac...
+MQ033_loop.3	Où est-ce que je vais ?
+MQ033_TALK.1	C'est un cul-de-sac...
+MQ040_BOUKEN_KAISHI.1	Ce sont les ascenseurs L-5.
+MQ040_BOUKEN_KAISHI.2	Allons voir un autre étage.
+MQ040_loop.1	Ce sont les ascenseurs L-5.
+MQ040_loop.2	Où est-ce que je vais ?
+MESSAGE_MQ005.1	Je suis venu le chercher jusqu'ici, mais c'est un peu loin...
+MESSAGE_MQ005.2	Je ferais peut-être mieux de redescendre...
+MESSAGE_MQ006.1	Je suis monté bien haut...
+MESSAGE_MQ006.2	Où est passé papa... ?
+MESSAGE_MQ007.1	Est-ce que papa est au fond ?
+MESSAGE_MQ007.2	Où est passé papa... ?
+MESSAGE_MQ008.1	Est-ce que papa est au fond ?
+MESSAGE_MQ008.2	Où est passé papa... ?
+MESSAGE_MQ009.1	Papa aussi prend des bains. C'est important, un adulte propre.
+MESSAGE_MQ009.2	Il n'est pas là...
+MESSAGE_MQ010.1	Papa aussi peut tomber malade. Reste en bonne santé, papa.
+MESSAGE_MQ010.2	Je vous dis qu'il n'est pas là...
+MESSAGE_MQ011.1	Papa aussi peut avoir faim, mais il n'est pas là...
+MESSAGE_MQ011.2	Il n'est pas là...
+MESSAGE_MQ012.1	Papa aussi doit y aller, parfois...
+MESSAGE_MQ012.2	Il n'est pas là...
+MESSAGE_MQ013.1	C'est l'escalator.
+MESSAGE_MQ013.2	C'est l'escalator.
+MESSAGE_MQ014.1	Où peut bien être papa ?
+MESSAGE_MQ014.2	À quel étage est papa ?
+MESSAGE_MQ015.1	C'est un tapis roulant.
+MESSAGE_MQ015.2	C'est un tapis roulant.
+MESSAGE_MQ016.1	Un endroit où papa aurait pu aller...
+MESSAGE_MQ016.2	Il est difficile à trouver...
+MESSAGE_MQ017.1	C'est un tapis roulant.
+MESSAGE_MQ017.2	C'est un tapis roulant.
+MESSAGE_MQ018.1	Papa est peut-être venu manger une pastèque.
+MESSAGE_MQ018.2	Une opération militaire à base de pastèques...
+MESSAGE_MQ019.1	Il est à cet étage... ?
+MESSAGE_MQ019.2	Peut-être pas...
+MESSAGE_MQ020.1	Papa aussi peut avoir soif...
+MESSAGE_MQ020.2	Il n'est pas là non plus...
+MESSAGE_MQ021.1	Papa n'a aucune raison de se changer...
+MESSAGE_MQ021.2	Papa en combinaison... Je préfère ne pas l'imaginer...
+MESSAGE_MQ023.1	Papa pourrait bien être à cet étage...
+MESSAGE_MQ023.2	Il est peut-être à un autre étage.
+MESSAGE_MQ024.1	Un endroit où papa pourrait être...
+MESSAGE_MQ024.2	Un endroit où papa pourrait être...
+MESSAGE_MQ025.1	Ni Ritsuko, ni papa...
+MESSAGE_MQ025.2	Non, il n'est pas ici.
+MESSAGE_MQ026.1	Papa devrait être ici, mais je ne le vois pas.
+MESSAGE_MQ026.2	Papa n'est pas là.
+MESSAGE_MQ040.1	Si loin sous terre, l'air est très humide.
+MESSAGE_MQ040.2	Où est-ce que papa pourrait être... ?
+t150211	Misato : Le commandant Ikari n'est pas encore là.
+t150212	Maya : Nous avons ordre d'attendre|son arrivée.
+t150213	Ritsuko : Le réglage de la pression du sas|prend vingt minutes,|ça tombe bien.
+t150214	Misato : Shinji chéri,|tu veux bien aller chercher ton père ?
+t150215	Shinji : Moi ?
+t150216	Ritsuko : Et si Shinji se perd ?
+t150217	Misato : Ça fait partie de l'entraînement.
+t150218	Shinji : J'y vais.
+t150219	Ritsuko : Commandant,|le réglage de la pression du sas|est terminé.
+t150220	Gendo : Bien.
+t150221	Misato : Merci,|Shinji.
+MESSAGE_GENDO_MITSUKARU.1	Oui.
+t150222	Hyuga : Tu es Shinji, c'est ça ?
+MESSAGE_TACHIIRIKINSHI.1	Bonjour.
+t150223	Hyuga : La zone est interdite, on ne passe pas pour l'instant.
+MESSAGE_TACHIIRIKINSHI.2	Ah bon.
+t150224	Hyuga : Tiens, te revoilà.
+MESSAGE_HYUGA_TAZUNE.1	Je cherche papa... Enfin, le commandant Ikari.
+t150225	Hyuga : Le commandant doit être à l'étage au-dessus.
+MESSAGE_HYUGA_TAZUNE.2	Merci beaucoup.
+c042.1	Papa...
+c042.2	Un père et un fils qui n'ont vraiment rien à se dire. Et puis, ça me gêne...
+v04301	Shinji : J'ai mal aux oreilles...
+v04302	Asuka : Ça va casser...
+v04303	Toji : Ouh, ça fiche la trouille !
+v04304	Kensuke : C'est ça, un sas ?
+v04305	Kaworu : J'ai hâte...
+v04306	Ayanami : La porte va s'arracher...
+v04401	Shinji : C'est gigantesque.|Alors voilà ce qui passionne tant les adultes...
+v04402	Ritsuko : Quand on les voit tous les cinq,|on sent la présence de Dieu.
+v04403	Shinji : Ces espèces de robots...|ils sont vivants ?
+v04404	Ritsuko : Tu veux savoir ?|C'est un secret.
+v04405	Shinji : L'humain artificiel|Evangelion...
+v04406	Ritsuko : Pour moi, les Eva|sont un bon souvenir.|Le temps passé avec ton père.
+v04407	Shinji : Vous avez l'air heureuse,|Ritsuko.
+v04408	Ritsuko : J'ai foncé sans me retourner,|voilà tout.
+v04409	Professeur Akagi,|veuillez vous rendre à la console.
+v04410	Ritsuko : À plus tard,|Shinji.
+v04411	Shinji : Une odeur de rouge à lèvres...
+v04501	Shinji : Hein ?
+v04502	Kensuke : Hé hé hé,|j'ai apporté mon appareil photo.
+v04503	Shinji : On a le droit|de prendre des photos ?
+v04504	Kensuke : Garde ça pour toi.|Je te le prêterai après.
+v04505	Shinji : Hein... ?|Euh...
+choix1	Ascenseur V-1
+choix2	Parler à mon père|Retourner au sas sans un mot

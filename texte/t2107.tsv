@@ -1,0 +1,74 @@
+MA002.1	Togendaiii~♪ Correspondance avec les bus pour Kojiri.
+MA002_loop.1	C'est la gare de Togendai.
+MA002_loop.2	L'air est pur, c'est agréable.
+MA002_loop.3	Quand je respire à fond, j'ai l'impression de me laver de l'intérieur.
+MA002_loop.4	C'est ici qu'on prend le bus.
+MA002_loop.5	Où est-ce que je vais ?
+MB001_loop.1	C'est la gare routière de Togendai.
+MB001_loop.2	Le bus pour Kojiri attend de partir.
+MB001_loop.3	J'ai l'impression qu'on part en pleine nature...
+MB001_loop.4	Kojiri, « le bout du lac »... Il doit y avoir un lac...
+MB001_loop.5	Est-ce que le tunnel est au fond des montagnes... ?
+MB001_loop.6	Ou bien allons-nous vers une vallée profonde... ?
+MB001_loop.7	Rien que d'y penser, mon cœur s'emballe...
+MB001_loop.8	Boum, boum...
+MB001_loop.9	Où est-ce que je vais ?
+MB007_loop.1	C'est l'arrêt de bus de Kojiri.
+MB007_loop.2	On entend les vagues.
+MB007_loop.3	Kojiri est donc bien au bord du lac.
+MB007_loop.4	Où est-ce que je vais ?
+MR004_loop.1	C'est la rive de Kojiri.
+MR004_loop.2	Un grand lac d'eau douce s'étend devant nous.
+MR004_loop.3	Toute l'eau de ce lac vient de la pluie.
+MR004_loop.4	Il paraît que c'était autrefois le cratère d'un volcan.
+MR004_loop.5	Et le GeoFront se trouve sous le lac.
+MR004_loop.6	On se croirait dans un film de science-fiction.
+MR004_loop.7	Où est-ce que je vais ?
+ML001_loop.1	Les immeubles à miroirs BK17 s'alignent devant nous.
+ML001_loop.2	Ces miroirs géants envoient la lumière du soleil dans le GeoFront.
+ML001_loop.3	Hauts comme des immeubles, ils captent la lumière et l'envoient sous terre par des tubes de verre.
+ML001_loop.4	Grâce à cette lumière, on vit dans le GeoFront comme à la surface.
+ML001_loop.5	Où est-ce que je vais ?
+t210675	Kensuke : On ne va pas faire demi-tour|maintenant !
+DLG_ML001_TALK.1	C'est vrai, je ne suis pas tout seul.
+DLG_ML001_TALK.2	J'allais l'oublier.
+ML002_loop.1	On voit la porte de sortie des Eva, à flanc de montagne.
+ML002_loop.2	Une porte de fer grande comme un court de tennis, tournée vers le ciel.
+ML002_loop.3	On dirait un rideau de magasin géant.
+ML002_loop.4	Si elle s'ouvrait quand on est dessus, on tomberait d'au moins cent mètres.
+ML002_loop.5	Cent mètres, c'est vite dit, mais c'est haut comme un gratte-ciel.
+ML002_loop.6	Où est-ce que je vais ?
+ML003_loop.1	On voit la prise qui alimente les Eva.
+ML003_loop.2	Une prise électrique...
+ML003_loop.3	Si je la touche, est-ce que je m'électrocute ?
+ML003_loop.4	Quand j'étais petit, une expérience m'avait donné des picotements dans les doigts.
+ML003_loop.5	En cours de sciences ou en faisant une bêtise à la maison, je ne sais plus.
+ML003_loop.6	La décharge m'a peut-être fait perdre la mémoire...
+ML003_loop.7	J'ai envie de la toucher.
+ML003_loop.8	Et si je la touchais ?
+ML003_loop.9	Aaaaaah !
+ML003_loop.10	J'ai eu peur.
+ML003_loop.11	À vous, derrière l'écran : ne faites jamais ça chez vous.
+ML003_loop.12	Zut, je suis tout décoiffé.
+ML003_loop.13	Un coup de peigne, et voilà.
+ML003_loop.14	Où est-ce que je vais ?
+bus01.1	Vroum, vroum, vroum, pouët, pouët !
+MM001A.1	Un sentier continue dans les hautes herbes.
+MM001A.2	On suit un chemin de montagne, dans l'herbe.
+MM001A.3	Kensuke est venu jusqu'ici tout seul...
+v08001	Shinji : Des arbres, des rochers, de la mousse...|C'est donc ça, l'entrée du tunnel.
+v08002	Kensuke : Voilà la porte 26.|Regardez,|il y a même écrit « 26 » dessus.
+v08003	Toji : La montagne au-d'ssus d'nos têtes,|l'air humide qui r'monte du lac...|Et dans l'tunnel,|il fait tout noir...
+v08004	Asuka : Il y a une grille.|On peut entrer ?
+v08005st	Ayanami : Cette tache, sur le mur... On dirait un visage...
+v08006st	Kaworu : Ce bruit de vent... On dirait une voix de femme...
+v08007	Toji : Aaah !|Arrêtez|d'nous faire peur, vous deux !
+v08008	Kensuke : Tu es d'accord avec moi, Ikari ?
+v08009	Shinji : Tous ensemble|dans le tunnel,|la peur s'envole.
+v08010	Toji : On dirait un slogan d'la sécurité routière !
+v08011	Toji : Aaaah !
+v08012	Toji : Un corbeau...|Ouf...
+choix1	Marcher...
+choix2	Marcher....
+choix3	Marcher.....
+choix4	Marcher......

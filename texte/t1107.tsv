@@ -1,0 +1,152 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001.1	J'ai encore cours, sortir du collège, ce serait...
+DLG_MG001.2	« Rien ne sert de courir, il faut partir à point. »
+DLG_MG001.3	Un proverbe qui dit qu'à trop se presser, on finit par échouer.
+DLG_MG001.4	Je suis drôlement cultivé...
+DLG_MG001.5	On m'attend à l'infirmerie, je ne peux pas sortir du collège...
+DLG_MG001.6	Je dirai que je marchais pour ma santé... Mais au fait, pourquoi on m'a convoqué ?
+DLG_MG002.1	Et si on auscultait mes baskets ?
+DLG_MG002.2	Mais enfin, ce sont les casiers à chaussures, ici.
+DLG_MG002.3	L'infirmerie ne sent pas le moisi comme ça.
+DLG_MG002.4	On m'attend à l'infirmerie.
+DLG_MG002.5	Il fait très beau dehors.
+DLG_MG003.1	Tout le monde s'est moqué de moi, j'avais honte.
+DLG_MG003.2	Les cours sont finis, c'est la pause. Où aller ?
+DLG_MG003.3	L'infirmerie, c'est...
+DLG_MG003.4	Les cours sont finis, c'est la pause. Où aller ?
+DLG_MG004.1	Ici, c'est la salle de cuisine, pas l'infirmerie.
+DLG_MG004.2	J'aimerais qu'on me mijote un bon petit plat...
+DLG_MG005.1	Un livre compliqué, voilà de quoi me polir l'esprit.
+DLG_MG005.2	Frotte, frotte...
+DLG_MG005.3	Ou alors, je pourrais cultiver l'obéissance et aller à l'infirmerie.
+DLG_MG005.4	Aller à l'infirmerie... Ou pas ?
+DLG_MG005.5	Y a-t-il un livre qui m'expliquerait comment vivre ?
+DLG_MG005.6	La vie, c'est s'interroger sans cesse... Je fais mon philosophe.
+DLG_MG005.7	Il y a énormément de livres.
+DLG_MG006.1	La nouvelle, que j'ai rencontrée aujourd'hui.
+DLG_MG006.2	Elle m'accusait, alors je me suis fâché, mais...
+DLG_MG006.3	Rei Ayanami... Elle m'intrigue un peu.
+DLG_MG006.4	On m'attend à l'infirmerie.
+DLG_MG007.1	Allez, je vais me faire faire un bandage par le principal adjoint.
+DLG_MG007.2	Dans la salle des profs ?
+DLG_MG007.3	Je fais les questions et les réponses.
+DLG_MG007.4	Allez, je vais me faire faire un bandage par le principal.
+DLG_MG007.5	Dis donc, tu joues, là, non ?
+DLG_MG007.6	C'est un jeu, c'est normal de jouer...
+DLG_MG007.7	On m'attend à l'infirmerie.
+DLG_MG008.1	Ça sent le désinfectant.
+DLG_MG008.2	Il n'y a personne.
+DLG_MG009.1	Ici, côté santé, il n'y a que les baguettes du gros tambour, pour se masser les épaules.
+DLG_MG009.2	Les baguettes, ce sont les bâtons posés sur le tambour.
+DLG_MG009.3	Rien à voir avec l'infirmerie.
+DLG_MG009.4	On m'attend à l'infirmerie.
+DLG_MG009.5	Il y a un gros tambour.
+DLG_MG009.6	Normal, c'est la salle de musique.
+DLG_MG009.7	Il y a aussi un piano.
+DLG_MG009.8	Normal, c'est la salle de musique.
+DLG_MG009.9	Beethoven me sourit.
+DLG_MG009.10	Normal, c'est la salle de musique.
+DLG_MG009.11	La nuit, le piano se met à jouer tout seul. Hé hé hé...
+DLG_MG009.12	Mais non, mais non...
+DLG_MG010.1	Ça ressemble à l'infirmerie ?
+DLG_MG010.2	On m'attend à l'infirmerie.
+DLG_MG010.3	Prenons le soleil, c'est bon pour les os.
+DLG_MG011.1	Il y a une balle à poils par terre.
+DLG_MG011.2	Hein ? On ne dit pas « balle à poils » ?
+DLG_MG011.3	Toutes mes excuses.
+DLG_MG011.4	Il paraît que le prince du tennis s'entraîne ici.
+DLG_MG011.5	Faites comme si je n'avais rien dit.
+DLG_MG011.6	...
+DLG_MG012_SYARE.1	Et si je faisais un jeu de mots...
+DLG_MG012_SYARE.2	C'est la cour...
+DLG_MG012_SYARE.3	Et la cour, justement...
+DLG_MG012_SYARE.4	C'est celle du Roi-Soleil...
+DLG_MG012_SYARE.5	Et si je faisais un jeu de mots...
+DLG_MG012_SYARE.6	C'est la cour...
+DLG_MG012_SYARE.7	Et la cour, justement...
+DLG_MG012_SYARE.8	Bon, je vais faire court...
+DLG_MG012_SYARE.9	Et si je faisais une parodie bien classique...
+DLG_MG012_SYARE.10	C'est la cour...
+DLG_MG012_SYARE.11	En somme, voici ce que vous voulez me demander :
+DLG_MG012_SYARE.12	« Où est l'infirmerie ? »
+DLG_MG012_SYARE.13	......
+DLG_MG012_SYARE.14	C'est nul ?
+DLG_MG012_SYARE.15	J'étais en route pour l'infirmerie.
+DLG_MG013.1	On pourrait aussi être devant la piscine...
+DLG_MG014.1	Vous connaissez un gâteau appelé « Sibérie » ?
+DLG_MG014.2	De la gelée de haricots rouges entre deux tranches de génoise.
+DLG_MG014.3	C'est sucré.
+DLG_MG014.4	Un connaisseur ! Soyons amis...
+DLG_MG014.5	En y réfléchissant, je parle tout seul...
+DLG_MG014.6	Il en sait plus que moi. Un fanatique des gâteaux... ?
+DLG_MG014.7	Assez parlé tout seul...
+t110701	Misato : Shinji chéri !|Tu vas bien ?
+D1107_001.1	Bonjour, madame Misato.
+t110702	Misato : Ah là là !|Shinji !|Tu as un de ces succès avec les filles !
+D1107_001.2	Vous me gênez.
+t110703	Misato : Ah oui, au fait :|on t'attend à l'infirmerie,|dépêche-toi d'y aller.
+D1107_001.3	C'est pour quoi ?
+t110704	Misato : Tiens,|c'était pour quoi, déjà... ?|Tu verras bien sur place !
+D1107_001.4	À l'infirmerie, d'accord.
+t110705	Hikari : Il ne faut pas|te disputer avec Ayanami.
+D1107_002.1	C'est Asuka qui se disputait, moi...
+t110706	Hikari : Ikari,|tu es le petit ami d'Asuka, après tout.
+D1107_002.2	Son petit ami... Même la déléguée pense ça de nous...
+c018.1	C'est Ritsuko Akagi qui m'attendait à l'infirmerie.
+v01901	Ritsuko : La nouvelle...
+v01902	Shinji : ...
+v01903	Ritsuko : Shinji, elle t'intéresse, cette fille ?
+v01904	Shinji : Pas tant que ça...|Moyennement.
+v01905	Ritsuko : Moyennement...
+v01906	Shinji : Euh...
+v01907	Ritsuko : Tu te couches tard ?
+v01918	Shinji : Pas trop...
+v01919	Ritsuko : Moyennement ?
+v01920	Shinji : Oui...|Moyennement.
+v01921	Shinji : Hein... ?
+v01922	Ritsuko : Tu bois des sodas ?|Des boissons gazeuses.
+v01923	Shinji : Des fois...
+v01924	Ritsuko : Des fois, donc...
+v01925	Shinji : Vos recherches,|elles portent sur quoi ?
+v01926	Ritsuko : Ne t'en fais pas,|ton corps est assez souple.
+v01927	Shinji : Euh...
+v01928	Ritsuko : Ton père|est un homme merveilleux.
+v01929	Shinji : Vous le voyez à l'Institut ?
+v01930	Ritsuko : Nous sommes toujours ensemble.
+c019.1	......
+v01932	Ritsuko : Tu sais,|j'aime ton père, Shinji.
+c019.2	......
+v01934	Ritsuko : Ça te fait un choc ?
+v01935	Shinji : Non, pas du tout...
+v01936	Ritsuko : Je veux dire que je l'admire.
+choix1	Abstiens-toi|Vas-y, dis-le
+choix2	Abstiens-toi|Vas-y, dis-le
+choix3	Abstiens-toi|Vas-y, dis-le
+choix4	Non. C'est russe ?|Je connais|Je connais l'ours blanc !

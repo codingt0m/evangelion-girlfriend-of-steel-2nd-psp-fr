@@ -1,0 +1,73 @@
+MM028_loop.1	Un croisement, dans les tunnels les plus profonds.
+MM028_loop.2	Où est-ce que je vais ?
+MM031_loop.1	C'est un cul-de-sac.
+MM031_loop.2	Où est-ce que je vais ?
+MM029_loop.1	Un croisement, près de la Fossa Magna.
+MM029_loop.2	Où est-ce que je vais ?
+MM032_loop.1	On ne peut pas aller plus loin... ?
+MM032_loop.2	Où est-ce que je vais ?
+MM032_c.1	Jetons un œil. Ça mène peut-être quelque part.
+oyoyo01.1	Ouh là là...
+MM028_a.1	Des poutres soutiennent la roche.
+MM028_a.2	Des dizaines de piliers de fer résistent à la pression.
+MM028_TALK.1	Tout le tunnel a l'air de trembler. C'est à cause de la profondeur ?
+MM028_TALK.2	Ces gros piliers sont pleins de métal, et pourtant ils ont l'air prêts à se briser.
+MM028_TALK.3	S'ils cédaient, on nous retrouverait dans des milliers d'années, à l'état de fossiles.
+MM028_TALK.4	Ces grondements, parfois... Ce sont des tunnels qui s'écroulent ?
+MM029_a.1	La Fossa Magna. Une roche fragile, qui coupe les couches du sol en deux.
+MM029_TALK.1	Un peu d'explication.|C'est une grande faille qui traverse le centre du Japon.
+MM029_TALK.2	Si le Japon s'enfonçait dans la mer, ça commencerait sans doute ici.
+MM029_TALK.3	La Fossa Magna sépare la géologie de l'est et de l'ouest du Japon.
+MM029_TALK.4	L'humour japonais aussi : il n'est pas le même à l'ouest et à l'est de la Fossa Magna.
+MM029_TALK.5	Et le bouillon des nouilles : plutôt léger d'un côté, plutôt sauce soja de l'autre.
+MM029_TALK.6	Quand l'Est et l'Ouest mangent dans le même restaurant de ramen, ils ne sont jamais d'accord.
+t220904	Asuka : J'ai mal aux jambes.
+MM031_TALK.1	Des poutres retiennent la roche de toutes leurs forces.
+MM031_TALK.2	Une pierre pareille sur la tête, ça ferait mal.
+MM031_TALK.3	Nous sommes sous Hakone. Il y a peut-être de la lave derrière ce mur.
+MM031_a.1	Un cul-de-sac...
+t220905	Kensuke : Fais un peu attention, Ikari !
+MM031_a.2	C'est encore ma faute... ?
+MM031_a.3	On a beau revenir, c'est un cul-de-sac...
+t220905.2	Kensuke : Fais un peu attention, Ikari !
+MM031_a.4	Tu n'as qu'à nous guider, Kensuke.
+t220905.3	Kensuke : Fais un peu attention, Ikari !|(C'est toujours, toujours ma faute...)
+MM031_a.5	La troisième fois sera la bonne...
+t220905.4	Kensuke : Fais un peu attention, Ikari !
+MM031_a.6	Mais je fais attention...
+t220905.5	Kensuke : Fais un peu attention, Ikari !
+MM031_a.7	C'est un raisonnement : à force de revenir, il se passera bien quelque chose.
+t220905.6	Kensuke : Fais un peu attention, Ikari !|(C'est toujours, toujours, toujouuurs ma faute...)
+t220905.7	Kensuke : Fais un peu attention, Ikari !
+MM031_a.8	Fais un peu attention, Kensuke !
+t220905.8	Kensuke : Fais un peu attention, Ikari !
+MM031_a.9	Fais un peu attention, Kensuke !
+MM031_a.10	Bon, ça suffit, maintenant.
+MM031_a.11	Hein ?! On continue ?
+t220905.9	Kensuke : Fais un peu attention, Ikari !
+MM031_a.12	Je fais attention, Kensuke.
+t220905.10	Kensuke : Fais un peu attention, Ikari !
+MM031_a.13	Je fais attention, Kensuke.
+MM031_a.14	Il n'y a plus rien.
+MM031_a.15	Plus rien, je te dis.
+MM031_a.16	Rien.
+MM031_a.17	...
+MM031_a.18	Bon, d'accord...
+MM031_a.19	Mais c'est vraiment la dernière fois...
+t220905.11	Kensuke : Fais un peu attention, Ikari !
+MM031_a.20	Je fais attention, Kensuke.
+MM032_TALK.1	On voit une sorte de porte.
+MM032_TALK.2	J'ai l'impression qu'elle peut s'ouvrir.
+t220906	Toji : Encore un cul-d'-sac ?|Y en a marre.
+MM032_a.1	Il y a une porte...
+MM032_a.2	Il y a une porte.
+v10101	Shinji : J'ai mal au ventre...
+v10102	Ayanami : Qu'est-ce qu'il y a ?
+v10103	Shinji : Et toi, Ayanami, ça va ?|Aïe...
+v10104	Ayanami : Qu'est-ce qu'on fait ? Il faut appeler à l'aide !
+v10104b	Ayanami : Oh,|un téléphone de secours !|J'appelle !
+v10105	Kensuke : Aaah ! Attends un peu !
+v10106	Ayanami : Allô ?
+v10107	Ici le centre de commandement.|Ligne d'urgence B5963.|Je vous écoute.
+v10108	Ayanami : Nous avons un malade.|C'est Shinji Ikari, le pilote de l'Eva-01.
+v10109	Bien reçu.|Restez où vous êtes et attendez-nous.

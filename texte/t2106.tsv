@@ -1,0 +1,249 @@
+MD001_loop.1	C'est la place de la gare.
+MD001_loop.2	Où est-ce que je vais ?
+MD013_loop.1	C'est le bloc 1-1.
+MD013_loop.2	Où est-ce que je vais ?
+MD014_loop.1	C'est le bloc 1-2.
+MD014_loop.2	Où est-ce que je vais ?
+MD015_loop.1	C'est le bloc 1-4.
+MD015_loop.2	Où est-ce que je vais ?
+MD016_loop.1	C'est l'entrée de la galerie Sun Road, bloc 2-2.
+MD016_loop.2	Où est-ce que je vais ?
+MD017_loop.1	C'est le bloc 2-3.
+MD017_loop.2	Où est-ce que je vais ?
+MD018_loop.1	C'est le bloc 3-2.
+MD018_loop.2	Où est-ce que je vais ?
+MD019_loop.1	C'est le bloc 3-3.
+MD019_loop.2	Où est-ce que je vais ?
+MD020_loop.1	C'est le bloc 4-3.
+MD020_loop.2	Où est-ce que je vais ?
+MD021_loop.1	C'est le bloc 5-1.
+MD021_loop.2	Où est-ce que je vais ?
+MD022_loop.1	C'est le bloc 5-3.
+MD022_loop.2	Où est-ce que je vais ?
+MD023_loop.1	C'est le bloc 5-4.
+MD023_loop.2	Où est-ce que je vais ?
+MD024_loop.1	C'est le bloc 6-2.
+MD024_loop.2	Où est-ce que je vais ?
+MD025_loop.1	C'est le bloc 6-3.
+MD025_loop.2	Où est-ce que je vais ?
+MD003_loop.1	Je suis devant le massif de fleurs.
+MD003_loop.2	Où est-ce que je vais ?
+MD004_loop.1	C'est une boutique d'accessoires.
+MD004_loop.2	Où est-ce que je vais ?
+MD005_loop.1	C'est le Big Apple Diner.
+MD005_loop.2	Où est-ce que je vais ?
+MD006_loop.1	C'est YU★ZAWAYA.
+MD006_loop.2	Où est-ce que je vais ?
+MD007_loop.1	C'est SAYYOU.
+MD007_loop.2	Où est-ce que je vais ?
+MD008_loop.1	C'est le parc d'Inokashira.
+MD008_loop.2	Où est-ce que je vais ?
+MD009_loop.1	Voici Yamano Musique.
+MD009_loop.2	Où est-ce que je vais ?
+MD010_loop.1	C'est BOOKSjb.co.
+MD010_loop.2	Où est-ce que je vais ?
+MD011_loop.1	C'est un fast-food.
+MD011_loop.2	Où est-ce que je vais ?
+MD012_loop.1	C'est LE NORD.
+MD012_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+oyoyo02.1	Ouh là là...
+DLG_MD001_TALK.1	On voit l'entrée de la gare.
+t210601	Kensuke : Pour aller au tunnel, il faut prendre le train.
+t210602	Toji : Bon, on l'prend, c'train ?
+t210603	Kensuke : Il suffit d'entrer dans la gare.
+DLG_MD001_TALK02.1	On voit l'entrée de la gare.
+DLG_MD001_TALK02.2	Pour aller au tunnel, il faut prendre le train.
+DLG_MD001_TALK02.3	Bon, on l'prend, c'train ?
+DLG_MD001_TALK02.4	Voilà que je parle comme Toji...
+DLG_MD001_TALK02.5	Il suffit d'entrer dans la gare.
+DLG_MD001_TALK02.6	Le tunnel hanté... Le « tunnanté », en abrégé.
+DLG_MD001_TALK02.7	On dirait un nom de plat. Le tunnanté.
+DLG_MD001_TALK02.8	Et un tunnanté, un !
+DLG_MD001_TALK02.9	Non, ça n'existe pas...
+DLG_MD003_TALK.1	C'est joli, les fleurs. Ça apaise.
+t210604	Kensuke : Laisse tomber les fleurs,|on va au tunnel !
+t210613	Kaji : Tiens,|ça t'irait bien, non ?
+t210614	Maya : Vous croyez ?|Ce n'est pas|un peu voyant... ?
+t210615	Kaji : Pas du tout.|Ça mettrait ta beauté en valeur.
+t210616	Maya : Kaji,|entre madame Katsuragi,|le professeur Akagi|et moi,|qui préférez-vous ?
+t210617	Kaji : Toi,|bien sûr.
+t210618	Maya : C'est vrai ?
+t210619	Kaji : Oh,|cette bague en platine et diamant, voilà qui est bien.
+t210620	Maya : Mais...|madame Katsuragi|n'en portait pas une comme ça... ?
+t210621	Kaji : Tu crois ?|Un jour, je te ferai visiter mon champ|et goûter mes délicieuses pastèques.
+t210622	Maya : Vous détournez|toujours|la conversation.|(Qu'est-ce que je fais... ?)
+t210605	Asuka : Ouah !|Un pendentif en forme de larme !|Dis, Shinji,|tu me l'achètes ?
+DLG_MD004_TALK02.1	Hein ?
+t210606	Ayanami : Et pourquoi|Ikari devrait-il|te l'acheter ?!
+t210607	Asuka : Pourquoi|tu t'énerves ?!
+t210608	Ayanami : Qu'est-ce que tu as dit ?!|(Allons, allons...)
+t210609	Asuka : Combien de fois tu vas revenir ici ?|Ah !|Tu me l'achètes, finalement ?
+DLG_MD004_TALK02.2	Hein ?
+t210610	Ayanami : Certainement pas !|Hein, Ikari ?
+DLG_MD004_TALK02.3	Euh... Ah... Non...
+t210611	Asuka : Tu es de quel côté, toi ?!|(Gloups.)
+t210612	Kensuke : Allons, allons,|avançons.
+DLG_MD005_TALK.1	Allons voir l'entrée du tunnel.
+t210623	Kensuke : On va au tunnel, non ?
+t210624	Kensuke : Prenons le train.
+DLG_MD005_TALK02.1	Me revoilà ici.
+t210625	Kaworu : Tu fais des achats ?
+t210626	Kensuke : Aujourd'hui, on va juste voir le tunnel.|Pas besoin de matériel.
+DLG_MD007_TALK.1	Oui, allons-y.
+TOILE_PRINT_COUNT.1	=1|2|3|4|5|6|7|8|9|Mille
+t210627	Toji : J'reviens,|j'vais aux toilettes.
+TOILE_TOJI.1	On t'attend ici.
+TOILE_TOJI.2	D'accord, on t'attend.
+TOILE_TOJI.3	=| fois de suite ?
+t210628	Asuka : Quoi ?!
+TOILE_TOJI.4	=| fois ?!
+TOILE_TOJI.5	Vas-y autant de fois que tu veux.
+TOILE_TOJI.6	Tu collectionnes les toilettes publiques ? Tu en fais une carte ?
+TOILE_TOJI.7	Quoi que je dise, tu réponds toujours la même chose ?
+TOILE_TOJI.8	On est tous avec toi !
+TOILE_TOJI.9	Fais comme tu veux.
+TOILE_TOJI.10	Va.
+t210629	Toji : Ouais !
+TOILE_TOJI.11	Ah bon...
+TOILE_TOJI.12	...
+TOILE_TOJI.13	Pssssssssh...|Un passionné de toilettes publiques, on n'y peut rien...
+t210630	Toji : Me r'voilà !
+TOILE_TOJI.14	Tu as fait vite.
+TOILE_TOJI.15	Ça va mieux ?
+TOILE_TOJI.16	Ça vaut mieux que de se retenir.
+TOILE_TOJI.17	Tu en avais, des réserves...
+TOILE_TOJI.18	=(Et de |...)
+TOILE_TOJI.19	Il faudra que tu me donnes l'adresse du site avec ta carte.
+TOILE_TOJI.20	...
+TOILE_TOJI.21	Félicitations pour ta victoire !
+TOILE_TOJI.22	Tirons la chasse sur tout ça.
+TOILE_TOJI.23	...
+t210627.2	Toji : J'reviens,|j'vais aux toilettes.
+TOILE_TOJI_SHOP.1	Tu vas dans les toilettes du magasin ?
+TOILE_TOJI_SHOP.2	On n'a rien commandé, alors fais vite.
+TOILE_TOJI_SHOP.3	Tu ferais mieux d'aller aux toilettes publiques.
+TOILE_TOJI_SHOP.4	Euh... C'est pour la grosse commission ?
+TOILE_TOJI_SHOP.5	Fais comme tu veux...
+t210629.2	Toji : Ouais !
+TOILE_TOJI_SHOP.6	On n'a rien commandé, pourtant...
+TOILE_TOJI_SHOP.7	Au moins, il a la forme...
+TOILE_TOJI_SHOP.8	Il entre sans rien demander...
+TOILE_TOJI_SHOP.9	Laisse-les propres, au moins...
+TOILE_TOJI_SHOP.10	...
+TOILE_TOJI_SHOP.11	Pssssssssh...|Que doivent penser les vendeurs... ?
+TOILE_TOJI_SHOP.12	Pour nous qui attendons, c'est gênant...
+TOILE_TOJI_SHOP.13	C'est un besoin naturel, on n'y peut rien...
+TOILE_TOJI_SHOP.14	N'utilise pas trop de papier...
+TOILE_TOJI_SHOP.15	...
+TOILE_TOJI_SHOP.16	(Pardon...)
+TOILE_TOJI_SHOP.17	...
+t210630.2	Toji : Me r'voilà !
+TOILE_TOJI_SHOP.18	Merci aux vendeurs...
+TOILE_TOJI_SHOP.19	Sortons vite...
+TOILE_TOJI_SHOP.20	Pardon pour le dérangement...
+TOILE_TOJI_SHOP.21	Et lave-toi bien les mains...
+TOILE_TOJI_SHOP.22	...
+t210635	Kaji : Vous êtes tous ensemble ?
+t210636	Asuka : Kaji !
+t210637	Maya : Quelle surprise !
+t210638	Asuka : Pourquoi vous êtes ensemble, tous les deux ?!
+t210639	Kaji : On vient de se croiser.
+t210640	Maya : Oui,|c'est un pur hasard.
+t210641	Asuka : Grrr !
+t210642	Kaji : Oh, l'orage menace. Repli, repli !
+DLG_MD008_TALK.1	Kaji et Maya se replient à toute vitesse, main dans la main !
+DLG_MD008_TALK.2	Replions-nous aussi, avant que l'orage éclate...
+t210632	Toji : Oh,|là-bas,|deux amoureux qui s'bécotent !
+DLG_MD008_TALK02.1	Hein ?!|Où ça ?|Où ça, où ça ?!|Où ?|Où ?|Où ?|Où ?|Où ça ?!
+t210633	Asuka : Ah, les garçons,|quelle misère !|(Je lui fais pitié.)
+t210631	Kensuke : Il n'y a pas d'entrée de tunnel dans ce parc.
+DLG_MD008_TALK02.2	Merci bien pour ce conseil.|(Et voilà ma réponse, pleine d'ironie...)
+t210634	Toji : C'est pas là qu'on d'vait aller !|(Même Toji se fâche...)
+DLG_MD009_TALK.1	Nous voilà au magasin de musique.
+t210643	Kaworu : Toi au violoncelle, Shinji,|et moi au violon.
+DLG_MD009_TALK.2	Kaworu...
+t210644	Asuka : Arrêtez de vous dévorer des yeux, tous les deux !|Vous êtes agaçants !
+DLG_MD009_TALK.3	Asuka me malmène. Que c'est bon...|(Mais non, pas du tout...)
+DLG_MD010_TALK.1	Tiens, tiens,|cet homme qui feuillette une revue, c'est Fuyutsuki, le bras droit de mon père !
+t210645	Fuyutsuki : Pion en 1-5,|le pion prend,|la lance prend,|pion en 1-5,|la lance prend,|pion en 1-4...|Les noirs y perdent.
+DLG_MD010_TALK.2	Bonjour.
+t210646	Fuyutsuki : Je participe bientôt à un tournoi amateur de shogi.|Je révise avec cette revue.
+t210647	Asuka : Du shogi ?
+DLG_MD010_TALK.3	(Filons, avant qu'il comprenne qu'on va au tunnel...)
+FUYUTUKI_SHOGI.1	Tiens, tiens,|revoilà Fuyutsuki, avec un plateau de shogi devant lui, cette fois.
+FUYUTUKI_SHOGI.2	Un plateau en cyprès, ça a l'air lourd. Dommage que vous ne puissiez pas le voir.
+t210648	Fuyutsuki : Sans pions, la partie est perdue.|Le général d'argent pleure.
+FUYUTUKI_SHOGI.3	Il pleure ?
+t210649	Fuyutsuki : C'est le mot d'un ancien champion.|Mais mon général d'argent à moi ne pleure pas.
+FUYUTUKI_SHOGI.4	Ah bon.|(Moi non plus, je ne pleure pas...)
+FUYUTUKI_SHOGI.5	Tiens, tiens,|Fuyutsuki porte son plateau en cyprès en bandoulière. Dommage que vous ne puissiez pas le voir.
+t210650	Fuyutsuki : L'argent en 3-7...|Je n'aurais jamais pensé à ce coup.
+FUYUTUKI_SHOGI.6	Le shogi peut donc passionner à ce point...
+FUYUTUKI_SHOGI.7	Emporté par le flot des clients, Fuyutsuki disparaît.
+FUYUTUKI_SHOGI.8	Oh !|Fuyutsuki surgit tout à coup !
+t210651	Fuyutsuki : Extraordinaire,|ce coup !|C'est une partie d'un vieux championnat :|le légendaire|« argent en 3-7 » !
+FUYUTUKI_SHOGI.9	Ah bon.
+t210652	Fuyutsuki : Tu n'as pas l'air très ému.|Écoute bien :|ce coup paraît inutile, mais en fait...
+FUYUTUKI_SHOGI.10	Fuyutsuki : Il prépare l'action de la tour.|Si on l'ignore, elle entre dans le camp...|Si on répond...
+FUYUTUKI_SHOGI.11	...
+t210653	Fuyutsuki : Et voilà pourquoi.
+FUYUTUKI_SHOGI.12	Je n'ai pas compris... grand-chose.
+t210654	Fuyutsuki : Comment ?|Alors|je reprends tout depuis le début.|(Non merci. Au revoir.)
+DLG_MD011_TALK.1	Ça sent bon, ici.
+t210655	Ayanami : Tu veux encore prendre un thé ?
+DLG_MD011_TALK.2	C'est vrai, on allait voir le tunnel.
+DLG_MD011_TALK.3	Le burger de riz à l'œuf est arrivé !
+DLG_MD011_TALK.4	J'en mangerais bien un...
+DLG_MD011_TALK.5	Du riz de Niigata, un œuf au plat bien frais,|une viande juteuse...
+t210656	Kensuke : Allez, on y va !
+DLG_MD011_TALK.6	Et si on mangeait un hamburger ?
+t210657	Asuka : Oh oui !
+DLG_MD011_TALK.7	Miam, miam... Voilà, on fait comme si.
+t210658	Kensuke : Allons au tunnel avant la nuit !
+t210659	Hyuga : Vous êtes tous ensemble ?
+DLG_MD012_TALK.1	Oui.|Et vous, qu'est-ce que vous faites, Hyuga ?
+t210660	Hyuga : Je monte un ordinateur.
+DLG_MD012_TALK.2	Sur la table d'un café ?
+t210661	Hyuga : J'ai acheté toutes les pièces,|et je n'ai pas pu attendre d'être chez moi.|Regardez :|le dernier écran à cristaux liquides !
+DLG_MD012_TALK.3	Le serveur nous regarde.|L'eau est renversée,|la table est rayée,|et votre carton écrase le voisin...
+t210662	Hyuga : Bah, ce sont des détails.
+DLG_MD012_TALK.4	Si vous le dites...
+t210662b	Hyuga : Au fait,|Misato n'est pas avec vous ?
+DLG_MD012_TALK.5	Misato ? Pourquoi ?
+t210662c	Hyuga : Oh,|pour rien, ha ha ha !
+t210663	Hyuga : Vous revoilà ?|Regardez,|j'ai fini !|Un ordinateur grande tour !
+DLG_MD012_TALK.6	Il l'a monté en entier...|Sur une table de café...|Une caisse en métal d'un mètre de haut...
+t210664	Hyuga : Il ne reste plus|qu'à installer le système.|Il n'y a pas une prise, ici ?
+DLG_MD012_TALK.7	Vous allez l'allumer ici ?
+t210665	Hyuga : J'ai hâte de le configurer.
+DLG_MD012_TALK.8	Vous devriez arrêter, vous gênez tout le monde.
+t210666	Hyuga : Tu crois ?|Alors,|vous prendrez bien un thé avec moi ?|Non, je plaisante.|Ah, si Misato était là...
+DLG_MD012_TALK.9	Hyuga n'est plus là.
+DLG_MD013_TALK.1	C'est la troisième fois que je passe par ici.
+t210667	Toji : Ça fait quatre fois qu'on passe ici !
+t210668	Kaworu : J'ai l'impression que nous tournons en rond...
+t210669	Kaworu : Avec toi, Shinji,|j'irais n'importe où.|Même si nous nous perdons.
+DLG_MD013_TALK02.1	On devait prendre le train.
+DLG_MD016_TALK.1	C'est la deuxième fois qu'on passe ici.
+DLG_MD016_TALK.2	Tiens, ça fait quatre fois qu'on passe ici.
+DLG_MD016_TALK.3	Et de six...
+DLG_MD016_TALK.4	Allons à l'entrée de la gare.
+t210671	Kensuke : C'est vers la gare qu'il faut aller.
+DLG_MD017_TALK.1	La troisième fois sera la bonne...
+DLG_MD017_TALK.2	C'est bien par là, non ?
+t210670	Ayanami : Ne me demande pas, je n'en sais rien.
+DLG_MD017_TALK.3	(Grrr...) Bon, je ne demande plus...
+t210672	Asuka : Dis donc, tu ne te serais pas perdu ?
+DLG_MD017_TALK.4	Ma vie n'est qu'un long détour... Et alors... ?
+DLG_MD018_TALK.1	C'est grand, Shin-Kichijoji.
+DLG_MD018_TALK.2	Et de cinq, pour cette rue.
+DLG_MD018_TALK.3	Il faut aller vers la gare.
+t210673	Kaworu : C'est vraiment par ici ?
+DLG_MD025_TALK.1	Fais-moi confiance, camarade...
+DLG_MD025_TALK.2	Tiens, c'est la quatrième fois... qu'on passe ici ?
+t210674	Asuka : Dis donc, tu ne serais pas un peu perdu ?
+DLG_MD025_TALK.3	Dans la vie, tu veux dire... ?
+DLG_MD025_TALK.4	Allons vers la gare.
+MA004.1	Le train pour Togendai entre en gare~♪ Reculez derrière la ligne jaune.
+monorail01.1	Vrooooooooooum !

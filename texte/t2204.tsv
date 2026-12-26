@@ -1,0 +1,62 @@
+MM006b_loop.1	À 400 mètres dans le tunnel G26, nous arrivons au premier croisement.
+MM006b_loop.2	Où est-ce que je vais ?
+MM007b_loop.1	Nous sommes au milieu du tunnel.
+MM007b_loop.2	Où est-ce que je vais ?
+MM008b_loop.1	C'est un cul-de-sac.
+MM008b_loop.2	Où est-ce que je vais ?
+MM009.1	J'ai décidé de tourner à gauche.
+MM009b_loop.1	Nous avons pris à gauche, au croisement.
+MM009b_loop.2	Où est-ce que je vais ?
+MM006_a.1	Le tunnel se divise.|De quel côté aller ?
+MM006_a.2	Nous revoilà là où le tunnel se divise.
+MM006_a.3	Tout à l'heure, on est allés tout droit, alors maintenant...
+t220401	Asuka : Fais un peu attention !|(Grrr...)
+MM006_a.4	De quel côté aller ?
+MM006_a.5	Nous revoilà ici.
+MM006_a.6	On n'arrête pas d'aller et venir... Évidemment...
+MM006_TALK.1	Une machine ronfle. À quoi peut-elle servir ?
+MM006_TALK.2	Ce tunnel mène donc bien au GeoFront.
+t220402	Toji : T'es sûr qu'c'est par là ?
+MM006_b.1	Allons plutôt tout droit.
+MM007_a.1	Allons tout droit.
+MM007_a.2	On est déjà passés par ici.
+MM007_a.3	On est déjà passés par ici.
+MM007_a.4	Revenons sur nos pas.
+MM007_a.5	Au bout du compte, on va peut-être devoir revenir...
+MM007_TALK.1	Il n'y a personne, les machines ont l'air de tourner toutes seules.
+MM007_TALK.2	Ça sent le composant électrique brûlé.
+MM007_TALK.3	Il fait froid, mais mes frissons viennent d'ailleurs...
+MM008_a.1	Un cul-de-sac.
+MM008_a.2	La roche dépasse et l'eau suinte. Mieux vaut vite faire demi-tour.
+MM008_a.3	Nous revoilà ici.
+MM008_a.4	On a beau revenir, c'est toujours un cul-de-sac.
+MM008_TALK.1	Un mur de béton coupe le tunnel net.
+MM008_TALK.2	Après avoir creusé jusqu'ici, ils auraient pu finir...
+MM008_TALK.3	À l'échelle du GeoFront, un tunnel de plus ou de moins, ça ne compte pas...
+t220403	Ayanami : Marcher ensemble dans le noir,|ça fait battre le cœur.
+MM009_a.1	Oui... (Ces mots me font un peu plaisir...)
+t220404	Asuka : Dites donc, ça ne me plaît pas, ça !
+t220405	Ayanami : Ah bon ?
+t220406	Asuka : Pff !|Et toi, Shinji, qu'est-ce que tu as à sourire bêtement ?!|(Mais non ! Crois-moi...)
+t220407	Ayanami : Dis, on ne fait pas des allers et retours au même endroit ?|(D'un coup, elle me reprend... Elle me fait peur...)
+MM009_TALK.1	Des lampes éclairent le tunnel à intervalles réguliers, jusqu'au bout.
+MM009_TALK.2	Là où la roche est à nu, on dirait que ça va s'écrouler.
+oyoyo01.1	Ouh là là...
+v08701	Shinji : On est trop loin de Kensuke et des autres.
+v08702	Ayanami : Il suffit d'aller tout droit.
+v08703	Shinji : Rien que nous deux, quelle chance...
+v08704	Ayanami : Quand on a peur ensemble,|on tombe amoureux,|il paraît.
+v08705	Shinji : Ah bon...
+v08706	Ayanami : Si je tombais amoureuse de toi...|Ce serait bien embêtant.
+v08707	Shinji : Ça me gêne, ce que tu dis.
+v08708st	Voix d'Asuka : Shinji !|Vous suivez, au moins ?
+v08709	Shinji : On est là !|On marche !
+v08710	Ayanami : Dis, Asuka...
+v08711	Shinji : Hein ?
+v08712	Ayanami : Les garçons|aiment ce genre|de fille ?
+v08713	Shinji : Je crois qu'elle a du succès.
+v08714	Ayanami : Et toi ?|Vous êtes toujours ensemble.
+v08715	Shinji : Asuka et moi, on est amis.|Je ne pense pas à elle comme à une fille.
+v08716	Ayanami : Ah bon,|vous êtes seulement amis.
+v08717	Shinji : Et alors ?
+v08718	Ayanami : Bah,|tant mieux.

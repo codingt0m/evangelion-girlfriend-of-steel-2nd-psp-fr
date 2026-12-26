@@ -1,0 +1,212 @@
+MD001_loop.1	C'est la place de la gare.
+MD001_loop.2	Où est-ce que je vais ?
+MD013_loop.1	C'est le bloc 1-1.
+MD013_loop.2	Où est-ce que je vais ?
+MD014_loop.1	C'est le bloc 1-2.
+MD014_loop.2	Où est-ce que je vais ?
+MD015_loop.1	C'est le bloc 1-4.
+MD015_loop.2	Où est-ce que je vais ?
+MD016_loop.1	C'est l'entrée de la galerie Sun Road, bloc 2-2.
+MD016_loop.2	Où est-ce que je vais ?
+MD017_loop.1	C'est le bloc 2-3.
+MD017_loop.2	Où est-ce que je vais ?
+MD018_loop.1	C'est le bloc 3-2.
+MD018_loop.2	Où est-ce que je vais ?
+MD019.1	C'est le bloc 3-3. Il y a foule.
+MD019_loop.1	C'est le bloc 3-3.
+MD019_loop.2	Où est-ce que je vais ?
+MD020_loop.1	C'est le bloc 4-3.
+MD020_loop.2	Où est-ce que je vais ?
+MD021_loop.1	C'est le bloc 5-1.
+MD021_loop.2	Où est-ce que je vais ?
+MD022_loop.1	C'est le bloc 5-3.
+MD022_loop.2	Où est-ce que je vais ?
+MD023_loop.1	C'est le bloc 5-4.
+MD023_loop.2	Où est-ce que je vais ?
+MD024_loop.1	C'est le bloc 6-2.
+MD024_loop.2	Où est-ce que je vais ?
+MD025_loop.1	C'est le bloc 6-3.
+MD025_loop.2	Où est-ce que je vais ?
+MD003_loop.1	Je suis devant le massif de fleurs.
+MD003_loop.2	Où est-ce que je vais ?
+MD004_loop.1	C'est une boutique d'accessoires.
+MD004_loop.2	Où est-ce que je vais ?
+MD005_loop.1	C'est le Big Apple Diner.
+MD005_loop.2	Où est-ce que je vais ?
+MD006_loop.1	C'est YU★ZAWAYA.
+MD006_loop.2	Où est-ce que je vais ?
+MD007.1	C'est SAYYOU.
+MD008_loop.1	C'est le parc d'Inokashira.
+MD008_loop.2	Où est-ce que je vais ?
+MD009_loop.1	Voici Yamano Musique.
+MD009_loop.2	Où est-ce que je vais ?
+MD010_loop.1	C'est BOOKSjb.co.
+MD010_loop.2	Où est-ce que je vais ?
+MD011_loop.1	C'est un fast-food.
+MD011_loop.2	Où est-ce que je vais ?
+MD012_loop.1	C'est LE NORD.
+MD012_loop.2	Où est-ce que je vais ?
+t320101	Asuka : Elles étaient nulles, ces images.|Les ovnis,|Nessie,|les tsuchinokos...|C'est du pareil au même.
+DLG_FIAST01.1	Moi, je l'ai vu. J'aimerais que tu comprennes la magie des créatures inconnues...
+t320102	Asuka : Maintenant, on va acheter de quoi cuisiner.
+DLG_FIAST01.2	Pour ça, c'est chez SAYYOU.
+t320103	Asuka : Je déciderai du menu|une fois au magasin.
+DLG_FIAST01.3	Qu'est-ce qu'elle va bien nous faire... ?
+t320104	Asuka : C'est toi qui vas le manger, Shinji.|J'y mettrai tout mon amour.
+DLG_FIAST01.4	Si elle pouvait aussi y mettre du goût...
+t320105	Asuka : Petite devinette !|Dans quel magasin|trouve-t-on de quoi cuisiner ?
+DLG_ALTATVSHOW.1	Pour ça, chez SAYYOU, je dirais...
+t320106	Asuka : Ding, dong !
+DLG_ALTATVSHOW.2	Nous allons donc chez SAYYOU.
+DLG_ALTATVSHOW.3	C'est bizarre, les passants ont l'air pressés.
+DLG_ALTATVSHOW.4	On entend parler les gens.
+t320107	Monsieur : Il paraît qu'on voit quelque chose d'incroyable sur l'écran de la rue !
+t320108	Dame : Allons donc voir ces images mystérieuses au bloc 3-3, très chère !
+t320110	Denzel Washi-ton : A street #3-3 !
+t320109	Réalisateur : Le bloc 3-3, hein !
+DLG_ALTATVSHOW.5	Qu'est-ce qu'il y a, au bloc 3-3 ?
+t320111	Asuka : Allons voir !
+DLG_ALTATVSHOW.6	Où est le bloc 3-3 ?
+DLG_ALTATVSHOW.7	Tout le monde va vers le bloc 3-3, on dirait.
+DLG_ALTATVSHOW.8	Où est le bloc 3-3... ?
+DLG_TVSHOW_TALK02.1	On dirait que toute la ville va vers le bloc 3-3.
+DLG_TVSHOW_TALK02.2	Par un si bel après-midi, qu'est-ce qui les agite comme ça ?
+DLG_TVSHOW_TALK02.3	Pour intéresser tout ce monde, ce doit être énorme.
+DLG_TVSHOW_TALK02.4	À la télé... Ce doit être le journal.
+DLG_TVSHOW_TALK02.5	J'ai été surpris de croiser Denzel Washi-ton.
+DLG_TVSHOW_TALK02.6	Pour la Coupe du monde de football, je comprendrais, mais là...
+DLG_TVSHOW_TALK02.7	Mais que se passe-t-il donc ?
+DLG_MD001_TALK02.1	Le fameux bloc 3-3 doit être au fond de la galerie Sun Road.
+DLG_MD001_TALK02.2	La pluie s'est arrêtée, le ciel est tout bleu.
+DLG_MD001_TALK02.3	La pluie a chassé la poussière, c'est agréable.
+DLG_MD001_TALK02.4	Un temps parfait pour faire des courses.
+DLG_MD001_TALK02.5	Où est donc SAYYOU ?
+t320112	Toku : Monsieur Shinji,|ce n'est pas le moment de flâner !|Allez voir au bloc 3-3 !
+DLG_MD013_TALK.1	Justement, on le cherche.
+t320113	Toku : Voyons,|c'est en tournant au coin du bloc 5-1 !
+DLG_MD013_TALK.2	Monsieur Toku a déjà disparu dans la ville...
+t320114	Asuka : Allons-y, nous aussi !
+DLG_MD013_TALK.3	D'accord.
+DLG_MD013_TALK02.1	Achetons de quoi faire la cuisine d'Asuka.
+DLG_MD014_TALK02.1	Un magasin qui vend des produits frais...
+DLG_MD015_TALK02.1	Un magasin qui vend des produits frais...
+DLG_MD016_TALK02.1	Où est donc SAYYOU ?
+DLG_MD017_TALK02.1	Où est donc SAYYOU ?
+DLG_MD018_TALK02.1	Où est donc SAYYOU ?
+DLG_MD019_TALK02.1	Où est donc SAYYOU ?
+DLG_MD020_TALK02.1	Où est donc SAYYOU ?
+DLG_MD021_TALK.1	Voilà le bloc 5-1 dont parlait monsieur Toku.
+DLG_MD021_TALK.2	Le bloc 3-3 est juste après.
+DLG_MD021_TALK02.1	Où est donc SAYYOU ?
+DLG_MD022_TALK02.1	SAYYOU est tout près.
+DLG_MD023_TALK02.1	Où est donc SAYYOU ?
+DLG_MD024_TALK02.1	Où est donc SAYYOU ?
+DLG_MD025_TALK02.1	Où est donc SAYYOU ?
+DLG_MD003_TALK02.1	Ventre affamé n'a pas d'yeux pour les fleurs. Sauf pour les choux-fleurs, bien plus utiles...
+DLG_MD003_TALK02.2	Le chou-fleur, c'est nourrissant et plein de vitamines.
+DLG_MD003_TALK02.3	Si je ne sers que du chou-fleur au dîner, Asuka va se fâcher.
+DLG_MD003_TALK02.4	Allons faire les courses.
+DLG_MD004_TALK.1	Il faut vite aller voir ces images mystérieuses avant la fin.
+t320115	Asuka : Aujourd'hui, on va ailleurs.
+DLG_MD004_TALK.2	Asuka passe devant cette boutique sans s'arrêter, c'est rare.
+t320116	Asuka : J'ai dit que je n'avais pas besoin de bijoux.
+DLG_MD004_TALK02.1	Asuka est très motivée, aujourd'hui...
+DLG_MD005_TALK.1	Monsieur Toku est sorti, il n'y a personne au restaurant.
+DLG_MD005_TALK02.1	Ils sont tous partis voir ce qui se passe au bloc 3-3.
+t320117	Toku : Monsieur Shinji,|j'ai un curry délicieux.|Venez donc le goûter !
+t320118	Asuka : Ce soir, papi,|c'est moi qui fais le dîner.
+t320119	Toku : Papi, moi ?|Un bel homme comme moi ?|Quel manque de respect, ha ha ha !
+DLG_MD005_TALK02.2	Ha ha ha ha ha...
+DLG_MD005_TALK02.3	Pfff...
+DLG_MD006_TALK02.1	Ici, on trouve plutôt des moules à gâteaux et des tire-bouchons.
+DLG_MD006_TALK02.2	Pour la nourriture, il vaudrait mieux aller ailleurs...
+DLG_MD006_TALK02.3	Ils vendent des fours de potier. On fabrique d'abord les assiettes ?
+DLG_MD006_TALK02.4	Attention, le four de potier ne cuit pas les poulets.
+DLG_MD006_TALK02.5	Hein ? Vous le saviez déjà ?
+DLG_MD006_TALK02.6	Pardon...
+t320120	Asuka : Attends.|Tu n'as pas envie de voir ces images que tout le monde va regarder ?
+DLG_MD007_YES.1	C'est vrai !
+t320121	Asuka : On va les voir,|et on revient ici après.
+DLG_MD007_YES.2	Bon, où faut-il aller ?
+DLG_MD007_NO.1	Ça ne m'intéresse pas.
+t320122	Asuka : Moi, si !
+DLG_MD007_NO.2	Ça m'est égal.
+t320123	Asuka : Scrountch !|(Ouah !|Asuka m'a mordu le bras !)
+t320124	Asuka : Scrountch !|Splash !|(Ouah !|Je saigne de la main !)
+DLG_MD007_NO.3	D'accord ! On y va, on y va !
+t320125	Asuka : Graou !|Grrrrrr...
+DLG_MD007_REPT.1	Je sais, le bloc 3-3.
+t320126	Asuka : Les courses, c'est après !
+DLG_MD007_REPT.2	C'est vrai, le bloc 3-3.
+DLG_MD008_TALK.1	Les images mystérieuses ne sont pas ici, on dirait.
+t320127	Asuka : Tu veux que je te cuisine des glands bouillis|et de la carpe crue ?
+DLG_MD008_TALK02.1	On prend juste l'air...
+DLG_MD008_TALK02.2	C'est amer, les glands... ?
+DLG_MD008_TALK02.3	Si on mangeait une carpe de cet étang, on aurait sûrement mal au ventre...
+DLG_MD009_TALK02.1	À cette heure-ci, Kaworu doit jouer au concert...
+DLG_MD009_TALK02.2	Pardon, Kaworu...
+DLG_MD010_TALK.1	Ils sont tous partis voir les images, le magasin est vide.
+t320128	Asuka : Il y a des livres de cuisine ?
+DLG_MD010_TALK02.1	Elle vérifie quand même la recette...
+t320129	Asuka : « Cuisine pour homme en cinq minutes »...|Je ne comprends rien à ce qui est écrit.
+DLG_MD010_TALK02.2	Oh non...
+t320130	Asuka : Se servir d'un livre, c'est tricher !|La cuisine, ça s'improvise !
+DLG_MD010_TALK02.3	Au moins, elle y croit...
+DLG_MD011_TALK.1	Il faut vite aller voir ces images, avant la fin.
+DLG_MD011_TALK02.1	Et si on prenait juste des frites ?
+t320131	Asuka : Pas questiooon !
+DLG_MD011_TALK02.2	On pourrait démonter un hamburger pour en faire un plat...
+DLG_MD011_TALK02.3	Du riz arrosé de milk-shake...
+DLG_MD012_TALK.1	On entend la foule dans la rue voisine.
+t320132	Asuka : Allez,|on va faire les courses !
+DLG_MD012_TALK02.1	Et si on discutait du menu... ?
+DLG_MD012_TALK02.2	Non, c'est inutile.
+DensyaNori01Sengokubara.1	C'est le portillon de la gare de Sengokubara.
+DensyaNori01Sengokubara.2	Nous prenons le train jusqu'à Shin-Kichijoji.
+MA004.1	Shin-Kichijojiii~♪ Attention à la marche.
+monorail01.1	Vrooooooooooum !
+v12001	Shinji : C'est ton pyjama, dans ce gros sac ?
+v12002	Asuka : Je dors vraiment chez toi, figure-toi.|Ne te fais pas d'idées !
+v12003	Shinji : Des idées...
+v12004	Asuka : Bon,|qu'est-ce qu'on mange, ce soir ?
+v12101	Présentateur : Voici les images d'Adam que nous avons obtenues.
+v12102	Pr Tadokoro : C'est la silhouette d'un démon !|Quelle horreur !
+v12103	Présentateur : Et que doit faire l'humanité face à lui ?
+v12104	Pr Tadokoro : Le but d'Adam est de rejoindre Ève !
+v12104b	Pr Tadokoro : Elle est quelque part,|mais nul ne sait où.
+v12104c	Pr Tadokoro : Hé hé hé...|À vrai dire,|je connais un certain secret...
+v12104d	Pr Tadokoro : Et je suis venu ici pour révéler aux téléspectateurs...
+v12105	Présentateur : Veuillez nous excuser.|Après la publicité :|les plus mignons des bébés animaux, deuxième partie !
+v12106	Shinji : Adam...
+v12107	Asuka : Tu aimes ça,|ces histoires, hein ?
+v12201	Asuka : Ça, c'est de la laitue,|et ça, du chou...
+v12202	Asuka : Voyons,|ça, c'est du hareng,|et ça, des sardines...
+v12203	Shinji : Tu comptes préparer quoi ?
+v12204	Asuka : Je décide en voyant les ingrédients.
+v12205	Shinji : Ça va être immangeable...
+v12206	Asuka : La ferme !|Une fois cuit, tout se mange !
+v12207	Hikari : Bonjour !
+v12208	Asuka : Hikari !
+v12209	Shinji : Et Toji aussi !
+v12210	Toji : Hé hé hé...
+v12211	Hikari : On va préparer le dîner.
+v12212	Asuka : Non, c'est pas vrai !
+v12213	Shinji : Vous vivez ensemble ?
+v12214	Toji : Mais non, mais non !|Mes parents sont à l'Institut,|elle vient juste dîner avec moi.|Pour ce soir.
+v12215	Shinji : Je vois.|Toji sait s'y prendre, quand il veut.|Mmm, mmm...
+v12216	Toji : Et toi,|tu fais quoi avec Asuka ?!
+v12217	Shinji : Oh, rien de spécial...
+v12218	Hikari : Tu fais des courses aussi, Asuka ?
+v12219	Asuka : On dîne chez Shinji.|Vous venez avec nous ?|Je blague !
+v12220	Hikari : Avec vous ?
+v12221	Shinji : Mais oui, venez chez moi !|Ce sera cent fois mieux|que les expériences d'Asuka !|Mille fois mieux !
+v12222	Asuka : Grrrrr !
+v12223	Hikari : Voyons...
+v12224	Hikari : Vous voir tous les deux, ça nous donnerait du courage.
+v12224b	Hikari : Suzuhara se tait tout à coup, des fois...
+v12224c	Hikari : À quatre, ce serait moins gênant...
+v12225	Hikari : Ça pourrait être amusant.
+v12226	Toji : Si ça t'va, mon vieux,|nous, on est d'accord.
+v12227	Shinji : C'est décidé, alors.
+v12228	Hikari : Dans ce cas,|on s'invite chez toi, Ikari.
+choix1	C'est vrai !|Pas intéressé

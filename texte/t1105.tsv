@@ -1,0 +1,91 @@
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG011_loop.1	Je suis derrière le court de tennis.
+MG011_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG013_loop.1	Je suis derrière la piscine.
+MG013_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+DLG_MG001.1	C'est mon collège, le collège n° 1.
+DLG_MG001.2	Un beau bâtiment, la fierté des élèves.
+DLG_MG001.3	Et hop...
+DLG_MG001.4	Je suis arrivé à l'heure, on dirait.
+DLG_MG002.1	Les élèves arrivent les uns après les autres.
+DLG_MG002.2	Mes chers camarades arrivent.
+DLG_MG002.3	Les élèves arrivent.
+DLG_MG003.1	Le couloir avant les cours. Les élèves vont et viennent.
+DLG_MG004.1	Le matin, la salle de cuisine est plongée dans le silence.
+DLG_MG005.1	À cette heure-ci, je suis le seul élève ici.
+DLG_MG005.2	C'est l'heure d'arrivée, je devrais bien croiser quelqu'un.
+DLG_MG006.1	Les cours n'ont pas encore commencé.
+DLG_MG007.1	Les professeurs préparent leurs cours.
+DLG_MG008.1	Ritsuko lit des documents en silence.
+DLG_MG009.1	Les musiciens au mur sont en train de rire... Mais non, voyons.
+DLG_MG010.1	Un beau ciel bleu.
+DLG_MG010.2	C'est le même ciel bleu que d'habitude, mais là, c'est le matin.
+DLG_MG010.3	J'ai l'impression de l'avoir déjà vu, mais je dois me tromper.
+DLG_MG010.4	Quel beau ciel bleu.
+DLG_MG010.5	Par un matin pareil, je vais sûrement croiser quelqu'un.
+DLG_MG011.1	Le soleil du matin éclaire le court.
+DLG_MG012.1	Je vois des élèves qui arrivent.
+DLG_MG012.2	Une belle cour, bien entretenue.
+DLG_MG012.3	Je suis le seul à m'arrêter au milieu de la cour.
+DLG_MG012.4	Je pourrais chercher quelqu'un.
+DLG_MG013.1	La mousse verte, avec un bon coup de balai-brosse, ça part tout seul.
+DLG_MG013.2	Et mon cœur, est-ce qu'un coup de balai-brosse le nettoierait aussi... ?
+DLG_MG013.3	La brise du matin passe sur l'eau.
+DLG_MG013.4	Par un beau matin comme ça, je sens que je vais faire une rencontre.
+DLG_MG014.1	Les élèves viennent y acheter des gâteaux pendant la pause.
+DLG_MG014.2	Un jour, il faudra percer le mystère du sandwich aux nouilles.
+DLG_MG014.3	Un mélange de petits crackers pimentés et de cacahuètes...
+DLG_MG014.4	Un paquet, c'est autant de calories qu'un repas entier.
+DLG_MG014.5	La prochaine fois, je parlerai de l'outsider des gâteaux : la « Sibérie ».
+DLG_MG014.6	Il est temps d'entrer au collège.
+t110501	Nebukawa : Tiens,|Shinji Ikari.
+D1105_001.1	Bonjour, monsieur.
+t110502	Nebukawa : Je viens à la bibliothèque pour apprendre,|et je vous parle pour que ce savoir vive...
+D1105_001.2	Vous êtes passionné, monsieur.
+t110503	Nebukawa : Vivre, c'est tout ce qui compte.|Vivre l'instant présent, voilà l'essentiel...
+D1105_001.3	Le professeur regarde par la fenêtre en silence.
+t110504	Misato : Shinji chéri,|bonjour !
+D1105_002.1	Misato,|si je m'attendais à vous voir ici...
+t110505	Misato : Encore à moitié endormi !|L'appel va commencer,|file en classe !
+D1105_002.2	Oui.
+t110506	Ritsuko : Tiens,|de si bon matin...|Tu as mal au ventre ?
+D1105_003.1	Bonjour...|Mais... Ritsuko, pourquoi vous êtes à l'infirmerie ?
+t110507	Ritsuko : Et toi, Shinji,|pourquoi es-tu à l'infirmerie ?
+D1105_003.2	Euh...
+t110508	Ritsuko : Retourne vite en classe,|tu vas être en retard.
+D1105_003.3	C'est vrai...
+t110509	Toji : Un nouveau ?|J'me demande à quoi il ressemble.
+D1105_004.1	Moi aussi, j'me l'demande...
+v01401	Asuka : Ton col de chemise|est de travers.
+v01402	Shinji : Je suis tombé tout à l'heure,|c'est rien.
+v01403	Asuka : Pour ces petites attentions,|je suis la meilleure.
+v01404	Hikari : Ikari,|salut !
+v01405	Shinji : Bonjour.
+v01406	Hikari : On a un nouvel élève aujourd'hui.|Soyons tous gentils avec lui.
+c014b.1	Un nouveau...
+v01501	Kaworu : Les roses de l'amitié sont en pleine floraison.
+v01502	Shinji : Kaworu !|Te retrouver ici, c'est comme un rêve.
+v01503	Kaworu : Partager la joie de retrouver un ami...|Une seule rose surpasse|la plus somptueuse des parures.

@@ -1,0 +1,90 @@
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Où est-ce que je vais ?
+ME002_loop.1	C'est l'entrée.
+ME002_loop.2	Où est-ce que je vais ?
+ME002_loop.3	En rouuute !
+ME003_loop.1	C'est la salle à manger.
+ME003_loop.2	Où est-ce que je vais ?
+ME004_loop.1	C'est le salon.
+ME004_loop.2	Où est-ce que je vais ?
+ME005_loop.1	Je suis devant ma chambre.
+ME005_loop.2	Où est-ce que je vais ?
+ME006_loop.1	Voici ma chambre.
+ME006_loop.2	Où est-ce que je vais ?
+ME007_loop.1	C'est la salle de bains.
+ME007_loop.2	Où est-ce que je vais ?
+MF001_loop.1	C'est la gare de Sengokubara, devant les portillons.
+MF001_loop.2	Où est-ce que je vais ?
+MF002_loop.1	C'est le parc de l'avenue de la gare.
+MF002_loop.2	Où est-ce que je vais ?
+MF003_loop.1	C'est la passerelle.
+MF003_loop.2	Où est-ce que je vais ?
+MF004_loop.1	C'est la supérette.
+MF004_loop.2	Où est-ce que je vais ?
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Où est-ce que je vais ?
+MF006_loop.1	C'est le carrefour.
+MF006_loop.2	Où est-ce que je vais ?
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG012_loop.1	C'est la cour du collège.
+MG012_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+t220101	Asuka : Aujourd'hui, on explore le tunnel !|En rouuute !
+DLG_ME001_TALK02.1	J'ai pris un mouchoir.
+DLG_ME001_TALK02.2	J'ai aussi pris des mouchoirs en papier.
+DLG_ME002_TALK02.1	En route !
+DLG_ME002_TALK02.2	Courage !
+DLG_ME002_TALK02.3	En rouuute !
+t220102	Yui : Tu es déjà rentré ?
+t220103	Yui : Asuka s'impatiente.|Si tu sors, dépêche-toi.
+DLG_ME004_TALK02.1	Si j'allume la télé, je vais partir en retard.
+DLG_ME005_TALK.1	J'ouvre la porte coulissante, et là...
+DLG_ME005_TALK.2	Il y a ma chambre.
+DLG_ME005_TALK.3	J'espère que personne ne trouve qu'elle sent mauvais.
+DLG_ME005_TALK.4	Je devrais peut-être désinfecter ?
+t220104	Asuka : Qu'est-ce que tu fabriques ?|Allez, on y va !
+DLG_ME006_TALK.1	Je ne me lasse pas de cette chambre.|Ma|-gni|-fique.
+DLG_ME006_TALK.2	Voyons, je n'oublie rien ?
+DLG_ME006_TALK.3	J'oublie de plus en plus de choses, non ?
+DLG_ME006_TALK.4	J'ai le décapsuleur, et la natte pour s'asseoir.
+DLG_ME006_TALK.5	Zut, on ne va pas voir les cerisiers. Pardon.
+DLG_ME007_TALK.1	Je me suis lavé les cheveux et les dents.
+DLG_ME007_TALK.2	Je me suis lavé la figure.
+DLG_ME007_TALK.3	J'ai même frotté entre les orteils.
+DLG_ME007_TALK.4	J'ai essuyé mon nombril.
+DLG_ME007_TALK.5	Je me suis curé les oreilles.
+DLG_ME007_TALK.6	Me voilà propre comme un sou neuf.
+DLG_MF001_TALK.1	D'ici, on prend le train jusqu'à Togendai.
+t220105	Asuka : Prenons le train !
+DLG_MF001_TALK.2	Pour prendre le train, il faut passer le portillon.
+t220106	Asuka : Dépêche-toi !
+DLG_MF001_TALK.3	Asuka est en colère. Prenons le train jusqu'à Togendai.
+t220106.2	Asuka : Dépêche-toi !
+DLG_MF001_TALK.4	Tap, tap, tap, tap.
+t220106.3	Asuka : Dépêche-toi !
+DLG_MF001_TALK.5	Tsic ! Tsic ! Tsic ! Tsic ! (course de ninja...)
+t220106.4	Asuka : Dépêche-toi !
+DLG_MF001_TALK.6	Fiuuuuuuu ! (turbo)
+t220106.5	Asuka : Dépêche-toi !
+DLG_MF001_TALK.7	Vrrrrrrrrrrrrr... (moteur de fusée)
+t220106.6	Asuka : Dépêche-toi !
+DLG_MF001_TALK.8	Asuka me fait peur, je vais prendre le train.
+DLG_MF002_TALK.1	Le parc, un dimanche matin... On se sent un peu en vacances.
+DLG_MF003_TALK.1	Je monte la passerelle d'un pas léger.
+DLG_MF004_TALK.1	On achète du thé ?
+t220107	Asuka : Laisse tomber,|on y va !
+DLG_MF004_TALK.2	Mon père !
+t220108	Gendo : Je te croyais parti depuis ce matin.|Tu es encore là ?
+DLG_MF004_TALK.3	Ouh là... Il fait peur...|Filons en douce.
+DLG_MF005_TALK.1	Il n'y a pas cours, on peut marcher tranquillement.
+t220109	Asuka : Vite, à la gare !
+t220110	Asuka : Il n'y a pas cours, aujourd'hui !
+t220111	Asuka : Tu aimes donc|tant que ça étudier ?
+DLG_MG012_TALK.1	Oh oui, j'adore étudier.|Le japonais, les maths, les sciences, l'histoire-géo.
+t220112	Asuka : Menteur...|(C'est vexant...)
+DLG_MG014_TALK.1	Le dimanche, il n'y a pas beaucoup de viennoiseries.
+DLG_MG014_TALK.2	Vite, à l'entrée du tunnel.
+monorail01.1	Vrooooooooooum !

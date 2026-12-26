@@ -1,0 +1,63 @@
+MG002_loop.1	Ce sont les casiers à chaussures.
+MG002_loop.2	Où est-ce que je vais ?
+MG003_loop.1	C'est le couloir.
+MG003_loop.2	Où est-ce que je vais ?
+MG004_loop.1	C'est la salle de cuisine.
+MG004_loop.2	Où est-ce que je vais ?
+MG005_loop.1	C'est la bibliothèque.
+MG005_loop.2	Où est-ce que je vais ?
+MG006_loop.1	C'est la salle de classe.
+MG006_loop.2	Où est-ce que je vais ?
+MG007_loop.1	C'est la salle des profs.
+MG007_loop.2	Où est-ce que je vais ?
+MG008_loop.1	C'est l'infirmerie.
+MG008_loop.2	Où est-ce que je vais ?
+MG009_loop.1	C'est la salle de musique.
+MG009_loop.2	Où est-ce que je vais ?
+MG010_loop.1	C'est le toit.
+MG010_loop.2	Où est-ce que je vais ?
+MG012.1	C'est la cour du collège.
+t310301	Hikari : Ikari !|Tu m'as fait peur...
+DLG_MG002.1	Tu as trouvé Toji, tant mieux.
+t310302	Hikari : Hein !|Comment tu le sais ?
+DLG_MG002.2	Oh,|euh,|c'est que...|on vous voyait de la classe...
+t310303	Hikari : Ah...|...|...|Il n'y a rien du tout entre Suzuhara et moi, tu sais...
+DLG_MG002.3	Oui...
+t310304	Hikari : Au fait,|Ayanami te cherchait.
+DLG_MG002.4	Ayanami ?
+DLG_MG002.5	Allons voir dehors...
+DLG_MG003.1	Les adultes sont partis à Matsushiro.
+DLG_MG003.2	Toji parlait avec Hikari.
+DLG_MG003.3	Asuka aussi est plus pressante que d'habitude.
+DLG_MG003.4	Tout le monde attendait ce jour.
+DLG_MG003.5	Il va bien se passer quelque chose quelque part...
+DLG_MG003.6	Où aller... ?
+DLG_MG004.1	Il reste une bonne odeur de cuisine...
+DLG_MG004.2	Il n'y a personne...
+DLG_MG005.1	Il n'y a personne.
+DLG_MG005.2	Il n'y a personne.
+t310305	Kensuke : Asuka te cherchait.
+DLG_MG006.1	C'est sûrement pour les courses de ce soir.
+DLG_MG006.2	Asuka tourne en rond, elle aussi... ?
+t310306	Nebukawa : Ce que tu vois par la fenêtre,|c'est un cumulonimbus.|Il va pleuvoir.
+DLG_MG007.1	De la pluie...
+DLG_MG007.2	La pluie approche...
+DLG_MG008.1	Ritsuko est partie.
+DLG_MG008.2	Sa chaise est encore tiède...
+DLG_MG008.3	Tous les adultes de l'Institut sont partis à Matsushiro.
+DLG_MG009.1	Il n'y a personne, mais je sens une présence...
+DLG_MG009.2	J'ai l'impression que quelqu'un me regarde...
+DLG_MG010.1	Un gros nuage... Une odeur d'eau... C'est ça, l'odeur de la pluie... ?
+DLG_MG010.2	Il n'y a personne.
+v11301	Shinji : Il se met à pleuvoir...
+c114.1	Shinji : ...
+v11402	Kaworu : C'est aujourd'hui, le sixième concert.|Je me réjouis de notre duo, Shinji.
+v11403	Shinji : Attends,|c'est aujourd'hui ?
+v11404	Ayanami : Je pense venir vous écouter.|Je n'ai jamais vu Ikari jouer.
+v11405	Shinji : Je n'ai presque pas répété.
+v11406	Kaworu : Moi non plus,|ne t'inquiète pas.|C'est un petit concert d'amateurs.
+v11407	Ayanami : Toi, tu joues du violoncelle, hein ?
+c114.3	Ayanami : Des collégiens en tenue de soirée.|Des instruments graves et profonds.
+c114.4	Ayanami : Une salle pleine de jalousie et d'ambition.|Deux beaux garçons.|Une belle amitié...
+v11408	Shinji : Je ne pensais pas|que tu avais aussi hâte, Ayanami.
+v11409	Kaworu : Shinji,|je t'attends à la salle de concert.

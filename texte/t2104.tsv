@@ -1,0 +1,260 @@
+MA005.1	Me voilà revenu.
+MA005.2	Allons bon, me voilà encore revenu.
+MA005.3	Descendons à Shin-Kichijoji et sortons de la gare.
+MA005_loop.1	C'est la gare de Sengokubara.
+MA005_loop.2	Où est-ce que je vais ?
+MF001_loop.1	C'est la gare de Sengokubara, devant les portillons.
+MF001_loop.2	Où est-ce que je vais ?
+MF002_loop.1	C'est le parc de l'avenue de la gare.
+MF002_loop.2	Où est-ce que je vais ?
+MF003_loop.1	C'est la passerelle.
+MF003_loop.2	Où est-ce que je vais ?
+MF004_loop.1	C'est la supérette.
+MF004_loop.2	Où est-ce que je vais ?
+MF005_loop.1	C'est le chemin du collège, dans le quartier est.
+MF005_loop.2	Où est-ce que je vais ?
+MF006_loop.1	C'est le carrefour.
+MF006_loop.2	Où est-ce que je vais ?
+ME001_loop.1	Je suis devant la résidence Confort 17.
+ME001_loop.2	Où est-ce que je vais ?
+ME002_loop.1	C'est l'entrée.
+ME002_loop.2	Où est-ce que je vais ?
+MG001_loop.1	C'est le portail du collège.
+MG001_loop.2	Où est-ce que je vais ?
+MG014_loop.1	C'est Kadoya, la boulangerie du coin.
+MG014_loop.2	Où est-ce que je vais ?
+MG002_b.1	Bon, allons au Big Apple Diner, moi aussi.
+MF002_001.1	Prenons le train.
+MF004_001.1	Et si je lisais un magazine en passant ?
+t210401	Fuyutsuki : Tiens,|mais c'est Shinji.
+MF004_001.2	Bonjour.
+t210402	Fuyutsuki : Les cours sont déjà finis ?
+MF004_001.3	Oui.
+t210403	Fuyutsuki : Je vois...
+t210403b	Fuyutsuki : Autrefois, quand j'étais moins occupé,|j'allais me promener au bord du lac Ashi.
+t210403c	Fuyutsuki : Ta mère...|Non, c'est de l'histoire ancienne.|Oublie ça.
+MF004_001.4	Ce n'est pas le moment de traîner à la supérette.
+MF004_001.5	Prenons le train jusqu'à Shin-Kichijoji.
+MF004_001.6	Prends le train~♪ Va jusqu'à Shin-Kichijoji~♪
+MF004_001.7	Cette chanson n'existe pas.
+MF004_001.8	Prenons le train jusqu'à Shin-Kichijoji.
+ME002_001.1	Rentrer chez moi ne sert à rien.
+ME002_001.2	Allons vite au rendez-vous.
+ME002_001.3	Tout le monde doit m'attendre.
+ME002_001.4	Prenons le train jusqu'à Shin-Kichijoji.
+ME002_001.5	Plus je la regarde, plus je trouve cette porte belle.
+ME002_001.6	Je la savoure à chaque ouverture.
+ME002_001.7	Même le bruit de l'air qu'elle pousse m'est devenu cher.
+ME002_001.8	C'est sûrement l'œuvre d'un artisan renommé.
+ME002_001.9	La preuve, son nom est gravé dessus.
+ME002_001.10	Et ce grand maître s'appelle... « Gendo Ikari »...
+ME002_001.11	Ah, c'est la plaque de la maison...
+ME002_001.12	J'ai quelque chose à faire, moi.
+ME002_001.13	Allons à la gare de Shin-Kichijoji.
+DLG_MG001.1	On a rendez-vous à l'Apple Diner de Shin-Kichijoji.
+DLG_MG014.1	J'ai un petit creux. Et si j'achetais quelque chose à la boulangerie ?
+DLG_MG014.2	Il paraît que leur beignet au curry est délicieux.
+DLG_MG014.3	Prenons le train jusqu'à Shin-Kichijoji.
+MA004.1	Shin-Kichijojiii~♪ Attention à la marche.
+MA004_loop.1	C'est la gare de Shin-Kichijoji.
+MA004_loop.2	Où est-ce que je vais ?
+MD001_loop.1	C'est la place de la gare.
+MD001_loop.2	Où est-ce que je vais ?
+MD013_loop.1	C'est le bloc 1-1.
+MD013_loop.2	Où est-ce que je vais ?
+MD014_loop.1	C'est le bloc 1-2.
+MD014_loop.2	Où est-ce que je vais ?
+MD015_loop.1	C'est le bloc 1-4.
+MD015_loop.2	Où est-ce que je vais ?
+MD016_loop.1	C'est l'entrée de la galerie Sun Road, bloc 2-2.
+MD016_loop.2	Où est-ce que je vais ?
+MD017_loop.1	C'est le bloc 2-3.
+MD017_loop.2	Où est-ce que je vais ?
+MD018_loop.1	C'est le bloc 3-2.
+MD018_loop.2	Où est-ce que je vais ?
+MD019_loop.1	C'est le bloc 3-3.
+MD019_loop.2	Où est-ce que je vais ?
+MD020_loop.1	C'est le bloc 4-3.
+MD020_loop.2	Où est-ce que je vais ?
+MD021_loop.1	C'est le bloc 5-1.
+MD021_loop.2	Où est-ce que je vais ?
+MD022_loop.1	C'est le bloc 5-3.
+MD022_loop.2	Où est-ce que je vais ?
+MD023_loop.1	C'est le bloc 5-4.
+MD023_loop.2	Où est-ce que je vais ?
+MD024_loop.1	C'est le bloc 6-2.
+MD024_loop.2	Où est-ce que je vais ?
+MD025_loop.1	C'est le bloc 6-3.
+MD025_loop.2	Où est-ce que je vais ?
+MD003_loop.1	Je suis devant le massif de fleurs.
+MD003_loop.2	Où est-ce que je vais ?
+MD004_loop.1	C'est une boutique d'accessoires.
+MD004_loop.2	Où est-ce que je vais ?
+MD005.1	C'est le Big Apple Diner.
+MD006_loop.1	C'est YU★ZAWAYA.
+MD006_loop.2	Où est-ce que je vais ?
+MD007_loop.1	C'est SAYYOU.
+MD007_loop.2	Où est-ce que je vais ?
+MD008_loop.1	C'est le parc d'Inokashira.
+MD008_loop.2	Où est-ce que je vais ?
+MD009_loop.1	Voici Yamano Musique.
+MD009_loop.2	Où est-ce que je vais ?
+MD010_loop.1	C'est BOOKSjb.co.
+MD010_loop.2	Où est-ce que je vais ?
+MD011_loop.1	C'est un fast-food.
+MD011_loop.2	Où est-ce que je vais ?
+MD012_loop.1	C'est LE NORD.
+MD012_loop.2	Où est-ce que je vais ?
+oyoyo01.1	Ouh là là...
+oyoyo02.1	Ouh là là...
+DLG_MA004_TALK.1	Me voici à Shin-Kichijoji.
+DLG_MA004_TALK.2	Autrefois, on voyait la statue de la Liberté depuis la gare...
+DLG_MA004_TALK.3	La statue de la Liberté, c'était au siècle dernier. Pardon...
+DLG_MD001_TALK.1	Je suis devant la gare de Shin-Kichijoji.
+t210404	Maya : On se retrouve encore !
+DLG_MD004_TALK.1	Nous n'arrêtons pas de nous croiser, comme si c'était le destin...
+DLG_MD004_TALK.2	Y aurait-il quelque chose entre Maya et moi... ?
+t210404b	Maya : Cette bague en argent|est jolie, non ?|Elle m'irait bien ?
+DLG_MD004_TALK.3	C...|C'est...|une bague de fiançailles...
+t210405	Maya : Et ces boucles en grenat...|Elles iraient bien à une personne que j'admire...
+DLG_MD004_TALK.4	Que vous admirez ?!
+DLG_MD004_TALK.5	Un homme ?!
+DLG_MD004_TALK.6	Ah, elle parle de Ritsuko...
+DLG_MD004_TALK02.1	Des bijoux pour femme... Ils brillent, c'est joli.
+DLG_MD004_TALK02.2	Voyons, celui-ci coûte...
+DLG_MD004_TALK02.3	5...
+DLG_MD004_TALK02.4	55...
+DLG_MD004_TALK02.5	550...
+DLG_MD004_TALK02.6	5 500...
+DLG_MD004_TALK02.7	55 000...
+DLG_MD004_TALK02.8	550 000...
+DLG_MD004_TALK02.9	550 000 yens...|Et si on me demandait d'acheter ça... ?
+DLG_MD006_TALK.1	Tiens, tiens,|Kaji fait des achats... Il se met à la couture ?
+t210408	Kaji : Essaie donc du côté du bloc 1.
+DLG_MD006_TALK.2	Hé ! Kaji ! Pourquoi vous vous enfuyez ?
+DLG_MD006_TALK.3	Quel homme mystérieux.
+DLG_MD007_TALK.1	Tiens, tiens,|cette chemise bleue et cette cravate noire qui surgissent des rayons...|C'est Kaji !
+t210406	Kaji : Shinji.
+DLG_MD007_TALK.2	Je ne m'attendais pas à vous voir ici.
+t210407	Kaji : C'est de l'autre côté.|Tu devrais chercher ailleurs.
+DLG_MD007_TALK.3	Vous savez où je veux aller ?!
+DLG_MD007_TALK.4	Et le voilà déjà qui s'enfuit...
+DLG_MD007_TALK.5	Pourquoi donc ?
+DLG_MD007_TALK02.1	Il y a du choix, au rayon « tout à 100 yens ».
+DLG_MD007_TALK02.2	Tiens, je me suis perdu ?
+DLG_MD007_TALK02.3	Une démonstration de couteaux de cuisine.
+DLG_MD007_TALK02.4	Il coupe un chou si vite qu'on ne voit plus la lame.
+DLG_MD007_TALK02.5	Magnifique...|Quel est ce grand maître... ?|Mais, c'est Kaji !
+t210409	Kaji : Écoute-moi : vise le bloc 1-1.
+DLG_MD007_TALK02.6	Attendez, Kaji !
+DLG_MD007_TALK02.7	Et votre démonstration de couteaux ?
+DLG_MD008_TALK.1	Tiens, tiens,|une femme seule, immobile... C'est Maya.
+t210410	Maya : C'est la troisième fois qu'on se croise,|c'est rare.|On passe l'après-midi ensemble ?
+DLG_MD008_TALK.2	Oh oui !|Oh oui !|Oh oui !
+t210411	Maya : Mais non,|je te|taquine.
+DLG_MD008_TALK.3	Oh non !
+DLG_MD008_TALK.4	Maya est redoutable...
+DLG_MD008_TALK02.1	Les couples se pressent pour monter en barque.|Pédalo ou aviron, telle est la question.
+DLG_MD008_TALK02.2	Tiens, tiens,|cet homme qui fixe l'étang d'un air sombre, c'est Kaji.
+t210412	Kaji : Tiens, Shinji.|Qu'est-ce qui t'amène ?
+DLG_MD008_TALK02.3	Ce qui m'amène...|C'est plutôt à vous de le dire.|Vous êtes en mission dans ce parc ?
+DLG_MD008_TALK02.4	Et le voilà déjà qui s'enfuit...
+DLG_MD008_TALK02.5	Pourquoi donc ?
+DLG_MD008_TALK02.6	Tiens, un banc libre. J'ai envie de m'allonger.
+DLG_MD008_TALK02.7	Quel beau parc. J'aurais dû prendre un appareil photo.
+DLG_MD008_TALK02.8	Allons à l'Apple Diner.
+DLG_MD008_TALK02.9	Ouh là, ces amoureux ne se lâchent plus.
+DLG_MD008_TALK02.10	C'est gênant pour ceux qui regardent.
+DLG_MD009_TALK.1	La file des clients monte jusqu'à l'étage. Les affaires marchent bien.
+DLG_MD009_TALK.2	Il y a toujours la queue. Voyons... « Sortie d'une trompette en série limitée »...
+DLG_MD009_TALK.3	Tiens, tiens, Aoba, que j'ai vu tout à l'heure, arrive tout essoufflé.
+t210416	Aoba : On se retrouve.
+DLG_MD009_TALK.4	Pourquoi étiez-vous si pressé ?
+t210417	Aoba : On a réédité la trompette de Dizzy Gillespie.|Elle sortait aujourd'hui.|Mais tout est parti.|Je n'ai rien pu acheter.|Quelle misère...
+DLG_MD009_TALK.5	Il doit être déçu, Aoba.
+DLG_MD009_TALK.6	Il tape du pied par terre...
+DLG_MD009_TALK.7	Il serait temps d'aller au diner.
+DLG_MD010_TALK.1	Tiens, tiens,|ce dos me dit quelque chose.
+DLG_MD010_TALK.2	Cet homme qui lit debout dans la librairie,|c'est Hyuga !
+t210420	Hyuga : Shinji.|Tu vas bien ?
+DLG_MD010_TALK.3	La bonne humeur, c'est ma seule qualité.|(Même si je déprime parfois...)
+t210421	Hyuga : Tu as vu cet article, dans ce magazine d'informatique ?
+DLG_MD010_TALK.4	C'est bien vous, Hyuga.|Un spécialiste ne lit pas n'importe quoi.
+t210422	Hyuga : « Les fabricants se passionnent|pour l'ordinateur à forme humaine !|Sortie imminente ? »
+DLG_MD010_TALK.5	Quoi ?|C'est génial !
+t210423	Hyuga : On y est enfin !|Mais ça ne sortira sans doute pas avant longtemps.
+DLG_MD010_TALK.6	Avec une forme humaine, ce serait bien qu'il ait un visage.
+t210423b	Hyuga : Au fait, Misato va bien ?
+DLG_MD010_TALK.7	Oui.
+t210424	Hyuga : Ah, tant mieux, tant mieux.
+DLG_MD010_TALK.8	Il prend ça à la légère...
+DLG_MD010_TALK.9	Hyuga disparaît dans la foule.
+DLG_MD010_TALK.10	Il aurait pu l'acheter, ce magazine...
+DLG_MD010_TALK02.1	Et si je rangeais un peu ces livres ?
+DLG_MD010_TALK02.2	Quel bazar...
+DLG_MD010_TALK02.3	« Log-out », « Technopolison », « Pop-comb »... Voilà, c'est bien rangé.
+DLG_MD011_TALK.1	C'est avantageux, les menus.
+DLG_MD011_TALK.2	Ici, je finis toujours par prendre un menu.
+DLG_MD011_TALK.3	Bon, qu'est-ce que je prends... ?|Non, ce n'est pas le moment.
+DLG_MD011_TALK.4	Petit, je confondais steak haché et hamburger.
+DLG_MD011_TALK.5	Vive le teriyaki !|Non, ce n'est pas le moment de crier.
+DLG_MD011_TALK.6	Tout le monde doit m'attendre...
+DLG_MD012_TALK.1	Tiens, tiens, Aoba se cogne le front contre la table.
+DLG_MD012_TALK.2	Il la voulait vraiment, cette trompette de Dizzy Gillespie.
+t210418	Aoba : C'était un grand jazzman du milieu du vingtième siècle.
+DLG_MD012_TALK.3	Aoba : Il jouait d'une drôle de trompette, au pavillon recourbé.
+DLG_MD012_TALK.4	Une trompette tordue, voilà un instrument original.
+t210419	Aoba : Elle a une de ces allures !
+DLG_MD012_TALK.5	Vous aussi, vous avez de l'allure, Aoba.
+DLG_MD013_TALK.1	Le diner est tout près.
+DLG_MD014.1	C'est la troisième fois que je passe ici. Je suis perdu ?
+DLG_MD014.2	Et de cinq.
+DLG_MD014.3	Il faut aller vers le bloc 1-1.
+DLG_MD015_TALK.1	Bon, voyons...
+DLG_MD015_TALK.2	Tiens, c'est la quatrième fois que je viens ici.
+DLG_MD015_TALK.3	Et de cinq.
+DLG_MD015_TALK.4	On se retrouve au diner, c'est ça ?
+DLG_MD017_TALK.1	Tiens, tiens, on dirait que Maya s'est changée.
+DLG_MD017_TALK.2	Dommage que je ne puisse pas vous montrer ça.
+t210427	Maya : On se retrouve encore !|Tu te balades dans le coin, Shinji ?
+DLG_MD017_TALK.3	Oh,|me balader, me balader...|Vous me gênez... (Je rougis.)
+t210428	Maya : Dis-moi,|je suis bien habillée,|aujourd'hui ?
+DLG_MD017_TALK.4	Oh oui !|Aujourd'hui, vous êtes...|comme une fleur de lotus au milieu des marais.
+t210429	Maya : Merci.|Ça me fait plaisir.|C'était cher,|mais j'ai bien fait de me lancer.
+DLG_MD017_TALK.5	Ah, Maya est contente.
+DLG_MD017_TALK.6	C'est la troisième fois que je passe ici.
+DLG_MD017_TALK.7	Me voilà encore revenu. Et de quatre.
+DLG_MD017_TALK.8	Cette ville est vraiment grande.
+DLG_MD018_TALK.1	Tiens, tiens,|quelqu'un vient par ici.
+DLG_MD018_TALK.2	C'est Aoba,|du centre de commandement !
+t210414	Aoba : Shinji !|Quelle surprise !
+DLG_MD018_TALK.3	On se croise par hasard en ville...|Vous allez répéter avec votre groupe ?
+t210415	Aoba : Je suis content de te voir,|mais je suis un peu pressé.
+DLG_MD018_TALK.4	Aoba part en courant et disparaît dans les rues.
+DLG_MD024_TALK.1	Tiens, tiens, cette belle jeune femme au coin de la rue,|ce ne serait pas Maya Ibuki ?
+t210425	Maya : Shinji.|Bonjour !
+DLG_MD024_TALK.2	Bonjour !
+DLG_MD024_TALK.3	Vous faites des courses, Maya ?
+t210426	Maya : Il fait beau,|j'en profite pour me promener.
+DLG_MD024_TALK.4	Je vois !|D'une pierre deux courses !|(Je regrette déjà...)
+TOKU.1	Tiens, tiens,|un commerçant en tablier vient par ici.
+TOKU.2	C'est monsieur Toku,|le patron du diner !
+t210413	Toku : Tout le monde vous attend !
+monorail01.1	Vrooooooooooum !
+v07901	Kensuke : Nous, les Enfants,|membres de l'Institut,|avons le devoir|de connaître toute la base !
+v07902	Toji : Kensuke est dingue de trucs militaires.
+v07903	Shinji : Si on y va, ce sera dimanche.
+v07904	Asuka : J'en ai assez des parcs d'attractions.|Explorer une grotte, pourquoi pas !
+v07905	Ayanami : Je suis obligée de venir, moi ?
+v07906	Kaworu : Idem.
+v07907	Kensuke : Oui !|Parce que vous êtes pilotes d'Eva !
+v07908	Kensuke : La porte 26.|Un grand tunnel abandonné en plein chantier.|De là, on descend dans les galeries.
+v07909	Shinji : C'est comme|les hôpitaux désaffectés,|les hôtels abandonnés,|les tunnels hantés, tout noirs... ?
+v07910	Toji : Ça fout la trouille !|Quelle horreur !|J'aime pas les histoires de fantômes !
+v07911	Kensuke : Pas de panique.|Ça rejoint le GeoFront,|et c'est éclairé.|J'ai même de quoi mesurer l'oxygène.
+v07912	Asuka : Il y a des gaz toxiques ?
+v07913	Ayanami : C'est dangereux !|On annule tout !
+v07914	Kaworu : Idem.
+v07915	Toji : Ouais, ouais !|On annule !|On annule !
+v07916	Kensuke : Pas les gaz toxiques :|l'oxygène !
+v07917	Shinji : J'aimerais au moins voir|l'entrée du tunnel.
